@@ -1,0 +1,48 @@
+"""Validate generated static pages, navigation, local asset references and preview indexing."""
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlparse, unquote
+import json, threading, urllib.request
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+from functools import partial
+ROOT=Path(__file__).resolve().parents[1]
+class Parse(HTMLParser):
+    def __init__(self):
+        super().__init__(); self.tags=[]; self.ids=set()
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs); self.tags.append((tag,a))
+        if 'id' in a: self.ids.add(a['id'])
+    def hasmeta(self,n): return any(t=='meta' and a.get('name')==n and a.get('content') for t,a in self.tags)
+def parse(page):
+    p=Parse(); p.feed(page.read_text()); return p
+root=(ROOT/'docs').resolve(); pages=list(root.rglob('*.html')); cache={p:parse(p) for p in pages}; count=links=images=0
+for page,soup in cache.items():
+    assert sum(t=='h1' for t,a in soup.tags)==1,page
+    assert sum(t=='title' for t,a in soup.tags)==1,page
+    for m in ['description','viewport','robots']: assert soup.hasmeta(m),(page,m)
+    for t,a in soup.tags:
+        attr='href' if t in ('a','link') else 'src' if t in ('img','script') else None
+        if not attr or attr not in a: continue
+        uri=urlparse(a[attr])
+        if uri.scheme or uri.netloc: continue
+        target=(page.parent/unquote(uri.path)).resolve() if uri.path else page
+        if target.is_dir(): target=target/'index.html'
+        assert target.exists() and target.is_relative_to(root),(page,a[attr],target)
+        if uri.fragment and target.suffix=='.html': assert uri.fragment in cache[target].ids,(page,a[attr])
+        if t=='img': assert a.get('alt'); images+=1
+        links+=1
+    count+=1
+regions=json.loads((ROOT/'src/regions.json').read_text())
+assert len(regions)==10
+assert len({a['title'] for r in regions for a in r['articles']})==20
+class Quiet(SimpleHTTPRequestHandler):
+    def log_message(self,*args): pass
+server=ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(root)))
+threading.Thread(target=server.serve_forever,daemon=True).start()
+try:
+    for page in pages:
+        url=f'http://127.0.0.1:{server.server_port}/'+page.relative_to(root).as_posix()
+        with urllib.request.urlopen(url) as resp: assert resp.status==200 and b'<h1>' in resp.read()
+finally:
+    server.shutdown();server.server_close()
+print(f'PASS: {count} served HTML files; {links} valid local links/assets; {images} images with alt text; 20 distinct article titles.')
