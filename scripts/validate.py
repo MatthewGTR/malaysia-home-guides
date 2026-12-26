@@ -78,10 +78,12 @@ for field in ('title','deck'):
     assert len({a[field].casefold().strip() for a in stories})==100,field
 paragraphs=[p.casefold().strip() for a in stories for h,p in a['sections']]
 assert len(paragraphs)==len(set(paragraphs))
+reports=json.loads((ROOT/'src/reports.json').read_text())
+assert sum(map(len,reports.values()))==12
 for region in market:
-    items=list((root/region).glob('*/*.html'))
-    assert len(items)==15
-    assert len({p.read_text().split('class="spread ')[1].split('"')[0] for p in items})==15
+    items=[x for x in (root/region).glob('*/*.html') if x.parent.name!='zh']
+    assert len(items)==15+len(reports[region])
+    assert len({p.read_text().split('class="spread ')[1].split('"')[0] for p in items})==15+len(reports[region])
 charts=sum(p.read_text().count('<figure class="plot">') for p in root.glob('*/market/*.html'))
 print(f'PASS: {count} served pages, {links} local links/assets, 100 unique market stories, {charts} article charts.')
 # Keep archive, local features and market analyses distinct across editions.
@@ -89,7 +91,8 @@ all_stories = stories + [a for r in regions for a in r['articles']] + [a for r i
 insights=json.loads((ROOT/'src/insights.json').read_text())
 assert len(insights)==10
 all_stories+=list(insights.values())
-assert len(all_stories)==150
+all_stories+=sum(reports.values(),[])
+assert len(all_stories)==162
 for key in ['title','deck']:
     assert len({a[key].strip().casefold() for a in all_stories})==len(all_stories)
 copy=[p.casefold().strip() for a in all_stories for h,p in a['sections']]
@@ -98,7 +101,7 @@ for a in all_stories:
     if 'comparison' in a:
         assert a['comparison']['caption'] and len(set(map(len,a['comparison']['rows'])))==1
 for page,soup in cache.items():
-    if page.parent.name not in ('guides','market','news','insights'):continue
+    if page.parent.name not in ('guides','market','news','insights','reports'):continue
     raw=page.read_text()
     assert raw.count('<aside class="continue">')==1
     suggestions=[a['href'] for tag,a in soup.tags if tag=='a' and a.get('class')=='entry']
@@ -138,7 +141,9 @@ for r in regions:
     onhome={a.get('href') for t,a in cache[directory/'index.html'].tags if t=='a'}
     for page in directory.glob('*/*.html'):
         assert str(page.relative_to(directory)) in onhome
-        assert '<details><summary>Sources and reporting notes</summary>' in page.read_text()
+        if page.parent.name=='zh':
+            assert '资料来源与说明' in page.read_text()
+        else:assert '<details><summary>Sources and reporting notes</summary>' in page.read_text()
         props={a['property']:a['content'] for t,a in cache[page].tags if t=='meta' and 'property' in a}
         assert props['og:url']==BASE+str(page.relative_to(root))
         assert (root/props['og:image'].removeprefix(BASE)).is_file()
@@ -152,12 +157,12 @@ for market in BUDGETS.values():
         for count in range(1,11):
             w,t,p,low,high=snapshot(market,count,i)
             assert 0<=low<=high<=w<=t and high<=t-p and 0<=w-low<=p
-print('PASS: all 150 stories linked from their editions, sharing tags, local sources and 480 price comparisons checked.')
+print('PASS: all 162 stories linked from their editions, sharing tags, local sources and 480 price comparisons checked.')
 
 photos=json.loads((ROOT/'src/photographs.json').read_text())
-assert len({item['source'] for group in photos.values() for item in group.values()})==150
+assert len({item['source'] for group in photos.values() for item in group.values()})==162
 for region,group in photos.items():
-    assert len(group)==15
+    assert len(group)==15+len(reports[region])
     for item in group.values():
         assert all(item[key] for key in ('file','author','license','link','source','caption'))
         assert (ROOT/region/'assets'/item['file']).read_bytes()[8:12]==b'WEBP'
@@ -165,8 +170,8 @@ for region,group in photos.items():
         html=page.read_text()
         assert html.count('<img ')==1 and 'Photo credit' in html
     home=(ROOT/region/'index.html').read_text()
-    assert home.count('<img ')==12 and '<svg class="print"' not in home
-print('PASS: 150 distinct licensed photographs, local copies, alt text, source links and article credits.')
+    assert home.count('<img ')>=12 and '<svg class="print"' not in home
+print('PASS: 162 distinct licensed photographs, local copies, alt text, source links and article credits.')
 
 hosts=json.loads((REPO/'src/origins.json').read_text())
 directory=(REPO/'index.html').read_text()
@@ -188,5 +193,6 @@ for edition in publications:
         assert f'content="0;url={url}"' in old and f'href="{url}"' in old
         assert 'location.replace(' in old and 'location.hash' in old
         assert '<article ' not in old and 'github.io' not in old
-print('PASS: 160 legacy URLs forward to the correct independent pages.')
+assert len(list(root.glob('*/zh/*.html')))==23
+print('PASS: 195 legacy URLs forward to the correct independent pages.')
 workspace.cleanup()

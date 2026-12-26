@@ -30,8 +30,9 @@ def articles(r):
     yield 'index.html',front(r)
     for a in MARKET[r['slug']]:
         yield 'market/'+a['slug']+'.html',inside(r,a)
-    for a in r['articles']+r['archive']+[r['insight']]:
+    for a in r['articles']+r['archive']+[r['insight']]+r['reports']:
         yield path(a),inside(r,a)
+        if 'zh' in a:yield 'zh/'+a['slug']+'.html',inside(r,a,True)
 
 def build(out=root,local=False):
     hosts=json.loads((src/'origins.json').read_text())
@@ -46,6 +47,8 @@ def build(out=root,local=False):
         d=out/key
         (d/'assets').mkdir(parents=True,exist_ok=True)
         if local:
+            from desks import extras
+            extras(r,d,hosts[key])
             for pic in (root/key/'assets').glob('view-*.webp'):
                 shutil.copyfile(pic,d/'assets'/pic.name)
         write(d/'assets/site.css',(src/'editions.css').read_text())
@@ -54,5 +57,5 @@ def build(out=root,local=False):
                 markup=forward(external_page(markup,key,hosts[key],rel))
             write(d/rel,markup)
     if not local:
-        print('Built the GitHub directory and 160 forwards to the ten standalone sites.')
+        print('Built the GitHub directory and 195 forwards to the ten standalone sites.')
 if __name__=='__main__': build()

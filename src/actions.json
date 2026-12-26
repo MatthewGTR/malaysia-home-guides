@@ -1,0 +1,422 @@
+{
+  "kuala-lumpur": {
+    "house-prices": [
+      "At RM600,000, you were within reach of 2,403 recorded transfers despite the city benchmark topping RM830,000.",
+      "Start with your minimum floor area. Which sales in the building you like actually cleared both tests?"
+    ],
+    "below-300k": [
+      "A RM200,000 cap leaves just one Putrajaya transfer to study. The KL rebound gives you more evidence to work with.",
+      "Set the price checker to RM200,000, then RM300,000. Count how many extra transactions the higher ceiling captures in each territory."
+    ],
+    "million-ringgit": [
+      "The extra 325 deals can explain most of the spending surge even at last year’s average price.",
+      "If a seller cites the boom, ask for a higher price achieved on a comparable unit in the same development."
+    ],
+    "housing-types": [
+      "Setapak gained 117 apartment and condo sales while Batu lost 46. Selling conditions can diverge even within KL.",
+      "Find your reporting area in the district table and select condos and apartments before judging how busy your market was."
+    ],
+    "local-markets": [
+      "Batu’s sales lead grows once apartment and condo transactions come out. That matters if you are hunting for a landed home.",
+      "Pick one terrace type and see how much of Batu’s lead survives against the town centre."
+    ],
+    "commercial": [
+      "Two hotel and leisure deals brought in more than KL’s entire annual increase in commercial spending.",
+      "For a retail unit, ask which nearby shop lots changed hands, what floor they were on and whether they were occupied."
+    ],
+    "industrial": [
+      "A firm needing a row of adjoining units could easily overestimate the discount suggested by KL’s RM107 million decline.",
+      "Price the terraced units together, then divide the total by usable floor space. How does that compare with a detached site?"
+    ],
+    "putrajaya-sales": [
+      "Both middle sales landed between RM800,001 and RM900,000 even as Putrajaya’s average crossed RM1 million.",
+      "If you have RM900,000, ask which transactions below that limit match the precinct and number of bedrooms you need."
+    ],
+    "development-land": [
+      "A retreat in the centre can disguise more spending elsewhere in KL. The location of your plot changes the comparison.",
+      "Ask for each site’s area and permitted use. How much did buyers pay for each square metre they could develop?"
+    ],
+    "housing-stock": [
+      "Putrajaya’s apparent surplus of 10,100 quarters offers little comfort if you need the keys next month.",
+      "Ask which units in your chosen precinct are vacant, available for your move-in date and within your rent ceiling."
+    ]
+  },
+  "selangor": {
+    "house-prices": [
+      "An extra RM228 million spent across Selangor can coexist with a lower benchmark. A buyer could still pay less for a particular home.",
+      "Match last year’s and this year’s sales by district, property type and size before setting your offer."
+    ],
+    "below-300k": [
+      "The biggest jump came just beyond RM300,000. A small stretch in your budget may unlock only a fraction of that band.",
+      "Request the actual prices of homes near your limit before deciding whether an extra RM10,000 changes your options."
+    ],
+    "million-ringgit": [
+      "Similar sums above RM1 million conceal a much larger pool of smaller transactions in Selangor.",
+      "Looking on both sides of the KL boundary? Compare the number of sales in your own price band before picking a shortlist."
+    ],
+    "housing-types": [
+      "Hulu Selangor recorded 75 more single-storey terrace sales despite an unchanged residential total. That gives a family seeking one-level living more recent comparisons.",
+      "Ask for floor plans from those estates and check for steps between the parking bay, bedroom and bathroom."
+    ],
+    "local-markets": [
+      "Klang’s lead in taller terraces masks Gombak’s advantage in condos and apartments. Your housing type can reverse the shortlist.",
+      "Toggle between the two categories for Klang and Gombak. Which district has more recent transfers of the home you want?"
+    ],
+    "commercial": [
+      "Fewer shophouses sold, yet their combined value rose RM73 million. A nearby arcade could be following a different trend.",
+      "Check how the property was classified before using a retail lot as evidence for the price of an entire shophouse."
+    ],
+    "industrial": [
+      "A large share of the money went into bare industrial sites. A manufacturer looking to move in quickly faces a different market.",
+      "Separate the asking price of the plot from the cost and time needed to make it operational. Compare that sum with a ready building."
+    ],
+    "agricultural": [
+      "Two estate deals can move Selangor’s totals enough to distort a smallholder’s expectations.",
+      "Ask for the acreage and crop behind each nearby transfer. Is the quoted price per acre still attractive on similar ground?"
+    ],
+    "development-land": [
+      "Kuala Langat explains most of the slide, while Hulu Langat led on value. Mixing up those names changes the story completely.",
+      "Confirm the district on the parcel record before using either figure in a development proposal."
+    ],
+    "housing-stock": [
+      "Selangor gained more housing in raw numbers, but the margin per household tightened. A growing state total may still leave your commute unchanged.",
+      "Draw the boundary of a workable school and office run, then count only rentals inside it that are available when you need them."
+    ]
+  },
+  "johor": {
+    "house-prices": [
+      "Johor’s shrinking gap with the national benchmark can make RM500,000 look like a typical home budget. Some transfers within it were land alone.",
+      "Use the price checker’s range after excluding plots. Which of the remaining sales involved homes ready for occupation?"
+    ],
+    "below-300k": [
+      "At RM300,000 at least 2,838 transfers remain even after allowing for every vacant plot. The cheapest band offers much less certainty.",
+      "If your deposit leaves no construction budget, insist on seeing what stood on the property when the transfer took place."
+    ],
+    "million-ringgit": [
+      "153 extra high-end sales brought a much bigger change in total spending than in the price of the average deal.",
+      "For a valuation near RM1 million, include similar homes sold just below the threshold alongside those above it."
+    ],
+    "housing-types": [
+      "Only two residential condo or apartment deals were recorded in Kulai. A statewide search could quietly substitute JB prices for your own.",
+      "Check the classification of your block. If it is a serviced apartment, look in the commercial figures too."
+    ],
+    "local-markets": [
+      "Pontian’s single-storey terrace count stayed at 41 while taller terraces lost 152 deals. A district slowdown may miss your street entirely.",
+      "Ask how many homes in the same row or phase sold with the same number of storeys."
+    ],
+    "commercial": [
+      "Serviced apartments supplied 515 of Johor’s 545 additional commercial transfers. That can make a quiet retail market look busy.",
+      "Take serviced apartments and large complexes out separately. Which direction did sales of your kind of shop move?"
+    ],
+    "industrial": [
+      "The shift from JB to Batu Pahat replaced many transactions but little of the money lost on JB industrial plots.",
+      "For a factory move, compare built premises with similar access and floor area before adding vacant sites to your options."
+    ],
+    "agricultural": [
+      "One Kota Tinggi estate took almost half the state’s agricultural spending. Orchard owners have little reason to mark up their land on that evidence.",
+      "Find out how many acres changed hands in the comparison sale and whether the planting was at a similar stage."
+    ],
+    "development-land": [
+      "Development land spending rose sharply in JB while the Johor total fell. Statewide activity gives a poor guide to competition for a JB site.",
+      "Put the JB and Kulai parcels side by side by size and permitted use. Would the biggest cheque still command the highest price per acre?"
+    ],
+    "housing-stock": [
+      "The gap of 47,392 between the two increases cannot tell a cross-border worker how many places are available near the commute.",
+      "Check the first connection to work and the last one home for each available unit before comparing rent."
+    ]
+  },
+  "penang": {
+    "house-prices": [
+      "The terrace price gap narrowed from both sides. A family waiting for cheaper island options may find mainland alternatives have risen in the meantime.",
+      "Get fresh prices on both shores in the same week, then time the journey to work at your actual starting hour."
+    ],
+    "below-300k": [
+      "The band immediately above RM300,000 gained almost twice as many deals as the three lower bands together. Most of that momentum may be out of reach.",
+      "Split your affordable shortlist by shore. How many of the homes left would work for your shift in Bayan Lepas or Butterworth?"
+    ],
+    "million-ringgit": [
+      "Fewer than seven sales in every hundred were above RM1 million, yet those deals still drew over a quarter of the money.",
+      "If you are buying below that line, look at changes in your price band before asking for a discount based on the statewide fall."
+    ],
+    "housing-types": [
+      "Seberang Perai Utara alone had 359 single-storey terrace transfers against 46 across the island. A search for step-free living may be easier to research there.",
+      "Check which recent sales had a level entrance and a bathroom accessible from the main bedroom."
+    ],
+    "local-markets": [
+      "The mainland pulled ahead by 403 sales. That lead grew over three months and shrank over twelve, so your starting date matters.",
+      "Compare the five districts against the same quarter last year before treating a short rebound as a reason to hurry."
+    ],
+    "commercial": [
+      "The missing commercial deals were concentrated above RM1 million. Smaller buyers saw more transactions within their budget.",
+      "Ask which recent shop sales stayed below your ceiling and whether the price covered the whole premises or a single unit."
+    ],
+    "industrial": [
+      "Almost RM8.5 million per large industrial deal tells a factory owner little about the cost of another production line.",
+      "Measure usable production space separately from storage and yards. How much did each comparable buyer pay per usable square metre?"
+    ],
+    "agricultural": [
+      "Exactly 37 large agricultural deals in each quarter can still mean a very different mix of farms.",
+      "Before comparing a small plot with that rise in value, check how many of the 37 sales involved land of a similar size."
+    ],
+    "development-land": [
+      "More money spent on fewer sites gives a neighbourhood little certainty about how many new homes will follow.",
+      "Look for a planning application tied to the parcel. Does it specify residential use, the number of units and a construction timetable?"
+    ],
+    "housing-stock": [
+      "Nearly 50,000 additional households can put pressure on a school catchment even when total living quarters increase faster.",
+      "Count the rentals that would keep the school run on the same shore. What would a crossing add on a working morning?"
+    ]
+  },
+  "kedah-perlis": {
+    "house-prices": [
+      "A Kangar terrace still looks cheaper than Kedah’s benchmark. Kubang Pasu across the border actually comes in RM3,010 below Kangar.",
+      "Compare two streets with a similar drive to work and deduct any repairs each house needs from your budget."
+    ],
+    "below-300k": [
+      "The extra activity arrived above RM200,000. Families limited to RM100,000 had 82 fewer Kedah transactions to study than in the previous quarter.",
+      "Try your ceiling in Perlis as well. How much of the apparent choice remains once vacant plots are allowed for?"
+    ],
+    "million-ringgit": [
+      "Only 15 deals sat above RM1 million. For most owners the useful evidence lies among the 3,632 transfers between the two extremes.",
+      "Locate the RM100,000 interval around your asking price and check how many comparable homes sold inside it."
+    ],
+    "housing-types": [
+      "A single-storey buyer in Kuala Muda faces a quieter quarter after 747 sales, yet still has 40 more recent sales than a year earlier.",
+      "Compare both time periods in the district table before deciding whether the choice of one-floor homes is shrinking."
+    ],
+    "local-markets": [
+      "Kulim’s thousand-plus transfers offer less evidence for a bungalow or terrace than the headline suggests. Roughly one in five concerned bare land.",
+      "For a home near your shift, separate the estates already occupied from plots where a house still has to be built."
+    ],
+    "commercial": [
+      "A first-time shop buyer could be priced out on paper by the average alone. Just 27 purchases drew almost as much money as the remaining 391.",
+      "Ask which lower-value transfers included a whole shop, which covered a unit and which involved land."
+    ],
+    "industrial": [
+      "More than half of industrial buyers crossed RM1 million even as the average fell. A seven-figure budget now sits closer to the middle.",
+      "List the premises available below RM1 million and identify any that need substantial expenditure before production can start."
+    ],
+    "agricultural": [
+      "Perlis recorded more than twice as many farm transfers as housing deals. Even a busy register leaves the value of an individual field open.",
+      "Trace the boundaries and area of the parcel sold. Was the price for the whole holding or only an interest in it?"
+    ],
+    "development-land": [
+      "A buyer with RM100,000 still had 659 land transactions to investigate despite the fall in large purchases.",
+      "For the least expensive parcels, ask how much usable land remains after access and servicing needs are accounted for."
+    ],
+    "housing-stock": [
+      "Sharing an address can put two Perlis households in one living quarter. The apparent 16,300 gap says little about how many families want to move.",
+      "When checking demand for a new scheme, ask how many households are seeking a separate home at its proposed price."
+    ]
+  },
+  "perak": {
+    "house-prices": [
+      "A statewide price dip could give you false bargaining confidence in Batang Padang, where the terrace figure moved up.",
+      "What would the RM99,150 benchmark gap look like for two terraces with the same land area and condition in Kinta and Batang Padang?"
+    ],
+    "below-300k": [
+      "Perak lost 452 transfers up to RM100,000, yet at RM300,000 even the conservative count cleared half of all transactions.",
+      "Move the ceiling one step at a time. Which band supplies most of the sales you could realistically consider?"
+    ],
+    "million-ringgit": [
+      "Eleven extra seven-figure purchases coincided with a 44% fall in their average size. Two busy quarters can attract very different buyers.",
+      "Compare the latest average with the same quarter last year before using the previous quarter as a negotiating anchor."
+    ],
+    "housing-types": [
+      "Kinta drove the increase, but one-storey homes formed a bigger share of Manjung’s terrace sales. That distinction matters for retirement searches.",
+      "Choose whether you want the longest list of recent comparisons or an area where one-storey layouts are more common among sales."
+    ],
+    "local-markets": [
+      "Larut Matang gained 43 transactions once plots were excluded. A homeowner could mistake a land slowdown for a collapse in house sales.",
+      "Check the vacant-plot row first, then select the exact type of home you own and compare the two years."
+    ],
+    "commercial": [
+      "Nearly a third of Perak’s commercial purchases accounted for just three sen per ringgit spent. Cheap entries can dominate a search by count.",
+      "For a deal near the RM46,000 group average, request the title particulars and check exactly what was transferred."
+    ],
+    "industrial": [
+      "The RM100,001 to RM200,000 band grew from ten deals to 51. Smaller industrial buyers faced a much busier market than the headline implies.",
+      "Find out whether those transactions offered usable workshops or sites that still needed construction."
+    ],
+    "agricultural": [
+      "A RM44,000 entry in the cheapest band could represent a share in a parcel. It tells a prospective farmer little about the cost of an entire holding.",
+      "Read the registered share alongside the lot area before dividing any price by the acreage."
+    ],
+    "development-land": [
+      "Most purchases cost no more than RM200,000, despite an average above RM500,000. Pricing a small site at the average could put it in a different market.",
+      "Ask for three nearby sales with recorded areas and work out a separate price per acre for each."
+    ],
+    "housing-stock": [
+      "Perak gained 142 quarters per 100 additional households. A family needing an Ipoh address may see little benefit from construction elsewhere.",
+      "Mark the furthest walk your household can manage from school or a clinic and check which homes inside that area are available."
+    ]
+  },
+  "negeri-sembilan-melaka": {
+    "house-prices": [
+      "Jasin supplied almost two thirds of Melaka’s missing sales. A seller in another district could misread the scale of the local slowdown.",
+      "Check the date of each nearby sale. Which examples still reflect the market after activity eased?"
+    ],
+    "below-300k": [
+      "At RM180,000 you sit in the Melaka band that fell from 1,211 sales to 603 in a year. The steady quarterly total up to RM300,000 hides that loss.",
+      "Compare the same price bracket across the state line before spending a weekend viewing homes in only one state."
+    ],
+    "million-ringgit": [
+      "Buyers looking just below RM1 million were in a band where Negeri Sembilan sales more than doubled. The move stopped one band lower.",
+      "Ask for the most recent prices between RM900,001 and RM1 million before treating a seven-figure asking price as settled."
+    ],
+    "housing-types": [
+      "For families wanting one floor, Jasin’s narrower terrace gap can sound encouraging. Both layouts actually recorded fewer transfers.",
+      "Check the latest count for your preferred layout in each Melaka district and plan viewings where there is recent price evidence."
+    ],
+    "local-markets": [
+      "Port Dickson accounted for much of the decline. Even among single-storey terraces, Jempol gained sales as Rembau lost them.",
+      "Which district is relevant to your valuation? Compare its terrace row with Seremban’s before using the state trend."
+    ],
+    "commercial": [
+      "Two large transactions changed the commercial headline, while sales of shops with two to two and a half storeys held at exactly 184.",
+      "Ask how many of those shop sales came from the same trading area and included comparable upper-floor space."
+    ],
+    "industrial": [
+      "Vacant plots explain RM464 million of the RM487 million industrial decline. Buyers of terraced factories and warehouses saw more deals and higher spending.",
+      "For a ready unit, compare its loading access and usable floor space with other built premises sold recently."
+    ],
+    "agricultural": [
+      "Two estate transfers took a quarter of farm spending while both durian and oil palm holdings attracted less money.",
+      "Compare your land with planted parcels of the same crop and maturity. What area did each recorded price cover?"
+    ],
+    "development-land": [
+      "A landowner in Melaka Tengah saw the average deal shrink while Alor Gajah’s rose. The state figure sits between two opposing moves.",
+      "Check several parcels on the same side of the district boundary and compare both plot area and intended use."
+    ],
+    "housing-stock": [
+      "The additional 37,703 households tell a landlord little about demand for a particular street near a Seremban school.",
+      "Find out how many similar units in walking distance signed leases recently and how long each stood empty."
+    ]
+  },
+  "east-coast": {
+    "house-prices": [
+      "Only RM641 separates Pahang and Kelantan’s benchmarks. The cost of one repair could reverse the ranking for a buyer.",
+      "Get a repair estimate for each shortlisted home and compare the total cost of moving in."
+    ],
+    "below-300k": [
+      "At least six of every ten affordable Terengganu entries were plots. A family needing a roof immediately has far fewer options to investigate.",
+      "Use the lower and upper estimates for sales excluding land in all three states before choosing where to start."
+    ],
+    "million-ringgit": [
+      "Pahang recorded 688 sales from RM200,001 to RM300,000. Buyers in that range have a much larger comparison pool than those above RM1 million.",
+      "Narrow those records to your district, then check whether they involved a house, a unit or an empty site."
+    ],
+    "housing-types": [
+      "Pasir Puteh added 41 single-storey terrace transfers while Machang lost 13. Machang’s overall gain was driven by land.",
+      "For a family wanting an existing terrace, check the single-storey line before comparing travel times between districts."
+    ],
+    "local-markets": [
+      "Removing plots puts Kemaman ahead. Its single-storey terrace count actually climbed to 160 as apartment transactions fell to one.",
+      "Select your preferred layout in the district comparison. Would you still start the search in Marang?"
+    ],
+    "commercial": [
+      "Pahang’s commercial slide owes much to two complexes. For ordinary shops, the average eased even as sales rose from 110 to 125.",
+      "Separate the 41 Kuantan shop sales from those elsewhere and ask which involved a comparable row and frontage."
+    ],
+    "industrial": [
+      "Only one of Rompin’s 20 industrial transfers fell outside the plot category. Premises ready for machinery may be hard to value from those deals.",
+      "Ask the seller for a comparable building sale and a separate estimate of what the land alone would cost."
+    ],
+    "agricultural": [
+      "The Lojing estate alone was worth almost twice Kelantan’s annual increase. Paddy owners faced fewer completed deals in their own category.",
+      "For a paddy parcel, compare nearby fields by acreage and water access before accepting an estate-based valuation."
+    ],
+    "development-land": [
+      "Bachok and Tumpat both slowed over the quarter, yet Bachok still recorded 26 more transfers than a year earlier.",
+      "Check the prior-year figure alongside the latest quarter. Does the slowdown persist over both comparisons in your district?"
+    ],
+    "housing-stock": [
+      "The addition of 35,251 quarters still left slightly fewer per household. There is no way to pick out the vacant rentals in Marang from that ratio.",
+      "Ask which addresses you could actually occupy this month and whether the quoted rent covers the entire home."
+    ]
+  },
+  "sabah-labuan": {
+    "house-prices": [
+      "Sabah buyers saw the benchmark rise by RM19,839. A family weighing a move across the state border saw just RM2,673 come off the gap.",
+      "Price the same size and type of home near both workplaces. How much of the state gap survives that comparison?"
+    ],
+    "below-300k": [
+      "Labuan recorded only 41 sales within RM300,000. A single extra deal either side of that ceiling could reverse its ranking against Sabah.",
+      "Start with those 41. How many were apartments in blocks where you would be willing to live?"
+    ],
+    "million-ringgit": [
+      "At the lower end, 728 completed deals give buyers a much bigger pool of possible comparisons, even though 85 high-end transfers carried more money.",
+      "Find the nearest three sales in your building or street and check which included extra land or parking."
+    ],
+    "housing-types": [
+      "For a Tawau apartment owner, a statewide condo lead comes down to just nine local sales. One unusual building can skew a sample that small.",
+      "Look back several quarters for sales in your block. Keep a separate list for units of similar floor area in neighbouring buildings."
+    ],
+    "local-markets": [
+      "Penampang and Putatan added 14 detached house deals. The area around Sandakan managed 14 in total, despite similar gains across all housing.",
+      "Ask which of those detached homes shared your lot size and road access before settling on an asking price."
+    ],
+    "commercial": [
+      "One RM85 million complex outsold all 168 shop units and retail lots combined by value. Kota Kinabalu still offers 109 smaller deals to investigate.",
+      "For a shopfront, narrow those sales to the same floor and street. How many have comparable frontage?"
+    ],
+    "industrial": [
+      "Equal counts of vacant plots and industrial buildings make a neat comparison. The RM5 million gap could look very different once you account for acreage.",
+      "Request site areas for the 11 vacant plots and separate the cost of getting the land ready from the price of buying it."
+    ],
+    "agricultural": [
+      "Ten estate transfers dominated spending while smaller buyers saw much of the extra activity in vacant land. The two groups call for different price comparisons.",
+      "Pull the sales for vacant parcels in the same district and work out the price per acre for plots with similar road access."
+    ],
+    "development-land": [
+      "Tawau gained 135 transfers while spending fell. A cluster of adjoining titles could make a single proposal look like a wave of projects.",
+      "Plot the lot numbers on a map. Which groups share a boundary, a buyer or a planning application?"
+    ],
+    "housing-stock": [
+      "Labuan’s gap of 2,400 between households and living quarters leaves an important question for landlords. How many households sharing a home want their own lease?",
+      "At the next viewing, ask prospective tenants what size of home they need and what monthly rent would make moving possible."
+    ]
+  },
+  "sarawak": {
+    "house-prices": [
+      "A family capped at RM400,000 still has a sizeable market to explore. Even under the most cautious count, at least 1,576 deals in budget fell outside the vacant plot category.",
+      "Choose a division and ask for the within-budget sales of completed homes there. How many match the number of bedrooms you need?"
+    ],
+    "below-300k": [
+      "The price bands on either side of RM300,000 were almost equally busy. A hard ceiling at that figure leaves 555 sales in the next band out of your search.",
+      "Hold your budget steady and compare what the same amount buys one neighbourhood farther out. Which features would you gain or give up?"
+    ],
+    "million-ringgit": [
+      "The highest bracket gained RM16.5 million with three fewer deals. An owner pricing a home just over RM1 million could be misled by much larger sales higher up.",
+      "Ask for the individual prices closest to RM1 million and see how tightly they cluster."
+    ],
+    "housing-types": [
+      "Sibu’s four-to-one lead for taller terraces widened as sales fell for both types. In Miri, both gained ground and single-storey homes kept their lead.",
+      "If you need ground-floor living, check how many single-storey terraces changed hands in the actual estate you are considering."
+    ],
+    "local-markets": [
+      "Kuching’s share of condo deals rose to 79% even as it lost three sales. A seller there could still face a quieter market than last year.",
+      "Count recent transfers in your building alongside the units currently advertised. Are several listings for the same unit?"
+    ],
+    "commercial": [
+      "Sarawak gained only one commercial deal overall once serviced apartments are set aside. For a retailer, the fall in shop and retail lot sales is the closer comparison.",
+      "Check the shop lots along your intended trading street. Which were sold with tenants and which were offered vacant?"
+    ],
+    "industrial": [
+      "Just 11 Bintulu land deals set an unusually high starting point for the statewide decline. That makes the headline a weak basis for a discount on a working factory.",
+      "Compare completed factory sales in the same industrial area and price the usable floor space separately from any spare yard."
+    ],
+    "agricultural": [
+      "The loss of 336 horticulture and vegetable land sales explains the entire net decline in transfers. It tells a grower little about the harvest on a particular field.",
+      "For a working plot, request recent crop records and check the water supply during a site visit."
+    ],
+    "development-land": [
+      "Bintulu climbed past Miri and Sibu in deal count as its spending rose by RM101 million. The swing in Kuching nearly cancelled that gain in the state total.",
+      "Trace the Bintulu transfers by site and size. Did the additional spending reach several neighbourhoods or concentrate in one large parcel?"
+    ],
+    "housing-stock": [
+      "For every 100 extra households, Sarawak added 227 living quarters. A worker relocating to Bintulu still needs to know how many are available within reach of the job.",
+      "Draw a realistic travel radius around the workplace and confirm which homes inside it can be occupied by your start date."
+    ]
+  }
+}

@@ -7,8 +7,10 @@ import json
 NEWS=json.loads((Path(__file__).resolve().parents[1]/'src/news.json').read_text())
 SPONSOR='Sponsored by Ursa Warrior Technology Sdn Bhd'
 INSIGHTS=json.loads((Path(__file__).resolve().parents[1]/'src/insights.json').read_text())
+REPORTS=json.loads((Path(__file__).resolve().parents[1]/'src/reports.json').read_text())
 def editions(regions):
     for r in regions:
+        r['reports']=REPORTS[r['slug']]
         r['archive']=r['articles']
         for feature in r['archive']:feature['channel']='guides'
         r.update(NEWS[r['slug']])
@@ -23,6 +25,8 @@ def sources(a):
     if 'sources' not in a:return ''
     assert len(a['sources'])==len(a['evidence'])
     links=''.join(f'<li><a href="{e(url)}">{e(label)}</a></li>' for url,label in zip(a['sources'],a['evidence']))
+    if a.get("bm"):
+        return f'<section class="sources"><ul>{links}</ul><p>We compared the records above. Scenarios illustrate the decisions a household might face. Check for subsequent changes with the source agency.</p></section>'
     if a.get("channel")=="insights":
         return f'<section class="sources"><ul>{links}</ul><p>Our calculations use the periods and geographic boundaries identified in the article. Population and income estimates are rounded.</p></section>'
     return f'<section class="sources"><ul>{links}</ul><p>We reviewed published records and local coverage. Residents’ accounts come from the outlets credited here. The date above is the publication date of our analysis.</p></section>'

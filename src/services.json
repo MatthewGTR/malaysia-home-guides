@@ -1,0 +1,51 @@
+{
+ "sabah-labuan": [
+  [
+   "Sabah water notices",
+   "https://water.sabah.gov.my/notice",
+   "Open the attachment for your district and check “Kawasan terjejas” for the full list of streets."
+  ],
+  [
+   "Report an interruption",
+   "https://careline.water.sabah.gov.my/",
+   "Use JANS Careline for a Sabah water complaint and keep your report number."
+  ],
+  [
+   "Labuan water office",
+   "https://www.pl.gov.my/hubungi/nombor-penting",
+   "Labuan Corporation lists 087-410200 for the island’s water department under item 7."
+  ],
+  [
+   "Labuan and Menumbok ferries",
+   "https://galaxyferry.com/",
+   "Check vehicle space, passenger bookings and counter numbers for Galaxy and Blue Ocean sailings."
+  ]
+ ],
+ "sarawak": [
+  [
+   "Apply for help with rent",
+   "https://hdc.sarawak.gov.my/web/subpage/webpage_view/139",
+   "Read HDC’s rental scheme information and choose “SRAS Application” to start an application."
+  ],
+  [
+   "Rural water notices",
+   "https://jbalb.sarawak.gov.my/web/subpage/announcement_list/",
+   "For areas served by JBALB, check the district and date on planned and emergency water notices."
+  ],
+  [
+   "Sarawak Water customer help",
+   "https://sarawakwater.com/faq",
+   "If Sarawak Water supplies your address, check its guidance on water interruptions and service issues."
+  ],
+  [
+   "Land rent and applications",
+   "https://elasis.sarawak.gov.my/",
+   "Use eRent for land rent and premiums or the Land and Survey Department’s application enquiry service for an existing case."
+  ],
+  [
+   "Land and strata titles",
+   "https://elasis.sarawak.gov.my/page-0-9-19-Land-Strata-Title.html",
+   "Compare a printout with an extract before paying for title information through eSearch."
+  ]
+ ]
+}

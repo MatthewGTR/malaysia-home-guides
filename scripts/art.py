@@ -6,7 +6,7 @@ def source(x):
     return f'<a href="{e(x["source"])}">{e(x["author"])}</a> · <a href="{e(x["link"])}">{e(x["license"])}</a>'
 
 def asset(r,key):
-    return PHOTOS[r['slug']]['new' if key==r['insight']['slug'] else key]
+    return PHOTOS[r['slug']][next((a['photoKey'] for a in r['reports'] if a['slug']==key), 'new' if key==r['insight']['slug'] else key)]
 
 def picture(r,index,pre=''):
     x=asset(r,index)
@@ -24,7 +24,7 @@ def credits(r,stories):
 
 def spotlight(r,code):
     a=r['insight']
-    return f'''<section id="insights" class="focus focus{code}">{picture(r,a['slug'])}<div><span class="rubric">In the data &nbsp; / &nbsp; {e(a["category"])}</span><h2><a href="{path(a)}">{e(a["title"])}</a></h2><p>{e(a["deck"])}</p><a href="{path(a)}" class="focuslink">See the numbers <span aria-hidden="true">↗</span></a></div></section>'''
+    return f'''<section id="insights" class="focus focus{code}">{picture(r,a['slug'])}<div><span class="rubric">In the data &nbsp; / &nbsp; {e(a["category"])}</span><h2><a href="{path(a)}">{e(a["title"])}</a></h2><p>{e(a["deck"])}</p><a href="{path(a)}" class="focuslink">See the numbers <span aria-hidden="true">↗</span></a><a class="han" lang="zh-Hans" href="zh/{a['slug']}.html">{e(a['zh'][0])} →</a></div></section>'''
 
 # The values plotted are from the tables or the calculations explained in the feature.
 def graphic(r):

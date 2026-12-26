@@ -46,18 +46,27 @@ The sponsor disclosure is retained on every regional page. Each site is static a
 
 Maintain genuinely distinct local content. Verify factual, regulatory and financial claims against reliable current sources before publication. Caption photographs by location. Avoid implying a regional scene shows a specific incident or a property available for sale. Do not invent listings, prices, testimonials, legal assurances, claims of independent third-party endorsement, affiliations or conversion metrics. Clearly identify material commercial relationships if publishing any promotional or sponsored content. Keep all internal marketing strategies and credentials out of this public repository.
 
-Use the order in each entry of `src/news.json` to select the lead and three supporting stories. Indices 0 and 1 refer to the two news articles and 2 and 3 to the two neighbourhood features. Keep the lead, cover, headline and description aligned.
+The ordering in `src/news.json` sets the local news sequence. The KL, Southern and Sabah editions lead with the first new regional report. Indices 0 and 1 refer to the two news articles and 2 and 3 to the two neighbourhood features. Keep the lead, cover, headline and description aligned.
 
-Maintain the 15 article photographs per region in the regional assets folder and src/photographs.json. Preserve author, source page, licence, caption and local WebP file. Display crops use CSS. Each article uses its photograph as its social preview. The new key identifies the feature in src/insights.json. Update that feature, calculation notes and the corresponding chart in scripts/art.py together.
+Maintain one photograph for each distinct report in the regional assets folder and src/photographs.json. Preserve author, source page, licence, caption and local WebP file. Display crops use CSS. Each article uses its photograph as its social preview. The new key identifies the feature in src/insights.json. Update that feature, calculation notes and the corresponding chart in scripts/art.py together.
 
 Market articles and chart data are in src/market.json. Source workbooks are linked per story. Q3 2026 figures are preliminary. Update reporting periods, bylines, publication dates, numbers and analysis together.
 
-Regional layouts and story selection live in scripts/editions.py and src/editions.css. Run python3 scripts/build.py followed by python3 scripts/validate.py to check links, the 15 article layouts per region and duplicate market copy.
+Regional layouts and story selection live in scripts/editions.py and src/editions.css. Run python3 scripts/build.py followed by python3 scripts/validate.py to check links, the layouts for each edition and duplicate market copy.
 
 
 ## Story tools and discovery
 
-- The directory search in `scripts/finder.py` runs in the browser. It builds a compact keyword index of the 150 articles at generation time.
-- `scripts/reader.py` holds the deployed root URL for social previews. Standalone site exports replace this path with the matching origin from `src/origins.json`. Article sharing uses the current page URL. Cost and time examples run locally and discard entered amounts on reload.
+- The directory search in `scripts/finder.py` runs in the browser. It builds a compact keyword index of the 162 stories and 23 Chinese editions at generation time.
+- `scripts/reader.py` holds the deployed root URL for social previews. Standalone site exports replace this path with the matching origin from `src/origins.json`. Article sharing uses the current page URL. Cost and time examples run locally. Readers may save two comparison scenarios per site in browser storage and clear them on demand.
 - `src/budgets.json` uses NAPIC transaction tables for the 16 markets, with the source URLs and table identifiers attached to each. The three rows represent Q3 2025, Q2 2026 and preliminary Q3 2026 in that order. Each row contains ten consecutive RM100,000 bands followed by the count over RM1 million. The corresponding plots entry gives the number of vacant residential plots at all prices. Reconcile both tables before updating the series and article text together.
 - `scripts/budgets.py` derives lower and upper bounds for the number of transactions after excluding plots. These limits cannot establish the condition or availability of any home.
+
+
+## Local editions and languages
+
+- `src/reports.json` contains the 12 new reports. Each includes evidence links, reporting periods, local context, a comparison table, a Chinese column and a Bahasa Malaysia summary. Update the matching visual in `scripts/desks.py` when underlying figures change. The Kuching rent feature in `src/regions.json` uses the same language options.
+- The 10 features in `src/insights.json` also have Chinese editions. Each Chinese version has a static address under `zh/`, a dedicated title and sharing description, and the same source trail and local photograph as the English version.
+- `src/actions.json` holds two reader takeaways for each of the 100 market stories. `src/services.json` and `src/rents.json` supply utility and housing links. Check all dated information with its original agency before a refresh.
+- `scripts/desks.py` generates edition and local RSS feeds, regional calculators and reading lists. Update the issue date in the feeds and article template when publishing new material. The feed identifier and on-device revision badge reflect changes to the story. Keep each area's feed number stable.
+- The budget examples, saved stories and feed controls use `src/desks.js`. Reader preferences stay in browser storage. These tools do not register email addresses, trigger messages, track visitors or request credentials.

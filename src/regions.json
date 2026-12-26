@@ -1,1308 +1,1353 @@
 [
-  {
-    "id": "R01",
-    "slug": "kuala-lumpur",
-    "name": "Kuala Lumpur & Putrajaya",
-    "short": "Kuala Lumpur",
-    "headline": "Find a home that fits your city life.",
-    "description": "Practical guides for comparing homes, neighbourhoods and everyday travel in Kuala Lumpur and Putrajaya.",
-    "focus": [
-      "Daily travel and neighbourhood fit",
-      "Apartment and landed-home decisions",
-      "Viewing and comparison checklists"
+ {
+  "id": "R01",
+  "slug": "kuala-lumpur",
+  "name": "Kuala Lumpur & Putrajaya",
+  "short": "Kuala Lumpur",
+  "headline": "Find a home that fits your city life.",
+  "description": "Practical guides for comparing homes, neighbourhoods and everyday travel in Kuala Lumpur and Putrajaya.",
+  "focus": [
+   "Daily travel and neighbourhood fit",
+   "Apartment and landed-home decisions",
+   "Viewing and comparison checklists"
+  ],
+  "areas": "Kuala Lumpur, Putrajaya and surrounding urban neighbourhoods",
+  "articles": [
+   {
+    "slug": "first-home-search-kuala-lumpur",
+    "title": "The pavement runs out on the way to Semantan MRT",
+    "deck": "At street level, two adjacent stops on the Kajang Line tell a story about what can happen to the five-minute walk a tenant pays extra for.",
+    "category": "The walk to work",
+    "sections": [
+     [
+      "",
+      "Semantan MRT has tactile paving, a ramp and a lift with low buttons that a wheelchair user can reach. Those are among the features MRT Corp lists for the station on Jalan Semantan. Try tracing the pavement from there towards the HRD Corp building."
+     ],
+     [
+      "",
+      "In November 2026, road safety researcher Law Teik Hua told The Star that the path ended before commuters reached the building. The remaining stretch put people on the road beside fast-moving traffic. A photograph accompanying the report showed pedestrians walking along the main road."
+     ],
+     [
+      "One stop away, a van replaced a bridge",
+      "At Pusat Bandar Damansara in March 2023, a different break in the route had a timetable of its own. A pedestrian bridge on Jalan Johar closed for construction. City Hall put on a shuttle between DC Mall and the MRT."
+     ],
+     [
+      "",
+      "A Medan Damansara resident identified as Chelsea told StarMetro that vans came about ten minutes apart. With extra stops to collect passengers, she found walking faster. That was her experience during the closure. It illustrates how a single missing crossing can put a short journey at the mercy of a timetable."
+     ],
+     [
+      "What a detour costs a renter",
+      "For a commuter, the size of that gap is easiest to understand in hours. An extra six minutes each way over 20 return journeys adds up to four hours a month. A single awkward crossing near home can take as much time as several journeys on the train."
+     ],
+     [
+      "",
+      "When two flats compete on distance to the MRT, ask each agent to draw the route a wheelchair user could take from the residents’ gate to the station ramp. The place the pen has to leave the pavement is where the comparison gets interesting."
+     ]
     ],
-    "areas": "Kuala Lumpur, Putrajaya and surrounding urban neighbourhoods",
-    "articles": [
-      {
-        "slug": "first-home-search-kuala-lumpur",
-        "title": "The pavement runs out on the way to Semantan MRT",
-        "deck": "At street level, two adjacent stops on the Kajang Line tell a story about what can happen to the five-minute walk a tenant pays extra for.",
-        "category": "The walk to work",
-        "sections": [
-          [
-            "",
-            "Semantan MRT has tactile paving, a ramp and a lift with low buttons that a wheelchair user can reach. Those are among the features MRT Corp lists for the station on Jalan Semantan. Try tracing the pavement from there towards the HRD Corp building."
-          ],
-          [
-            "",
-            "In November 2026, road safety researcher Law Teik Hua told The Star that the path ended before commuters reached the building. The remaining stretch put people on the road beside fast-moving traffic. A photograph accompanying the report showed pedestrians walking along the main road."
-          ],
-          [
-            "One stop away, a van replaced a bridge",
-            "At Pusat Bandar Damansara in March 2023, a different break in the route had a timetable of its own. A pedestrian bridge on Jalan Johar closed for construction. City Hall put on a shuttle between DC Mall and the MRT."
-          ],
-          [
-            "",
-            "A Medan Damansara resident identified as Chelsea told StarMetro that vans came about ten minutes apart. With extra stops to collect passengers, she found walking faster. That was her experience during the closure. It illustrates how a single missing crossing can put a short journey at the mercy of a timetable."
-          ],
-          [
-            "What a detour costs a renter",
-            "For a commuter, the size of that gap is easiest to understand in hours. An extra six minutes each way over 20 return journeys adds up to four hours a month. A single awkward crossing near home can take as much time as several journeys on the train."
-          ],
-          [
-            "",
-            "When two flats compete on distance to the MRT, ask each agent to draw the route a wheelchair user could take from the residents’ gate to the station ramp. The place the pen has to leave the pavement is where the comparison gets interesting."
-          ]
-        ],
-        "context": [
-          "Where the route breaks",
-          [
-            "Semantan",
-            "A November 2026 report identified the path towards HRD Corp."
-          ],
-          [
-            "Pusat Bandar Damansara",
-            "A Jalan Johar bridge closure prompted a shuttle in 2023."
-          ],
-          [
-            "4 hours",
-            "Monthly extra travel in the six-minute detour example."
-          ]
-        ],
-        "sources": [
-          "https://www.mymrt.com.my/projects/kajang-line/stations/semantan/",
-          "https://www.thestar.com.my/news/nation/2026/11/01/a-stretch-for-commuters",
-          "https://www.klia2.info/news/2023/risking-it-en-route-to-mrt-station/"
-        ],
-        "evidence": [
-          "MRT Corp · Accessibility features at Jalan Semantan station.",
-          "The Star · 1 November 2026. Law Teik Hua on the incomplete route towards HRD Corp.",
-          "StarMetro via klia2.info · 16 March 2023. The bridge closure, temporary shuttle and Chelsea’s experience."
-        ]
-      },
-      {
-        "slug": "apartment-or-landed-home",
-        "title": "At Batu Muda, the stairs were quicker even with a gas cylinder",
-        "deck": "A fourth-floor resident once preferred to carry his cooking gas upstairs. Three years later City Hall finished replacing 21 lifts. What would tell him it was worth waiting for one again?",
-        "category": "Life upstairs",
-        "sections": [
-          [
-            "",
-            "For Mohd Rizal Ahmad, the choice between the stairs and the lift at PPR Batu Muda was easy. In July 2022, he told Sinar Harian that even carrying a gas cylinder to his fourth-floor home was faster than waiting. Neighbour M. Selvamani raised the question of what people with health problems were supposed to do."
-          ],
-          [
-            "",
-            "Block D had three lifts on paper. The block leader, Abdul Khalid Abdul Karim, described one that had been out for six months, a fireman’s lift that residents could take up but could not use to come back down, and a third that kept breaking down."
-          ],
-          [
-            "What RM11.69 million bought",
-            "Kuala Lumpur City Hall says it completed the replacement of 21 lifts across the seven blocks in October 2025. When DBKL detailed the work on 26 September 2026, the new lifts were still within their defects liability period."
-          ],
-          [
-            "",
-            "That timing explains a potential puzzle in the announcement. Of the RM28.12 million that City Hall set out for Batu Muda, nearly 42% was for lifts it had already replaced. The same figure included an estimated RM9.1 million for painting planned for 2027."
-          ],
-          [
-            "The ride back down",
-            "More than 10,000 people live in the estate. The public spending record tells them when the new equipment went in. It gives no breakdown of time out of service by block."
-          ],
-          [
-            "",
-            "The old trouble with the fireman’s lift suggests a question that a count of working lifts can miss. Last month, for how many hours did an upper-floor resident have no way down to the lobby except the stairs? Anyone with a morning hospital appointment knows why the direction matters."
-          ]
-        ],
-        "context": [
-          "Three dates behind the allocation",
-          [
-            "July 2022",
-            "Block D residents described repeated failures."
-          ],
-          [
-            "October 2025",
-            "DBKL completed the lift replacements."
-          ],
-          [
-            "2027",
-            "The proposed year for repainting, included in the same budget."
-          ]
-        ],
-        "sources": [
-          "https://www.sinarharian.com.my/ampArticle/211053",
-          "https://www.dbkl.gov.my/berita-acara/rm2812-juta-perkasa-penyelenggaraan-dan-naik-taraf-ppr-batu-muda",
-          "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/lebih-10000-penghuni-ppr-batu-muda-nikmati-kemudahan-asas-lebih-baik/"
-        ],
-        "evidence": [
-          "Sinar Harian · 13 July 2022. Interviews with Batu Muda residents and the Block D leader.",
-          "DBKL · 26 September 2026. Completed and proposed works at the seven blocks.",
-          "RTM · 26 September 2026. The mayor’s breakdown of the RM28.12 million allocation."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "R02",
-    "slug": "selangor",
-    "name": "Selangor",
-    "short": "Selangor",
-    "headline": "A better home starts with a better neighbourhood fit.",
-    "description": "Research the places, daily routes and household priorities that matter across Selangor.",
-    "focus": [
-      "Compare real weekday routines",
-      "Assess neighbourhood access",
-      "Build a practical home shortlist"
+    "context": [
+     "Where the route breaks",
+     [
+      "Semantan",
+      "A November 2026 report identified the path towards HRD Corp."
+     ],
+     [
+      "Pusat Bandar Damansara",
+      "A Jalan Johar bridge closure prompted a shuttle in 2023."
+     ],
+     [
+      "4 hours",
+      "Monthly extra travel in the six-minute detour example."
+     ]
     ],
-    "areas": "Petaling Jaya, Subang Jaya, Shah Alam, Klang and other Selangor communities",
-    "articles": [
-      {
-        "slug": "compare-neighbourhoods-selangor",
-        "title": "Why Wednesday can fool you about parking in PJ’s Section 11",
-        "deck": "One restaurant’s day off gave the streets around Jalan Bukit a breather. Residents and traders both asked for a two-hour limit. Where would that leave someone spending the day at the hospital?",
-        "category": "Street parking",
-        "sections": [
-          [
-            "",
-            "Thinking of renting near Jalan Bukit 11/2? It makes a difference which day you get the keys for a viewing. When StarMetro investigated parking in Petaling Jaya’s Section 11 in May, it spotted a break in the congestion on Wednesdays. Chuan Lee restaurant was closed."
-          ],
-          [
-            "",
-            "A restaurant can explain one quiet day. It takes a second neighbour to explain why spaces can be hard to find long before lunch. Section 11 Residents Association chair Dr Renuka Yogalingam said visitors and staff at nearby University Malaya Medical Centre occupied bays for much of the day."
-          ],
-          [
-            "The same request, seven months apart",
-            "Yogalingam told the paper that traders wrote to Petaling Jaya City Council on 10 March 2025 seeking a two-hour limit on Jalan 11/4. The residents’ association backed the request in a letter that October. Over eight hours, one bay could accommodate four consecutive two-hour visits. The person who needs to stay at the hospital all day would still need somewhere else to park."
-          ],
-          [
-            "",
-            "Former councillor Kavin Thayalan had suggested creating bays on the shoulder near Grand City restaurant. He recalled objections from residents worried about vehicles outside their homes and the prospect of lorries moving in."
-          ],
-          [
-            "After six, even the use of a bay can change",
-            "In December the mayor explained a citywide rule. With approval, eateries could use adjoining parking bays for tables during the 6pm to 3am session. There is no suggestion here that any specific Section 11 restaurant holds that permit."
-          ],
-          [
-            "",
-            "For a household with a second car, the revealing visit is on a busy dinner night. Start at the gate with the house key in hand. Where could the second driver leave the car until morning?"
-          ]
-        ],
-        "context": [
-          "Three competing uses for the kerb",
-          [
-            "All day",
-            "Hospital parking described by the residents’ association."
-          ],
-          [
-            "Two hours",
-            "A proposed limit for faster turnover on Jalan 11/4."
-          ],
-          [
-            "6pm to 3am",
-            "The city’s outdoor dining window for approved parking bays."
-          ]
-        ],
-        "sources": [
-          "https://www.thestar.com.my/metro/metro-news/2026/05/05/parking-solutions-needed-in-section-11",
-          "https://www.thestar.com.my/metro/metro-news/2026/12/01/mbpj-issues-new-outdoor-dining-rules",
-          "https://www.thestar.com.my/metro/metro-news/2026/12/12/mbpj-finalises-fees-rules-for-outdoor-dining"
-        ],
-        "evidence": [
-          "StarMetro · 5 May 2026. Site observations, interviews and the two requests to MBPJ.",
-          "StarMetro · 1 December 2026. The mayor explains the approved times and locations for outdoor dining.",
-          "StarMetro · 12 December 2026. The permit charges and restaurant associations’ response."
-        ]
-      },
-      {
-        "slug": "weekday-route-checklist",
-        "title": "800 pedestrians in 90 minutes on the school walk from Taman Bahagia",
-        "deck": "The route to SMK Taman SEA is only 500 metres. Researchers recorded vehicles doing up to 85km/h. Then the deadline for fixing the walk shifted.",
-        "category": "School streets",
-        "sections": [
-          [
-            "",
-            "A pedestrian every seven seconds. That is the pace implied by a count of roughly 800 people over 90 minutes on the route between Taman Bahagia LRT and SMK Taman SEA. Imagine trying to turn a car across that stream at the end of the school day."
-          ],
-          [
-            "",
-            "When Petaling Jaya’s school street project was announced in July, a second finding stood out. Of 344 people surveyed, 76.2% felt unsafe on the route. The study recorded vehicles travelling at up to 85km/h. Plans for Jalan SS2/3 and Jalan 21/37 called for a 30km/h school zone, raised crossings and continuous pavements."
-          ],
-          [
-            "What happened to 31 October?",
-            "That was the completion date given at the July briefing. On 7 October, city councillor Loh Y Lun told Media Selangor the existing speed humps had been raised and a pedestrian signal installed. He put completion of the longer-term work at year-end."
-          ],
-          [
-            "",
-            "On 17 November, the council’s development planning director Zain Azly Abdul Rahman told StarMetro that crews were widening the pavements. He identified RM1 million from the Housing and Local Government Ministry and RM200,000 from the council. The report described work in progress."
-          ],
-          [
-            "A kerb a grandparent can manage",
-            "Ching Leng Chu, the 78-year-old chair of the SS2 Selatan Residents Association, had asked for gradual slopes. Some older neighbours struggled to step up from the road."
-          ],
-          [
-            "",
-            "For a family planning to let a grandparent take over the school run, that is the part to check at dismissal time. Can both generations get from the station to the gate without stepping off the pavement to make room for the crowd?"
-          ]
-        ],
-        "context": [
-          "The 500 metres to school",
-          [
-            "July 2026",
-            "The initial timetable ran to 31 October."
-          ],
-          [
-            "7 October",
-            "A councillor reported interim measures and a year-end target."
-          ],
-          [
-            "17 November",
-            "The council described pavement widening under way."
-          ]
-        ],
-        "sources": [
-          "https://mediaselangor.com/ms/2026/07/384975",
-          "https://www.thestar.com.my/metro/metro-news/2026/07/18/rm1mil-walkway-project-near-pjs-smk-taman-sea-to-be-ready-by-oct-31",
-          "https://mediaselangor.com/en/2026/10/399755",
-          "https://www.thestar.com.my/metro/metro-news/2026/11/17/push-to-improve-walkability-in-sgor"
-        ],
-        "evidence": [
-          "Media Selangor · 17 July 2026. The pedestrian count and proposed school zone.",
-          "StarMetro · 18 July. The survey, project timetable and comments from SS2 Selatan residents.",
-          "Media Selangor · 7 October. Interim work and the revised expectation for completion.",
-          "StarMetro · 17 November. MBPJ’s planning director on the works and the two allocations."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "R03",
-    "slug": "johor",
-    "name": "Johor",
-    "short": "Johor",
-    "headline": "Make a more informed move in Johor.",
-    "description": "Buyer-friendly editorial guides for comparing homes, daily journeys and neighbourhoods across Johor.",
-    "focus": [
-      "Local journeys and household routines",
-      "Comparing locations before a viewing",
-      "Longer-term practical considerations"
+    "sources": [
+     "https://www.mymrt.com.my/projects/kajang-line/stations/semantan/",
+     "https://www.thestar.com.my/news/nation/2026/11/01/a-stretch-for-commuters",
+     "https://www.klia2.info/news/2023/risking-it-en-route-to-mrt-station/"
     ],
-    "areas": "Johor Bahru, Iskandar Puteri, Kulai and other Johor communities",
-    "articles": [
-      {
-        "slug": "choosing-a-home-johor",
-        "title": "The RTS plans to run until midnight. Kulai’s last shuttle leaves at 8.35pm",
-        "deck": "Kulai rents can look tempting from Singapore. The January 2027 KTMB timetable and the planned RTS hours leave a gap that matters for anyone working late.",
-        "category": "Across the Causeway",
-        "sections": [
-          [
-            "",
-            "Say your shift ends at 8.30pm in Singapore. Even if you could step straight onto the RTS at Woodlands North at that moment, the five-minute ride would get you to Bukit Chagar just as the last Shuttle Selatan to Kulai was pulling out of a different station."
-          ],
-          [
-            "",
-            "On 22 December, RTS Operations set out plans for daily service from 6am to midnight. KTMB’s timetable effective 1 January 2027 lists the last three northbound shuttles from JB Sentral at 6.05pm, 7.10pm and 8.35pm. The last one reaches Kulai at 9.17pm."
-          ],
-          [
-            "The two directions cost different amounts",
-            "RTS Operations announced standard fares of RM9 from Bukit Chagar and S$9 from Woodlands North. At those rates 20 return commutes would cost RM180 for the trips to Singapore and S$180 to get back. A renter in Kulai and one near Bukit Chagar face the same cross-border fare."
-          ],
-          [
-            "",
-            "If a Kulai room saves RM300 a month, missing ten shuttles leaves just RM30 per late trip before the saving disappears. That is the break-even point in this example. The actual fare home will depend on the hour and the address."
-          ],
-          [
-            "Allow time for the change",
-            "Both immigration checks take place before boarding. Coming home, that means allowing time at Woodlands North and then getting from Bukit Chagar to JB Sentral."
-          ],
-          [
-            "",
-            "The RTS is targeting February 2027, subject to safety certification and approvals. KTMB could revise the timetable before then. The time worth checking again before signing a lease is the last departure you can actually catch."
-          ]
-        ],
-        "context": [
-          "Going home via JB Sentral",
-          [
-            "7.10pm",
-            "Penultimate Shuttle Selatan to Kulai on the January timetable."
-          ],
-          [
-            "8.35pm",
-            "Final shuttle, 85 minutes later."
-          ],
-          [
-            "9.17pm",
-            "Scheduled arrival at Kulai."
-          ]
-        ],
-        "sources": [
-          "https://www.ktmb.com.my/wp-content/uploads/2026/12/Shuttle-Selatan-1-Januari-2027-A3.pdf",
-          "https://www.bernama.com/en/general/news.php?id=2650941",
-          "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/factsheet--rts-link-woodlands-north-station-media-preview.html",
-          "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/10/news-releases/grantors-informed-rts-link-service-targeted-feb-2027.html"
-        ],
-        "evidence": [
-          "KTMB · Shuttle Selatan timetable effective 1 January 2027, northbound departures from JB Sentral and arrival times at Kulai.",
-          "Bernama · 22 December 2026. RTS Operations announces the standard fares and service hours.",
-          "Singapore Land Transport Authority · 2 December. Train journey and immigration arrangements.",
-          "Malaysia’s Transport Ministry and Singapore LTA · 2 October. Revised opening target and approval conditions."
-        ]
-      },
-      {
-        "slug": "prepare-johor-property-viewing",
-        "title": "Three queues at one Kulai junction. Which one leads to your gate?",
-        "deck": "Johor’s smart lights cut the queue from Kulai by 350 metres. On the Seelong side, a shorter line still left drivers at the back of the longest queue.",
-        "category": "On the road in Senai",
-        "sections": [
-          [
-            "",
-            "Drivers coming from the direction of Senai airport faced the shortest queue at Simpang 273T on Jalan Seelong. That remained true after the smart traffic lights went in. The other two approaches swapped places."
-          ],
-          [
-            "",
-            "From Kulai, the line shrank from 650 metres to 300. From Seelong, it went from 600 metres to 350. Before the change, Kulai drivers queued 50 metres further back. Afterwards, that distinction went to Seelong."
-          ],
-          [
-            "How the green light changes",
-            "In June, Johor housing and local government committee chairman Mohd Jafni Md Shukor inspected the road with council and police officials. Berita Harian reported that three junctions had been fitted with TrafficSens. Cameras and sensors detect traffic so that green times can change with demand."
-          ],
-          [
-            "",
-            "The first account put the morning trip down from 18 minutes to 14, with a five-minute saving in the evening. In September, the state published the same morning figures but put the evening trip at 16 minutes, down from 23. The two reports give no common set of travel dates to explain those extra two minutes."
-          ],
-          [
-            "Where does the queue end?",
-            "Consider a side street joining the Seelong approach 320 metres before the lights. A 350-metre queue would run 30 metres past its junction. Put the same side street on the Kulai approach and a 300-metre queue would stop 20 metres short."
-          ],
-          [
-            "",
-            "That hypothetical side street is the reason to look beyond a district travel time when viewing a terrace here. Stand at the turn out of the taman during the evening rush. Whether the queue reaches it could matter more than how fast cars get along the rest of the road."
-          ]
-        ],
-        "context": [
-          "Queue lengths at Simpang 273T",
-          [
-            "Kulai approach",
-            "650 metres fell to 300 metres."
-          ],
-          [
-            "Seelong approach",
-            "600 metres fell to 350 metres."
-          ],
-          [
-            "Senai airport approach",
-            "300 metres fell to 180 metres."
-          ]
-        ],
-        "sources": [
-          "https://www.beritaharian.sg/malaysia/sistem-lampu-isyarat-pintar-kurangkan-kesesakan-di-jalan-seelong-kulai",
-          "https://www.thestar.com.my/metro/metro-news/2026/07/11/tech-improving-vehicle-flow-in-kulai",
-          "https://mediadigitaljohor.gov.my/en/lampu-isyarat-pintar-kurangkan-masa-perjalanan-rakyat-lancarkan-aliran-trafik/"
-        ],
-        "evidence": [
-          "Berita Harian Singapore · 23 June 2026. The inspection, TrafficSens and early travel time estimates.",
-          "StarMetro · 11 July. Early monitoring at the three Jalan Seelong junctions.",
-          "Media Digital Johor · 27 September. The later peak travel times and lengths of each queue at Simpang 273T."
-        ]
-      }
+    "evidence": [
+     "MRT Corp · Accessibility features at Jalan Semantan station.",
+     "The Star · 1 November 2026. Law Teik Hua on the incomplete route towards HRD Corp.",
+     "StarMetro via klia2.info · 16 March 2023. The bridge closure, temporary shuttle and Chelsea’s experience."
     ]
-  },
-  {
-    "id": "R04",
-    "slug": "penang",
-    "name": "Penang",
-    "short": "Penang",
-    "headline": "Choose the side of Penang that suits your life.",
-    "description": "Thoughtful property guides for exploring neighbourhoods, island and mainland routines, and viewing decisions.",
-    "focus": [
-      "Island and mainland comparisons",
-      "Neighbourhood priorities",
-      "Property viewing preparation"
+   },
+   {
+    "slug": "apartment-or-landed-home",
+    "title": "At Batu Muda, the stairs were quicker even with a gas cylinder",
+    "deck": "A fourth-floor resident once preferred to carry his cooking gas upstairs. Three years later City Hall finished replacing 21 lifts. What would tell him it was worth waiting for one again?",
+    "category": "Life upstairs",
+    "sections": [
+     [
+      "",
+      "For Mohd Rizal Ahmad, the choice between the stairs and the lift at PPR Batu Muda was easy. In July 2022, he told Sinar Harian that even carrying a gas cylinder to his fourth-floor home was faster than waiting. Neighbour M. Selvamani raised the question of what people with health problems were supposed to do."
+     ],
+     [
+      "",
+      "Block D had three lifts on paper. The block leader, Abdul Khalid Abdul Karim, described one that had been out for six months, a fireman’s lift that residents could take up but could not use to come back down, and a third that kept breaking down."
+     ],
+     [
+      "What RM11.69 million bought",
+      "Kuala Lumpur City Hall says it completed the replacement of 21 lifts across the seven blocks in October 2025. When DBKL detailed the work on 26 September 2026, the new lifts were still within their defects liability period."
+     ],
+     [
+      "",
+      "That timing explains a potential puzzle in the announcement. Of the RM28.12 million that City Hall set out for Batu Muda, nearly 42% was for lifts it had already replaced. The same figure included an estimated RM9.1 million for painting planned for 2027."
+     ],
+     [
+      "The ride back down",
+      "More than 10,000 people live in the estate. The public spending record tells them when the new equipment went in. It gives no breakdown of time out of service by block."
+     ],
+     [
+      "",
+      "The old trouble with the fireman’s lift suggests a question that a count of working lifts can miss. Last month, for how many hours did an upper-floor resident have no way down to the lobby except the stairs? Anyone with a morning hospital appointment knows why the direction matters."
+     ]
     ],
-    "areas": "George Town, Bayan Lepas, Butterworth and other Penang communities",
-    "articles": [
-      {
-        "slug": "island-mainland-home-search",
-        "title": "Why Penang’s last ferry gives George Town workers an extra half hour",
-        "deck": "Almost 77 in every 100 ferry journeys were made on foot in the first eleven months of 2026. For a night-shift worker comparing homes on opposite shores, the decisive number might be 11.30pm.",
-        "category": "Crossing the strait",
-        "sections": [
-          [
-            "",
-            "Finish work in George Town at 11pm and, on the published timetable, you have half an hour to reach the last boat to Butterworth. Finish work at the same time in Butterworth and the last boat to George Town is already due to leave."
-          ],
-          [
-            "",
-            "The half-hour difference runs through the morning too. The first boat departs Sultan Abdul Halim terminal on the mainland at 6.30am. The first from Raja Tun Uda on Pengkalan Weld leaves at 7am. Living and working the other way round buys you a different working day."
-          ],
-          [
-            "The missing 13,514 journeys",
-            "On 18 December, Penang Port Commission chairman Yeoh Soon Hin reported just over three million passenger journeys for January to November 2026. Compare the same eleven months in 2025 and the service gained 161,004 trips."
-          ],
-          [
-            "",
-            "The pedestrian count alone rose from 2,131,010 to 2,305,528. That is an extra 174,518 trips. Subtract the two increases and the puzzle resolves itself. The motorcycle and bicycle categories together lost 13,514 journeys."
-          ],
-          [
-            "",
-            "Those figures include visitors and repeat crossings. One person travelling to work and back on 22 days contributes 44 journeys. At the commission’s listed RM2 adult foot fare, those crossings would cost RM88 at full price."
-          ],
-          [
-            "The last half-hour",
-            "For someone renting in Butterworth, the trip to time is the walk from work to the George Town terminal after closing up. The usual gap between boats is 20 to 30 minutes. Miss the last one and the whole calculation changes. How much of the month’s rent saving would go on a single late ride home by road?"
-          ]
-        ],
-        "sources": [
-          "https://penangport.gov.my/en/services/service/ferry-services",
-          "https://www.thestar.com.my/news/nation/2026/12/18/penang-ferry-service-surpasses-three-million-passengers-in-11-months",
-          "https://www.bernama.com/en/region/news.php?id=2649502"
-        ],
-        "evidence": [
-          "Penang Port Commission · Terminal locations, directional departures, intervals and listed fares.",
-          "The Star · 18 December 2026. Exact totals and pedestrian counts for both eleven-month periods.",
-          "Bernama · 18 December 2026. Motorcycle and bicycle counts. We calculated the combined change and the 22-day fare example."
-        ],
-        "context": [
-          "Last boat home",
-          [
-            "11pm",
-            "Butterworth to George Town"
-          ],
-          [
-            "11.30pm",
-            "George Town to Butterworth"
-          ],
-          [
-            "RM88",
-            "One adult making 22 return trips on foot at the full fare, before travel at either end."
-          ]
-        ]
-      },
-      {
-        "slug": "neighbourhood-walk-penang",
-        "title": "The RM370,606 repair at 5 Lebuh King came with a deal on the rent",
-        "deck": "A George Town altar maker had a stake in the restoration of his workshop. The part that protected his trade is invisible from the five-foot way.",
-        "category": "Heritage tenants",
-        "sections": [
-          [
-            "",
-            "At 5 Lebuh King, the restoration bill ran to RM370,606.40. The public record gives the cost down to the last 40 sen. The figure that mattered every month to the man making altars inside is harder to find."
-          ],
-          [
-            "",
-            "When the work was celebrated in August 2024, Yeap Chin Leong, trustee of the estate of Yeap Chor Ee, told reporters the tenant would pay below-market rent. The monthly sum was left out of the announcement."
-          ],
-          [
-            "Walk the six addresses",
-            "Work at No. 5 ran from 2 January to 1 July 2024. Craftspeople repaired timber, terracotta tiles, windows and flooring. This was the sixth building in a pilot scheme. The other five stand at Nos. 23 and 25 Lebuh Queen, Nos. 41 and 42A Lebuh Bishop, and 1 Lorong Muda."
-          ],
-          [
-            "",
-            "The George Town Heritage Habitat Seed Fund offered owners help with materials and professional fees. In exchange, participating tenants were to get at least five years at a negotiated rent. That gave the person whose livelihood depended on the address a reason to welcome the scaffolding."
-          ],
-          [
-            "Who pays for a UNESCO street?",
-            "In November 2026, Penang executive councillor Wong Hon Wai told the state assembly that UNESCO does not pay for George Town’s building repairs. Three local schemes had allocations totalling RM18.79 million. The fund linking restoration and tenancy accounted for RM1.88 million of that breakdown."
-          ],
-          [
-            "",
-            "A tour of the six addresses can show how the woodwork has weathered. To find out whether the scheme has kept the neighbourhood’s trades alive, go back when those first agreements expire. Count how many of the same tenants can afford to sign again."
-          ]
-        ],
-        "sources": [
-          "https://www.buletinmutiara.com/six-heritage-buildings-revitalised-since-2018/",
-          "https://www.freemalaysiatoday.com/category/nation/2024/08/24/sixth-restoration-work-under-george-town-heritage-habitat-seed-fund-completed",
-          "https://gtwhi.com.my/our-work/george-town-heritage-habitat-seed-fund/",
-          "https://www.buletinmutiara.com/rm18-79-juta-diperuntuk-bantu-pemuliharaan-bangunan-warisan-george-town/"
-        ],
-        "evidence": [
-          "Buletin Mutiara · August 2024. Dates, exact repair cost and six pilot addresses.",
-          "Free Malaysia Today · 24 August 2024. The estate trustee’s account of the rent arrangement and the tenant’s trade.",
-          "George Town World Heritage Incorporated · The fund’s terms, including the tenancy commitment.",
-          "Buletin Mutiara · 4 November 2026. The assembly’s three allocations. The original RM3 million seed fund and the November breakdown cover different announcements."
-        ],
-        "context": [
-          "The November funding breakdown",
-          [
-            "RM1.88m",
-            "Heritage Habitat Seed Fund"
-          ],
-          [
-            "RM10.64m",
-            "Category I building repair incentives"
-          ],
-          [
-            "RM6.27m",
-            "Category II building repair incentives"
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "id": "R05",
-    "slug": "kedah-perlis",
-    "name": "Kedah & Perlis",
-    "short": "Kedah & Perlis",
-    "headline": "Find the right balance between town and quieter living.",
-    "description": "Practical home-search ideas for comparing town centres, suburban streets and quieter communities in Kedah and Perlis.",
-    "focus": [
-      "Access to essential facilities",
-      "Home condition and utilities",
-      "Town and outskirts comparisons"
+    "context": [
+     "Three dates behind the allocation",
+     [
+      "July 2022",
+      "Block D residents described repeated failures."
+     ],
+     [
+      "October 2025",
+      "DBKL completed the lift replacements."
+     ],
+     [
+      "2027",
+      "The proposed year for repainting, included in the same budget."
+     ]
     ],
-    "areas": "Alor Setar, Sungai Petani, Kangar and other Kedah and Perlis communities",
-    "articles": [
-      {
-        "slug": "town-or-outskirts-home-search",
-        "title": "All four santan stalls taken, 30 fish tables vacant at Kangar’s Pasar Besar Sena",
-        "deck": "The number of stalls at Pasar Besar Sena looks impressive on paper. Try getting fresh coconut milk after work.",
-        "category": "Market life",
-        "sections": [
-          [
-            "",
-            "A family coming into Kangar for the ingredients for ketupat palas might make two stops inside Pasar Besar Sena. One is a santan stall. The other, for the leaves to wrap the rice, is fruit stall No. 5."
-          ],
-          [
-            "",
-            "On 13 March, as Aidilfitri approached, MalaysiaAktif reported that Ahmad Hamid at No. 5 had received about 4,000 palas shoots from Kedah. He expected another 2,000. The leaves were getting harder to source, he said, as collectors had to go deeper into swamp forest."
-          ],
-          [
-            "How much coconut can one stall get through?",
-            "Sunita Abd Hamid, a santan seller at the same market, put an ordinary day’s coconut processing at about 700kg. Near the festive peak it could reach two tonnes. At her estimated yield of 300kg of thick coconut milk per tonne, that works out to about 210kg on an ordinary day and as much as 600kg near Raya."
-          ],
-          [
-            "",
-            "Even with an early start, she said she usually ran out between 3pm and 4pm. Someone leaving work at five could live across the road and still miss her."
-          ],
-          [
-            "A market with two occupancy rates",
-            "The Perlis Municipal Council rental register lists all four santan stalls as occupied. The same goes for all 12 chicken tables and all 12 meat tables. In the fish section, only 18 of 48 tables were occupied. That leaves five of every eight vacant."
-          ],
-          [
-            "",
-            "The register records leases. How many traders opened this morning is another question. For a household on the outskirts weighing up a longer drive, the useful detail is when the last batch sells. Moving ten minutes closer to the market buys very little if the shopping has to wait until after work."
-          ]
-        ],
-        "sources": [
-          "https://www.mpperlis.gov.my/ms/tapak-sewaan",
-          "https://malaysiaaktif.my/2026/03/juadah-raya-lebih-enak-santan-segar-tetap-jadi-pilihan-masyarakat-perlis/",
-          "https://malaysiaaktif.my/2026/03/permintaan-daun-palas-meningkat-menjelang-syawal/"
-        ],
-        "evidence": [
-          "Perlis Municipal Council · Pasar Besar Sena rental register. Occupancy is a snapshot and can change.",
-          "MalaysiaAktif · 13 March 2026. Sunita Abd Hamid’s quantities, yield and sell-out times. The daily output estimates are our calculations.",
-          "MalaysiaAktif · 13 March 2026. Ahmad Hamid’s orders, supplier and stall location."
-        ],
-        "context": [
-          "Spaces taken at Pasar Besar Sena",
-          [
-            "4 of 4",
-            "Santan stalls"
-          ],
-          [
-            "18 of 48",
-            "Fish tables"
-          ],
-          [
-            "58 of 72",
-            "Vegetable tables"
-          ]
-        ]
-      },
-      {
-        "slug": "utility-checks-before-viewing",
-        "title": "Why water inspectors went looking for pumps in Taman Lembah Bujang",
-        "deck": "In March, residents heard about heat and rising demand. Within a month the water regulator was looking at what happened inside the gates of individual homes.",
-        "category": "Water pressure",
-        "sections": [
-          [
-            "",
-            "A pump can make the upstairs shower feel powerful during a viewing. At Taman Lembah Bujang, the question that brought water inspectors to the neighbourhood was where those pumps were drawing their water from."
-          ],
-          [
-            "",
-            "The first clue in the public record comes from a meeting on 29 March 2026. Residents of Phase 4 sat down with Syarikat Air Darul Aman, Kedah’s water operator, and its central region manager Mohd Ashraf Mohd Shariff."
-          ],
-          [
-            "Two visits, 29 days apart",
-            "In an account issued from Sungai Petani, the operator said increased consumption and hot, dry weather had contributed to disruptions. It described plans to stabilise pressure over several time frames. The account gave residents no pressure readings for their streets."
-          ],
-          [
-            "",
-            "On 27 April, the northern team from the National Water Services Commission joined the operator at Taman Lembah Bujang. Low-pressure complaints had raised suspicions about pump use. The inspectors stressed the importance of a suction tank on the inlet side of a pump."
-          ],
-          [
-            "What the tank changes",
-            "With a tank in between, water from the street fills a reservoir. The pump draws from that reserve, sparing the shared pipe the direct pull of the pump. It also explains how a strong shower and a weak incoming supply can exist at the same address."
-          ],
-          [
-            "",
-            "The April account names the wider taman. It identifies no offending household and gives no finding that pumps caused the March disruption. For a buyer, the more revealing demonstration is to watch the storage tank refill after water has been used. A shower lasting five minutes can run entirely on water collected hours earlier."
-          ]
-        ],
-        "sources": [
-          "https://www.sada.com.my/post/157",
-          "https://sada.com.my/post/165"
-        ],
-        "evidence": [
-          "Syarikat Air Darul Aman · 31 March 2026. Its account of the Phase 4 dialogue on 29 March.",
-          "Syarikat Air Darul Aman · 27 April 2026. The joint inspection with SPAN and the explanation of suction tanks."
-        ],
-        "context": [
-          "What the operator put on record",
-          [
-            "29 March",
-            "The meeting concerned Phase 4."
-          ],
-          [
-            "27 April",
-            "The inspection report covered Taman Lembah Bujang without naming a phase."
-          ],
-          [
-            "Still open",
-            "Neither report supplies pressure readings before and after the visits."
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "id": "R06",
-    "slug": "perak",
-    "name": "Perak",
-    "short": "Perak",
-    "headline": "Make a thoughtful home search across Perak.",
-    "description": "Practical guidance for comparing everyday access, property condition and the places that matter to you.",
-    "focus": [
-      "Neighbourhood exploration",
-      "Home-viewing observations",
-      "Maintenance and long-term fit"
+    "sources": [
+     "https://www.sinarharian.com.my/ampArticle/211053",
+     "https://www.dbkl.gov.my/berita-acara/rm2812-juta-perkasa-penyelenggaraan-dan-naik-taraf-ppr-batu-muda",
+     "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/lebih-10000-penghuni-ppr-batu-muda-nikmati-kemudahan-asas-lebih-baik/"
     ],
-    "areas": "Ipoh, Taiping, Teluk Intan and other Perak communities",
-    "articles": [
-      {
-        "slug": "compare-homes-perak",
-        "title": "Ipoh’s hospital has 1,323 parking bays. Patients and visitors get 678",
-        "deck": "Parents collecting children and families arriving at hospital compete for space on Jalan Raja Ashman Shah. A plan for 355 extra bays leaves one important number missing.",
-        "category": "Street pressure",
-        "sections": [
-          [
-            "",
-            "At noon on Jalan Raja Ashman Shah, hospital traffic meets the school run. A visitor who gave his name as Fazlan told StarMetro in October 2024 that parents were collecting children from two schools opposite Hospital Raja Permaisuri Bainun. He was trying to explain why a longer walk from a distant parking space could be such a burden for someone bringing a wheelchair or an infant."
-          ],
-          [
-            "",
-            "In June 2026 a video questioning parking summonses near the hospital drew a response from Perak health executive councillor A. Sivanesan. Cars in prohibited spots had obstructed ambulances and other emergency vehicles, he said. He also provided a breakdown of the hospital car park."
-          ],
-          [
-            "Where the 1,323 spaces go",
-            "Of the existing bays, 645 were for staff and 678 for the public. The hospital had 5,135 permanent and contract workers, roughly eight people on the payroll per staff bay. Shift patterns make that a poor measure of the queue at noon, but the figures explain why staff have a claim on new spaces too."
-          ],
-          [
-            "",
-            "Sivanesan said reorganising the car park and introducing mechanical parking could lift the total to 1,678. That would add 355 bays, an increase of almost 27%. In September the state health director said multilevel parking at three hospitals, including Ipoh’s, was expected to be operational in 2027."
-          ],
-          [
-            "What reaches the street",
-            "The announcements leave the split of those 355 bays open. A family living near the hospital could learn more from one hour of observation after the work opens. As the schools empty, how many cars still circle the block and how many drivers end up waiting across somebody’s gate?"
-          ]
-        ],
-        "sources": [
-          "https://www.thestar.com.my/metro/metro-news/2024/10/04/critical-need-for-larger-carpark-at-ipoh-hospital",
-          "https://www.utusan.com.my/nasional/2026/06/isu-parkir-hrpb-kenderaan-disaman-kerana-halang-laluan/",
-          "https://www.thestar.com.my/metro/metro-news/2026/09/14/more-parking-bays-for-three-perak-hospitals"
-        ],
-        "evidence": [
-          "StarMetro · 4 October 2024. Visitors describe the overlap with school collections and access difficulties.",
-          "Utusan Malaysia · 25 June 2026. Enforcement, staffing, the split of the 1,323 bays and the proposed capacity.",
-          "The Star · 14 September 2026. State health director’s forecast for three hospitals."
-        ],
-        "context": [
-          "Inside the hospital gates",
-          [
-            "645",
-            "Bays reserved for staff in the June figures"
-          ],
-          [
-            "678",
-            "Public bays at the same date"
-          ],
-          [
-            "355",
-            "Extra spaces proposed across both groups combined"
-          ]
-        ]
-      },
-      {
-        "slug": "maintenance-checklist-perak",
-        "title": "Two drains on opposite sides of Lot 509. Who is digging which one?",
-        "deck": "After flooding in Kamunting, a Taiping council meeting put a developer and a government department on different sides of the same boundary.",
-        "category": "Flood repairs",
-        "sections": [
-          [
-            "",
-            "At 2pm on 15 September, the temporary shelter at Dewan Orang Ramai Changkat Larah closed. It had been open for 17½ hours. District disaster committee chairman Nasrul Menhat said the floodwater had receded and everyone had gone home."
-          ],
-          [
-            "",
-            "Among those who had sought shelter were residents of Taman Kamunting Mutiara. The 76 people recorded at the hall that morning came from four neighbourhoods, including Taman Larah Damai, Kampung Changkat and Taman Lela. The shelter figures give no count of the houses that took water along any particular road."
-          ],
-          [
-            "A much smaller patch of ground",
-            "Two months later, on 17 November, representatives of Taman Kamunting Mutiara met Taiping Municipal Council. The council’s account pinpoints a boundary beside an open space in the housing estate. On the other side is a housing development on Lot 509."
-          ],
-          [
-            "",
-            "Inside the site, the developer was required to provide a temporary earth drain under its approved earthworks plan. The council said it issued a letter that day directing compliance. The aim was to keep surface water from the site out of the housing estate."
-          ],
-          [
-            "",
-            "On the open ground beside the boundary, the Department of Irrigation and Drainage planned a separate earth drain to intercept runoff coming from outside. The department was also deepening the river and building up its bank."
-          ],
-          [
-            "A letter and a finished drain",
-            "The council’s account assigns work. It stops short of establishing what caused the September flood. For a household facing the open space, a photograph of one freshly dug channel still leaves a question. Which side of the boundary is it on, and who has checked the other side?"
-          ]
-        ],
-        "sources": [
-          "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/banjir-perak-76-penduduk-terjejas-ditempatkan-di-pps/",
-          "https://mgperak.com/banjir-di-taiping-pulih-pps-ditutup/",
-          "https://www.govserv.org/MY/Taiping/380390088416/Majlis-Perbandaran-Taiping"
-        ],
-        "evidence": [
-          "RTM · 15 September 2026. The four communities using the hall and the morning count.",
-          "MG Perak · 15 September 2026. The district chairman’s confirmation of the closure and return home.",
-          "Taiping Municipal Council · November meeting and Lot 509 instructions, from the indexed copy of its update on GovServ. This rolling archive can show different dates."
-        ],
-        "context": [
-          "Who holds which record?",
-          [
-            "Taiping council",
-            "The 17 November direction on earthworks."
-          ],
-          [
-            "Developer",
-            "The temporary channel within Lot 509."
-          ],
-          [
-            "Drainage department",
-            "The proposed channel on the open ground beside the lot."
-          ]
-        ]
-      }
+    "evidence": [
+     "Sinar Harian · 13 July 2022. Interviews with Batu Muda residents and the Block D leader.",
+     "DBKL · 26 September 2026. Completed and proposed works at the seven blocks.",
+     "RTM · 26 September 2026. The mayor’s breakdown of the RM28.12 million allocation."
     ]
-  },
-  {
-    "id": "R07",
-    "slug": "negeri-sembilan-melaka",
-    "name": "Negeri Sembilan & Melaka",
-    "short": "N. Sembilan & Melaka",
-    "headline": "A home that supports your everyday plans.",
-    "description": "Neighbourhood and home-search guidance across Negeri Sembilan and Melaka, built around real household needs.",
-    "focus": [
-      "Family and work routines",
-      "Access and neighbourhood character",
-      "Viewing preparation"
+   }
+  ]
+ },
+ {
+  "id": "R02",
+  "slug": "selangor",
+  "name": "Selangor",
+  "short": "Selangor",
+  "headline": "A better home starts with a better neighbourhood fit.",
+  "description": "Research the places, daily routes and household priorities that matter across Selangor.",
+  "focus": [
+   "Compare real weekday routines",
+   "Assess neighbourhood access",
+   "Build a practical home shortlist"
+  ],
+  "areas": "Petaling Jaya, Subang Jaya, Shah Alam, Klang and other Selangor communities",
+  "articles": [
+   {
+    "slug": "compare-neighbourhoods-selangor",
+    "title": "Why Wednesday can fool you about parking in PJ’s Section 11",
+    "deck": "One restaurant’s day off gave the streets around Jalan Bukit a breather. Residents and traders both asked for a two-hour limit. Where would that leave someone spending the day at the hospital?",
+    "category": "Street parking",
+    "sections": [
+     [
+      "",
+      "Thinking of renting near Jalan Bukit 11/2? It makes a difference which day you get the keys for a viewing. When StarMetro investigated parking in Petaling Jaya’s Section 11 in May, it spotted a break in the congestion on Wednesdays. Chuan Lee restaurant was closed."
+     ],
+     [
+      "",
+      "A restaurant can explain one quiet day. It takes a second neighbour to explain why spaces can be hard to find long before lunch. Section 11 Residents Association chair Dr Renuka Yogalingam said visitors and staff at nearby University Malaya Medical Centre occupied bays for much of the day."
+     ],
+     [
+      "The same request, seven months apart",
+      "Yogalingam told the paper that traders wrote to Petaling Jaya City Council on 10 March 2025 seeking a two-hour limit on Jalan 11/4. The residents’ association backed the request in a letter that October. Over eight hours, one bay could accommodate four consecutive two-hour visits. The person who needs to stay at the hospital all day would still need somewhere else to park."
+     ],
+     [
+      "",
+      "Former councillor Kavin Thayalan had suggested creating bays on the shoulder near Grand City restaurant. He recalled objections from residents worried about vehicles outside their homes and the prospect of lorries moving in."
+     ],
+     [
+      "After six, even the use of a bay can change",
+      "In December the mayor explained a citywide rule. With approval, eateries could use adjoining parking bays for tables during the 6pm to 3am session. There is no suggestion here that any specific Section 11 restaurant holds that permit."
+     ],
+     [
+      "",
+      "For a household with a second car, the revealing visit is on a busy dinner night. Start at the gate with the house key in hand. Where could the second driver leave the car until morning?"
+     ]
     ],
-    "areas": "Seremban, Nilai, Melaka City and other communities in Negeri Sembilan and Melaka",
-    "articles": [
-      {
-        "slug": "neighbourhood-fit-negeri-sembilan-melaka",
-        "title": "Four schools near Tiara Sendayan. One father still left home at 6.40am",
-        "deck": "School pins on a map make a new township look well served. Two families on the same estate in Labu describe the very different mornings behind those pins.",
-        "category": "School places",
-        "sections": [
-          [
-            "",
-            "Hazura Zakariah and Shaharil Iham each had four children to get to school. Both families lived in Taman Tiara Sendayan. Both made a stop at SK Labu. From there, their mornings went in different directions."
-          ],
-          [
-            "",
-            "Hazura told Utusan Malaysia in July that she left as early as 6.50am. Two children attended SK Labu and the older two went to SMK Dato’ Shahardin on Jalan Labu. Shaharil set off ten minutes earlier. After dropping his youngest at SK Labu he still had three children to take to SMK Bandar Enstek, about 12km from home. Rain or a queue could make them late."
-          ],
-          [
-            "When the school run changes a job",
-            "Utusan counted four primary schools roughly five to 12km from the 13-phase estate. In neighbouring Taman Gadong Jaya, Saiful Kamarul had secured a place at the nearer SK Gadong Jaya for his child. Even so, he said he had left a steady job and started selling pau by the roadside so he could manage drop-offs and collection."
-          ],
-          [
-            "Which gate will open next year?",
-            "Further north in Nilai, state education director Khalidah Omar identified classes of up to 42 or 43 pupils in crowded areas in January. She explained that locality, the primary school a pupil attends and application timing can all affect placement. Families living in Negeri Sembilan sometimes send their children to primary school near work in Selangor, then seek a place back home for Form One."
-          ],
-          [
-            "",
-            "Khalidah expected the Desa Casuarina complex in Nilai to open in 2027. That forecast gives a family in Labu no guarantee of a shorter trip. Hazura and Shaharil shared a primary school stop. The address that separated their journeys was the secondary school. That is the second pin to put on the map before choosing a house."
-          ]
-        ],
-        "context": [
-          "Two routes from one estate",
-          [
-            "6.40am",
-            "Shaharil’s early start for SK Labu and SMK Bandar Enstek."
-          ],
-          [
-            "6.50am",
-            "Hazura’s early start for SK Labu and SMK Dato’ Shahardin."
-          ],
-          [
-            "12km",
-            "Approximate distance from Shaharil’s home to the secondary school alone."
-          ]
-        ],
-        "sources": [
-          "https://www.utusan.com.my/nasional/2026/07/sekolah-kurang-antara-rintihan-penduduk-labu/",
-          "https://www.utusan.com.my/nasional/2026/01/nilai-seremban-kawasan-tumpuan-sekolah-sesak/",
-          "https://bernama.com/bm/news.php?id=2511396"
-        ],
-        "evidence": [
-          "Utusan Malaysia · 22 July 2026. Interviews with Hazura, Shaharil and Saiful and distances from Tiara Sendayan.",
-          "Utusan Malaysia · 12 January 2026. The state education director on placement criteria and class sizes.",
-          "Bernama · 12 January 2026. The proposed timing of the new primary and secondary schools in Nilai."
-        ]
-      },
-      {
-        "slug": "rent-or-buy-comparison",
-        "title": "Klebang’s April key ceremony was for 800 homes. What happened to the other 255?",
-        "deck": "April’s key ceremony and November’s wait for a certificate both made news in Melaka. The difference comes down to which Klebang project a family applied for.",
-        "category": "Rent to own",
-        "sections": [
-          [
-            "",
-            "When Nor Azwani Lassim started waiting for a flat in Klebang, she had no children. By the time she spoke to Malaysia Gazette in March 2022, she had two. She was still living in a family home in Klebang Kechil and visiting the stalled site almost every day."
-          ],
-          [
-            "",
-            "The nasi lemak seller said alternative accommodation could cost RM800 a month, beyond her means. At that rent, even a six-month stopgap would have cost RM4,800."
-          ],
-          [
-            "The last tenth of the job",
-            "In that same report a state executive councillor put construction at 90% complete. A replacement contractor took over in June 2022. By July, Klebang assemblyman Lim Ban Hong was pointing to December 2023 as the new finish date for the public housing scheme."
-          ],
-          [
-            "",
-            "In March 2026 Lim told Melaka Hari Ini that final system tests remained. The state housing board would update the eligibility list for the 255 units under a rent-to-own arrangement. In September, Malaysia Gazette reported a target to place households in the development by year end."
-          ],
-          [
-            "Why the April photos were so easy to misread",
-            "On 2 April, a ceremony took place at Residensi Klebang 2. Those 800 units belonged to PR1MA. The flat Nor Azwani hoped to rent was one of 255 in the separate public housing project known as PPR Klebang, also called PRR Klebang."
-          ],
-          [
-            "",
-            "On 4 November, The Star put the two developments side by side. Lim reported the April handover for one and a Certificate of Completion and Compliance still pending for the other. The reports reviewed here do not establish when Nor Azwani received an offer or moved in. For her family, the milestone worth marking would be the day they could stop visiting the site and start going home."
-          ]
-        ],
-        "context": [
-          "Klebang’s two projects",
-          [
-            "800 units",
-            "PR1MA Residensi Klebang 2. Key ceremony on 2 April 2026."
-          ],
-          [
-            "255 units",
-            "PPR or PRR Klebang. The public housing project was still awaiting certification in the 4 November report."
-          ],
-          [
-            "RM800",
-            "Monthly rent Nor Azwani said she could not afford elsewhere in 2022."
-          ]
-        ],
-        "sources": [
-          "https://malaysiagazette.com/2022/03/29/sampai-dah-anak-dua-rumah-masih-terbengkalai-pembeli/",
-          "https://malaysiagazette.com/2022/07/22/selepas-4-tahun-terbengkalai-ppr-klebang-dijangka-siap-2023/",
-          "https://www.melakahariini.my/ppr-klebang-siap-tahun-ini/",
-          "https://www.pr1ma.my/contents/735",
-          "https://malaysiagazette.com/2026/09/10/melaka-sasar-bina-41190-unit-rmm-menjelang-2030/",
-          "https://www.thestar.com.my/news/nation/2026/11/04/new-township-waterfront-expansion-key-to-lim-ban-hongs-klebang-manifesto"
-        ],
-        "evidence": [
-          "Malaysia Gazette · 29 March 2022. Nor Azwani’s account and the reported 90% completion figure.",
-          "Malaysia Gazette · 22 July 2022. Appointment of the new contractor and the December 2023 target.",
-          "Melaka Hari Ini · 6 March 2026. Final tests, rent-to-own plans and the list of applicants.",
-          "PR1MA · 2 April 2026. Joint key ceremony at Residensi Klebang 2.",
-          "Malaysia Gazette · 10 September 2026. The state’s target for allocations at PRR Klebang.",
-          "The Star · 4 November 2026. Lim’s account of both developments during the state election campaign."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "R08",
-    "slug": "east-coast",
-    "name": "East Coast",
-    "short": "East Coast",
-    "headline": "Search with confidence along the East Coast.",
-    "description": "Practical property search guides for Pahang, Terengganu and Kelantan, with attention to access and environmental due diligence.",
-    "focus": [
-      "Property and environmental checks",
-      "Daily transport and access",
-      "Viewing and preparedness"
+    "context": [
+     "Three competing uses for the kerb",
+     [
+      "All day",
+      "Hospital parking described by the residents’ association."
+     ],
+     [
+      "Two hours",
+      "A proposed limit for faster turnover on Jalan 11/4."
+     ],
+     [
+      "6pm to 3am",
+      "The city’s outdoor dining window for approved parking bays."
+     ]
     ],
-    "areas": "Pahang, Terengganu and Kelantan communities",
-    "articles": [
-      {
-        "slug": "environmental-due-diligence",
-        "title": "In Rantau Panjang, Asmah counts the flood in months of lost trade",
-        "deck": "The stall sells fish satay. The river project is measured in percentages. The number that matters to a trader is how long the shutters have to stay down.",
-        "category": "Kelantan floods",
-        "sections": [
-          [
-            "",
-            "Asmah Husin, 65, told Bernama in September that for three monsoons running she had shut her food stall in Rantau Panjang for more than a month at a time. Add those closures together and she lost more than a quarter of a year’s trading time."
-          ],
-          [
-            "",
-            "There’s a local expression for the water that hangs around after a flood. Banjir termenung. For a family earning its living from the town centre, the day the river peaks is only the beginning of the calculation."
-          ],
-          [
-            "When the school shuts too",
-            "Mukim head Wan Idris Wan Deraman named three schools that had had to close during floods, including SJK(C) Khay Boon. In nearby Kampung Tersang, Wan Rohaya Abdullah told Utusan Malaysia in October that people had lost belongings in earlier floods and were bracing for another monsoon."
-          ],
-          [
-            "Three deadlines on the same river",
-            "The Energy Transition and Water Transformation Ministry put the first phase of the Sungai Golok project at 73.01% complete in October. That phase includes river embankments and the Kuala Jambu outlet gate. Its target had slipped from August 2024 to July 2027."
-          ],
-          [
-            "",
-            "The wall designed for both flood control and border security falls under the second phase, due in October 2028. Work on several waterways stretches into April 2029 under the third. The ministry cited changes to land acquisition, the route and drainage capacity."
-          ],
-          [
-            "",
-            "A shoplot owner could point to July 2027 as the date the first works are due. A prospective tenant has a better question for the neighbours. After the last flood, on what day could a customer walk in and buy lunch again?"
-          ]
-        ],
-        "context": [
-          "The ministry’s October timetable",
-          [
-            "July 2027",
-            "Phase one includes the Kuala Jambu outlet gate."
-          ],
-          [
-            "October 2028",
-            "Phase two includes the flood and security wall."
-          ],
-          [
-            "April 2029",
-            "Phase three includes work on Sungai Meranti and Sungai Lanas."
-          ]
-        ],
-        "sources": [
-          "https://www.bernama.com/bm/news.php?id=2613103",
-          "https://www.utusan.com.my/nasional/2026/10/30000-penduduk-rantau-panjang-resah-plsb-sungai-golok-tertangguh/",
-          "https://www.petra.gov.my/uploads/content-downloads/file_20261011172401.pdf"
-        ],
-        "evidence": [
-          "Bernama · 29 September 2026. Interviews with Asmah Husin and the local headman about closures.",
-          "Utusan Malaysia · 8 October. Kampung Tersang residents and the revised first phase deadline.",
-          "Energy Transition and Water Transformation Ministry · 11 October, page 2. Works in each phase, progress and target dates."
-        ]
-      },
-      {
-        "slug": "access-and-services-east-coast",
-        "title": "One bridge out, one road left for 700 homes in Kuantan",
-        "deck": "After the road bridge at Lorong Indera Mahkota 19 collapsed, Taman Shahzan had a single way in and out. The council’s June update left one crucial date open.",
-        "category": "Neighbourhood access",
-        "sections": [
-          [
-            "",
-            "The second entrance to Taman Shahzan used to give drivers a choice. When the main bridge collapsed, that other entrance suddenly had to carry traffic in both directions for an estate of about 700 homes."
-          ],
-          [
-            "",
-            "Mohd Azeli Mohamad, a resident, told Utusan Malaysia that the ground had given way after heavy rain in November 2025. The bridge closed to all vehicles. By June 2026, residents were still reporting congestion and disruption to nearby businesses."
-          ],
-          [
-            "Why the council wanted a different crossing",
-            "Kuantan city councillor Nik Mohd Ridzuan Kamarudin said an inspection had raised doubts about the long-term safety of the existing structure. The proposed replacement would use an arch culvert, allowing water to pass through an opening beneath the road."
-          ],
-          [
-            "",
-            "At a community dialogue the neighbourhood association also raised a slope behind the houses. It proposed a height barrier on the bridge to control heavy vehicles. That proposal tells us what worried residents. The inspection account gave no finding that a particular vehicle had caused the collapse."
-          ],
-          [
-            "When would six months be up?",
-            "On 30 June, the councillor expected a contractor to be appointed in mid-July. Construction itself could take six to eight months, depending on site conditions. Even an immediate start in mid-July would have put the earliest finish in mid-January 2027."
-          ],
-          [
-            "",
-            "That is a calculation from the June forecast. Those reports give no confirmed start or reopening date. The practical test for a household considering a move to Taman Shahzan is how long the school run takes if every car on the estate has to use the same exit again."
-          ]
-        ],
-        "context": [
-          "Reading the six-month estimate",
-          [
-            "November 2025",
-            "Residents date the collapse to heavy rain that month."
-          ],
-          [
-            "Mid-July 2026",
-            "Expected contractor appointment in the council member’s June account."
-          ],
-          [
-            "Six to eight months",
-            "Estimated construction period, starting when work begins."
-          ]
-        ],
-        "sources": [
-          "https://www.utusan.com.my/berita/2026/06/setengah-tahun-tunggu-jambatan-runtuh-dibaik-pulih/",
-          "https://www.utusan.com.my/nasional/2026/06/jambatan-taman-shahzan-dijangka-siap-seawal-enam-bulan-lagi/"
-        ],
-        "evidence": [
-          "Utusan Malaysia · 12 June 2026. Resident Mohd Azeli’s account and the remaining route into the estate.",
-          "Utusan Malaysia · 30 June. Follow-up with a city councillor on the design, households affected and contracting timetable."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "R09",
-    "slug": "sabah-labuan",
-    "name": "Sabah & Labuan",
-    "short": "Sabah & Labuan",
-    "headline": "Choose a home around the life you live.",
-    "description": "Home-search and neighbourhood guides for Sabah and Labuan, focused on location, accessibility and viewing preparation.",
-    "focus": [
-      "Journey planning",
-      "Property condition and access",
-      "Practical home comparisons"
+    "sources": [
+     "https://www.thestar.com.my/metro/metro-news/2026/05/05/parking-solutions-needed-in-section-11",
+     "https://www.thestar.com.my/metro/metro-news/2026/12/01/mbpj-issues-new-outdoor-dining-rules",
+     "https://www.thestar.com.my/metro/metro-news/2026/12/12/mbpj-finalises-fees-rules-for-outdoor-dining"
     ],
-    "areas": "Kota Kinabalu, Sandakan, Tawau, Labuan and surrounding communities",
-    "articles": [
-      {
-        "slug": "choosing-location-sabah-labuan",
-        "title": "Labuan’s ferries got better at leaving on time. Can your car get aboard?",
-        "deck": "A passenger heading to Menumbok after work and a driver taking the family car across face two different bottlenecks. Only one of them stands to benefit from extra evening speedboats.",
-        "category": "Island commute",
-        "sections": [
-          [
-            "",
-            "A ferry can leave exactly on time and still ruin a family’s holiday. In November 2025, a regular Labuan traveller told the Daily Express that after more than an hour in a ticket queue, they reached the counter to find their preferred Christmas travel date sold out. Online booking was being upgraded."
-          ],
-          [
-            "A quicker departure",
-            "By 19 March 2026, Labuan Corporation had good news for drivers. Extra customs teams and the temporary closure of a drive-through immigration kiosk had helped cut average departure delays at the vehicle ferry terminal from 30 to 60 minutes to under ten."
-          ],
-          [
-            "",
-            "The Marine Department and operators were also getting stricter about late vehicles. A driver who had grown used to a ferry running half an hour behind could no longer count on that extra time."
-          ],
-          [
-            "The 6pm question",
-            "In May, deputy minister Lo Su Fui announced plans for more speedboats to Menumbok after 6pm. That could help someone finishing a shift in Labuan who can walk aboard and get a lift on the Sabah side."
-          ],
-          [
-            "",
-            "For anyone taking a car, the question remained whether there was space on a roll-on, roll-off ferry. On 20 May, regular user and local politician Abdul Wahab Zainal said peak dates could require booking weeks ahead. He called for round-the-clock service during busy periods."
-          ],
-          [
-            "",
-            "His suggestion was a proposal. For a household weighing a move to the island, one detail can change the calculation entirely. If there’s a car waiting in Menumbok, the last passenger boat matters. If the car is in Labuan, the last available vehicle space matters more."
-          ]
-        ],
-        "context": [
-          "Three different waits",
-          [
-            "Over an hour",
-            "One passenger’s queue for a ticket during a 2025 system change."
-          ],
-          [
-            "Under ten minutes",
-            "Average delay in vehicle ferry departures reported in March 2026."
-          ],
-          [
-            "After 6pm",
-            "May proposal for more passenger speedboats towards Menumbok."
-          ]
-        ],
-        "sources": [
-          "https://www.dailyexpress.com.my/news/270744/online-ticketing-upgrade-causes-gridlock",
-          "https://www.bernama.com/en/news.php?id=2536001",
-          "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sinergi-labuan-menumbok-perkukuh-pengangkutan-laut-tambah-perkhidmatan-malam/",
-          "https://www.dailyexpress.com.my/news/281819/feri-labuan-wajar-beroperasi-24-jam-pada-musim-puncak/"
-        ],
-        "evidence": [
-          "Daily Express · 18 November 2025. One traveller’s experience during the booking system upgrade.",
-          "Bernama · 19 March 2026. Labuan Corporation on departure delays and the rule for late vehicles.",
-          "RTM · 4 May. Proposed expansion of evening speedboat trips to Menumbok.",
-          "Daily Express · 20 May. Abdul Wahab Zainal’s call for longer vehicle ferry hours at busy times."
-        ]
-      },
-      {
-        "slug": "property-viewing-sabah-labuan",
-        "title": "Why Papar’s old backup water intake could cover just 39% of demand at two plants",
-        "deck": "A December upgrade at Kabang has changed the odds when salt gets into the river. The bigger Kogopon project has a new target date.",
-        "category": "Inside the water network",
-        "sections": [
-          [
-            "",
-            "When chloride levels climb at the Limbahau intake, two treatment plants in Papar can draw raw water from Kabang instead. Until recently there was a flaw in that arrangement. The entire backup supply fell short of what even the smaller plant needed on its own."
-          ],
-          [
-            "",
-            "Papar MP Armizan Mohd Ali put the daily requirements at ten million litres for the EWSS plant and 13 million for Jetama. The old intake at Kabang could provide nine million. If both plants had to rely on it alone, they would be short by 14 million litres a day."
-          ],
-          [
-            "What arrived in December",
-            "On 11 December, Armizan confirmed the upgraded intake was operating. The works included three new pumps, nine kilometres of pipeline and three bridges to carry the pipes. Kabang could now supply up to 30 million litres a day."
-          ],
-          [
-            "",
-            "At full capacity that would leave seven million litres above the two plants’ combined requirement. For households, the gain is a second source large enough to keep both plants supplied when the usual intake is too salty. The water still has to be treated and carried to each neighbourhood."
-          ],
-          [
-            "The November opening that slipped",
-            "In July, Chief Minister Hajiji Noor expected the expanded Kogopon plant to operate in November. Armizan’s December update put the target in the first quarter of 2027. He wanted treatment capacity brought online while land issues for pipes to Kimanis and a storage tank in Putatan were resolved."
-          ],
-          [
-            "",
-            "For a family at the end of that proposed pipeline, the telling date will be when treated water first reaches Kimanis through it. The pumps that started at Kabang in December feed a different part of the system."
-          ]
-        ],
-        "context": [
-          "Could Kabang cover both plants?",
-          [
-            "23 million litres",
-            "Combined daily requirement at Limbahau."
-          ],
-          [
-            "39%",
-            "Share the previous nine million litres a day could cover."
-          ],
-          [
-            "130%",
-            "Share the upgraded intake could cover at full capacity. Percentages rounded."
-          ]
-        ],
-        "sources": [
-          "https://bernama.com/en/general/news.php?id=2586887",
-          "https://www.bernama.com/en/news.php?id=2646856"
-        ],
-        "evidence": [
-          "Bernama · 28 July 2026. The chief minister’s original expectations for Kogopon and Kabang.",
-          "Bernama · 11 December. Commissioning, plant requirements and the revised Kogopon target. The capacity comparisons are our calculations."
-        ]
-      }
+    "evidence": [
+     "StarMetro · 5 May 2026. Site observations, interviews and the two requests to MBPJ.",
+     "StarMetro · 1 December 2026. The mayor explains the approved times and locations for outdoor dining.",
+     "StarMetro · 12 December 2026. The permit charges and restaurant associations’ response."
     ]
-  },
-  {
-    "id": "R10",
-    "slug": "sarawak",
-    "name": "Sarawak",
-    "short": "Sarawak",
-    "headline": "A clearer way to explore your next Sarawak home.",
-    "description": "Useful editorial guides for comparing neighbourhoods, travel and property essentials across Sarawak.",
-    "focus": [
-      "Local routines and connectivity",
-      "Viewing and utility checks",
-      "Home-search planning"
+   },
+   {
+    "slug": "weekday-route-checklist",
+    "title": "800 pedestrians in 90 minutes on the school walk from Taman Bahagia",
+    "deck": "The route to SMK Taman SEA is only 500 metres. Researchers recorded vehicles doing up to 85km/h. Then the deadline for fixing the walk shifted.",
+    "category": "School streets",
+    "sections": [
+     [
+      "",
+      "A pedestrian every seven seconds. That is the pace implied by a count of roughly 800 people over 90 minutes on the route between Taman Bahagia LRT and SMK Taman SEA. Imagine trying to turn a car across that stream at the end of the school day."
+     ],
+     [
+      "",
+      "When Petaling Jaya’s school street project was announced in July, a second finding stood out. Of 344 people surveyed, 76.2% felt unsafe on the route. The study recorded vehicles travelling at up to 85km/h. Plans for Jalan SS2/3 and Jalan 21/37 called for a 30km/h school zone, raised crossings and continuous pavements."
+     ],
+     [
+      "What happened to 31 October?",
+      "That was the completion date given at the July briefing. On 7 October, city councillor Loh Y Lun told Media Selangor the existing speed humps had been raised and a pedestrian signal installed. He put completion of the longer-term work at year-end."
+     ],
+     [
+      "",
+      "On 17 November, the council’s development planning director Zain Azly Abdul Rahman told StarMetro that crews were widening the pavements. He identified RM1 million from the Housing and Local Government Ministry and RM200,000 from the council. The report described work in progress."
+     ],
+     [
+      "A kerb a grandparent can manage",
+      "Ching Leng Chu, the 78-year-old chair of the SS2 Selatan Residents Association, had asked for gradual slopes. Some older neighbours struggled to step up from the road."
+     ],
+     [
+      "",
+      "For a family planning to let a grandparent take over the school run, that is the part to check at dismissal time. Can both generations get from the station to the gate without stepping off the pavement to make room for the crowd?"
+     ]
     ],
-    "areas": "Kuching, Miri, Sibu and other Sarawak communities",
-    "articles": [
-      {
-        "slug": "daily-life-home-search-sarawak",
-        "title": "Six months of rent for a Kuching family. What happened in July?",
-        "deck": "When a family of nine in Kuching was offered a flat, the deposit and the first six months were covered. Their story shows how much can turn on the date a subsidy ends.",
-        "category": "Kuching families",
-        "sections": [
-          [
-            "",
-            "The offer of a flat in Taman Dahlia came on Christmas Eve 2025. For a family with six children, one of the most consequential details in the announcement was the word June."
-          ],
-          [
-            "",
-            "After eviction from Kampung Gita Laut, the family had been living in poor conditions in Kampung Sungai Maong. Their circumstances drew attention online. On 24 December, after visiting the homeless transit centre in Kuching, state minister Fatimah Abdullah described plans to move them into a Housing Development Corporation flat."
-          ],
-          [
-            "A deposit and six payments",
-            "Tupong assemblyman Fazzrudin Abdul Rahman’s service centre would pay the deposit and rent from January through June 2026. From July the family would take over. Fatimah also spoke about getting one of the children into school."
-          ],
-          [
-            "",
-            "The support covered two expenses that usually arrive together when a household moves. The deposit is due once. The rent comes back every month. The family had six months to find room for that second expense in a budget already supporting nine people."
-          ],
-          [
-            "A separate offer across Kuching",
-            "In May the corporation announced a change to Sarawak’s residential rental assistance scheme, which covers Kuching and nine other districts. The income ceiling rose from RM4,556 to RM5,504 a month. The assistance period grew from 36 months to 48."
-          ],
-          [
-            "",
-            "A household earning RM5,000 now fell inside that income limit, though income alone could not establish eligibility. The family offered the Taman Dahlia flat was promised help through a different arrangement. Nothing in the announcements shows that the wider scheme picked up their July rent."
-          ],
-          [
-            "",
-            "The question a year after that Christmas Eve offer is whether the family could stay once the first six payments ran out. The public record of the offer stops just before the answer."
-          ]
-        ],
-        "context": [
-          "Two kinds of support",
-          [
-            "January to June",
-            "The service centre’s specific pledge for one family in 2026."
-          ],
-          [
-            "RM948",
-            "Increase in the monthly household income ceiling for the separate state scheme."
-          ],
-          [
-            "12 extra months",
-            "Increase in the assistance period announced in May."
-          ]
-        ],
-        "sources": [
-          "https://ukas.sarawak.gov.my/web/subpage/news_view/31256",
-          "https://dayakdaily.com/evicted-kampung-sg-maong-family-to-move-into-hdc-flat-with-rental-support-from-tupong-rep/",
-          "https://dayakdaily.com/sarawak-rental-assistance-scheme-raises-income-ceiling-to-rm5504-extend-aid-to-48-months/"
-        ],
-        "evidence": [
-          "Sarawak Public Communication Unit · 24 December 2025. The family’s proposed move and the service centre’s undertaking.",
-          "DayakDaily · 25 December 2025. Coverage of the same announcement, including the July changeover.",
-          "DayakDaily · 21 May 2026. The Housing Development Corporation’s announcement on the separate state scheme."
-        ]
-      },
-      {
-        "slug": "verify-utilities-sarawak",
-        "title": "When Miri’s taps went dry, why did the water tanks need hoses?",
-        "deck": "At temporary tanks around Miri, getting water into a container was a problem in itself. Now a 4.2km pipeline project is meant to change what happens at Batu 7.",
-        "category": "Miri water supply",
-        "sections": [
-          [
-            "",
-            "Some of the people who turned up for water in Miri during the June disruption brought big bottles and storage containers. Watching residents fill them, Senadin assemblyman Lee Kim Shin had a suggestion for the water company. Put a hose on each tap."
-          ],
-          [
-            "",
-            "Sarawak Water had set up temporary tanks while crews worked on a leaking main at Batu 7, on the Miri to Bintulu road. Lee described two collection points in Permyjaya, including one near MYY Mall, another two in Desa Senadin and one in Tudan. A hose would let people fill large containers directly and lose less water to spillage."
-          ],
-          [
-            "The weight of the walk home",
-            "A 20-litre container holds about 20kg of water. A household collecting 60 litres in containers that size would have three such loads to move. A collection point within walking distance looks rather different on the return journey."
-          ],
-          [
-            "",
-            "Crews finished repairing the 1,100mm main at about 8.30am on 12 June. The network still had to refill, regain pressure and undergo flushing. That day the state’s Public Communication Unit reported that all affected areas had supply again."
-          ],
-          [
-            "Changing sides on the road to Miri",
-            "On 29 November, Works Minister Alexander Nanta Linggi said land acquisition and demolition at the new site were complete. A 4.2km replacement line would run on the right as drivers head towards Miri. The existing line runs on the left."
-          ],
-          [
-            "",
-            "The target is three years. The promise worth keeping from Nanta’s announcement is the order of the work. The contractor has to demonstrate that water flows through the new line before taking the old one out of service. In June, Miri households had to carry part of that supply themselves."
-          ]
-        ],
-        "context": [
-          "At Batu 7",
-          [
-            "11 June",
-            "Utusan Borneo reports on the temporary tanks."
-          ],
-          [
-            "12 June",
-            "Repairs finish in the morning. The state confirms restoration the same day."
-          ],
-          [
-            "29 November",
-            "The federal works minister sets out how the new line will replace the existing one."
-          ]
-        ],
-        "sources": [
-          "https://www.utusanborneo.com.my/2026/06/11/penduduk-miri-mula-dapatkan-bekalan-air-dari-tangki-sarawak-water",
-          "https://www.utusanborneo.com.my/2026/06/12/bekalan-air-di-miri-dijangka-pulih-berperingkat-dalam-tempoh-12-jam",
-          "https://ukas.sarawak.gov.my/web/subpage/news_view/42477",
-          "https://www.bernama.com/en/news.php?id=2641147"
-        ],
-        "evidence": [
-          "Utusan Borneo · 11 June 2026. Locations, large containers and Lee’s suggestion. The 60-litre example illustrates the load.",
-          "Utusan Borneo · 12 June. The repair time and steps needed to restore supply.",
-          "Sarawak Public Communication Unit · 12 June. Confirmation of restoration across affected areas.",
-          "Bernama · 29 November. Route, target duration and the testing sequence for the replacement line."
-        ]
-      }
+    "context": [
+     "The 500 metres to school",
+     [
+      "July 2026",
+      "The initial timetable ran to 31 October."
+     ],
+     [
+      "7 October",
+      "A councillor reported interim measures and a year-end target."
+     ],
+     [
+      "17 November",
+      "The council described pavement widening under way."
+     ]
+    ],
+    "sources": [
+     "https://mediaselangor.com/ms/2026/07/384975",
+     "https://www.thestar.com.my/metro/metro-news/2026/07/18/rm1mil-walkway-project-near-pjs-smk-taman-sea-to-be-ready-by-oct-31",
+     "https://mediaselangor.com/en/2026/10/399755",
+     "https://www.thestar.com.my/metro/metro-news/2026/11/17/push-to-improve-walkability-in-sgor"
+    ],
+    "evidence": [
+     "Media Selangor · 17 July 2026. The pedestrian count and proposed school zone.",
+     "StarMetro · 18 July. The survey, project timetable and comments from SS2 Selatan residents.",
+     "Media Selangor · 7 October. Interim work and the revised expectation for completion.",
+     "StarMetro · 17 November. MBPJ’s planning director on the works and the two allocations."
     ]
-  }
+   }
+  ]
+ },
+ {
+  "id": "R03",
+  "slug": "johor",
+  "name": "Johor",
+  "short": "Johor",
+  "headline": "Make a more informed move in Johor.",
+  "description": "Buyer-friendly editorial guides for comparing homes, daily journeys and neighbourhoods across Johor.",
+  "focus": [
+   "Local journeys and household routines",
+   "Comparing locations before a viewing",
+   "Longer-term practical considerations"
+  ],
+  "areas": "Johor Bahru, Iskandar Puteri, Kulai and other Johor communities",
+  "articles": [
+   {
+    "slug": "choosing-a-home-johor",
+    "title": "The RTS plans to run until midnight. Kulai’s last shuttle leaves at 8.35pm",
+    "deck": "Kulai rents can look tempting from Singapore. The January 2027 KTMB timetable and the planned RTS hours leave a gap that matters for anyone working late.",
+    "category": "Across the Causeway",
+    "sections": [
+     [
+      "",
+      "Say your shift ends at 8.30pm in Singapore. Even if you could step straight onto the RTS at Woodlands North at that moment, the five-minute ride would get you to Bukit Chagar just as the last Shuttle Selatan to Kulai was pulling out of a different station."
+     ],
+     [
+      "",
+      "On 22 December, RTS Operations set out plans for daily service from 6am to midnight. KTMB’s timetable effective 1 January 2027 lists the last three northbound shuttles from JB Sentral at 6.05pm, 7.10pm and 8.35pm. The last one reaches Kulai at 9.17pm."
+     ],
+     [
+      "The two directions cost different amounts",
+      "RTS Operations announced standard fares of RM9 from Bukit Chagar and S$9 from Woodlands North. At those rates 20 return commutes would cost RM180 for the trips to Singapore and S$180 to get back. A renter in Kulai and one near Bukit Chagar face the same cross-border fare."
+     ],
+     [
+      "",
+      "If a Kulai room saves RM300 a month, missing ten shuttles leaves just RM30 per late trip before the saving disappears. That is the break-even point in this example. The actual fare home will depend on the hour and the address."
+     ],
+     [
+      "Allow time for the change",
+      "Both immigration checks take place before boarding. Coming home, that means allowing time at Woodlands North and then getting from Bukit Chagar to JB Sentral."
+     ],
+     [
+      "",
+      "The RTS is targeting February 2027, subject to safety certification and approvals. KTMB could revise the timetable before then. The time worth checking again before signing a lease is the last departure you can actually catch."
+     ]
+    ],
+    "context": [
+     "Going home via JB Sentral",
+     [
+      "7.10pm",
+      "Penultimate Shuttle Selatan to Kulai on the January timetable."
+     ],
+     [
+      "8.35pm",
+      "Final shuttle, 85 minutes later."
+     ],
+     [
+      "9.17pm",
+      "Scheduled arrival at Kulai."
+     ]
+    ],
+    "sources": [
+     "https://www.ktmb.com.my/wp-content/uploads/2026/12/Shuttle-Selatan-1-Januari-2027-A3.pdf",
+     "https://www.bernama.com/en/general/news.php?id=2650941",
+     "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/factsheet--rts-link-woodlands-north-station-media-preview.html",
+     "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/10/news-releases/grantors-informed-rts-link-service-targeted-feb-2027.html"
+    ],
+    "evidence": [
+     "KTMB · Shuttle Selatan timetable effective 1 January 2027, northbound departures from JB Sentral and arrival times at Kulai.",
+     "Bernama · 22 December 2026. RTS Operations announces the standard fares and service hours.",
+     "Singapore Land Transport Authority · 2 December. Train journey and immigration arrangements.",
+     "Malaysia’s Transport Ministry and Singapore LTA · 2 October. Revised opening target and approval conditions."
+    ]
+   },
+   {
+    "slug": "prepare-johor-property-viewing",
+    "title": "Three queues at one Kulai junction. Which one leads to your gate?",
+    "deck": "Johor’s smart lights cut the queue from Kulai by 350 metres. On the Seelong side, a shorter line still left drivers at the back of the longest queue.",
+    "category": "On the road in Senai",
+    "sections": [
+     [
+      "",
+      "Drivers coming from the direction of Senai airport faced the shortest queue at Simpang 273T on Jalan Seelong. That remained true after the smart traffic lights went in. The other two approaches swapped places."
+     ],
+     [
+      "",
+      "From Kulai, the line shrank from 650 metres to 300. From Seelong, it went from 600 metres to 350. Before the change, Kulai drivers queued 50 metres further back. Afterwards, that distinction went to Seelong."
+     ],
+     [
+      "How the green light changes",
+      "In June, Johor housing and local government committee chairman Mohd Jafni Md Shukor inspected the road with council and police officials. Berita Harian reported that three junctions had been fitted with TrafficSens. Cameras and sensors detect traffic so that green times can change with demand."
+     ],
+     [
+      "",
+      "The first account put the morning trip down from 18 minutes to 14, with a five-minute saving in the evening. In September, the state published the same morning figures but put the evening trip at 16 minutes, down from 23. The two reports give no common set of travel dates to explain those extra two minutes."
+     ],
+     [
+      "Where does the queue end?",
+      "Consider a side street joining the Seelong approach 320 metres before the lights. A 350-metre queue would run 30 metres past its junction. Put the same side street on the Kulai approach and a 300-metre queue would stop 20 metres short."
+     ],
+     [
+      "",
+      "That hypothetical side street is the reason to look beyond a district travel time when viewing a terrace here. Stand at the turn out of the taman during the evening rush. Whether the queue reaches it could matter more than how fast cars get along the rest of the road."
+     ]
+    ],
+    "context": [
+     "Queue lengths at Simpang 273T",
+     [
+      "Kulai approach",
+      "650 metres fell to 300 metres."
+     ],
+     [
+      "Seelong approach",
+      "600 metres fell to 350 metres."
+     ],
+     [
+      "Senai airport approach",
+      "300 metres fell to 180 metres."
+     ]
+    ],
+    "sources": [
+     "https://www.beritaharian.sg/malaysia/sistem-lampu-isyarat-pintar-kurangkan-kesesakan-di-jalan-seelong-kulai",
+     "https://www.thestar.com.my/metro/metro-news/2026/07/11/tech-improving-vehicle-flow-in-kulai",
+     "https://mediadigitaljohor.gov.my/en/lampu-isyarat-pintar-kurangkan-masa-perjalanan-rakyat-lancarkan-aliran-trafik/"
+    ],
+    "evidence": [
+     "Berita Harian Singapore · 23 June 2026. The inspection, TrafficSens and early travel time estimates.",
+     "StarMetro · 11 July. Early monitoring at the three Jalan Seelong junctions.",
+     "Media Digital Johor · 27 September. The later peak travel times and lengths of each queue at Simpang 273T."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "R04",
+  "slug": "penang",
+  "name": "Penang",
+  "short": "Penang",
+  "headline": "Choose the side of Penang that suits your life.",
+  "description": "Thoughtful property guides for exploring neighbourhoods, island and mainland routines, and viewing decisions.",
+  "focus": [
+   "Island and mainland comparisons",
+   "Neighbourhood priorities",
+   "Property viewing preparation"
+  ],
+  "areas": "George Town, Bayan Lepas, Butterworth and other Penang communities",
+  "articles": [
+   {
+    "slug": "island-mainland-home-search",
+    "title": "Why Penang’s last ferry gives George Town workers an extra half hour",
+    "deck": "Almost 77 in every 100 ferry journeys were made on foot in the first eleven months of 2026. For a night-shift worker comparing homes on opposite shores, the decisive number might be 11.30pm.",
+    "category": "Crossing the strait",
+    "sections": [
+     [
+      "",
+      "Finish work in George Town at 11pm and, on the published timetable, you have half an hour to reach the last boat to Butterworth. Finish work at the same time in Butterworth and the last boat to George Town is already due to leave."
+     ],
+     [
+      "",
+      "The half-hour difference runs through the morning too. The first boat departs Sultan Abdul Halim terminal on the mainland at 6.30am. The first from Raja Tun Uda on Pengkalan Weld leaves at 7am. Living and working the other way round buys you a different working day."
+     ],
+     [
+      "The missing 13,514 journeys",
+      "On 18 December, Penang Port Commission chairman Yeoh Soon Hin reported just over three million passenger journeys for January to November 2026. Compare the same eleven months in 2025 and the service gained 161,004 trips."
+     ],
+     [
+      "",
+      "The pedestrian count alone rose from 2,131,010 to 2,305,528. That is an extra 174,518 trips. Subtract the two increases and the puzzle resolves itself. The motorcycle and bicycle categories together lost 13,514 journeys."
+     ],
+     [
+      "",
+      "Those figures include visitors and repeat crossings. One person travelling to work and back on 22 days contributes 44 journeys. At the commission’s listed RM2 adult foot fare, those crossings would cost RM88 at full price."
+     ],
+     [
+      "The last half-hour",
+      "For someone renting in Butterworth, the trip to time is the walk from work to the George Town terminal after closing up. The usual gap between boats is 20 to 30 minutes. Miss the last one and the whole calculation changes. How much of the month’s rent saving would go on a single late ride home by road?"
+     ]
+    ],
+    "sources": [
+     "https://penangport.gov.my/en/services/service/ferry-services",
+     "https://www.thestar.com.my/news/nation/2026/12/18/penang-ferry-service-surpasses-three-million-passengers-in-11-months",
+     "https://www.bernama.com/en/region/news.php?id=2649502"
+    ],
+    "evidence": [
+     "Penang Port Commission · Terminal locations, directional departures, intervals and listed fares.",
+     "The Star · 18 December 2026. Exact totals and pedestrian counts for both eleven-month periods.",
+     "Bernama · 18 December 2026. Motorcycle and bicycle counts. We calculated the combined change and the 22-day fare example."
+    ],
+    "context": [
+     "Last boat home",
+     [
+      "11pm",
+      "Butterworth to George Town"
+     ],
+     [
+      "11.30pm",
+      "George Town to Butterworth"
+     ],
+     [
+      "RM88",
+      "One adult making 22 return trips on foot at the full fare, before travel at either end."
+     ]
+    ]
+   },
+   {
+    "slug": "neighbourhood-walk-penang",
+    "title": "The RM370,606 repair at 5 Lebuh King came with a deal on the rent",
+    "deck": "A George Town altar maker had a stake in the restoration of his workshop. The part that protected his trade is invisible from the five-foot way.",
+    "category": "Heritage tenants",
+    "sections": [
+     [
+      "",
+      "At 5 Lebuh King, the restoration bill ran to RM370,606.40. The public record gives the cost down to the last 40 sen. The figure that mattered every month to the man making altars inside is harder to find."
+     ],
+     [
+      "",
+      "When the work was celebrated in August 2024, Yeap Chin Leong, trustee of the estate of Yeap Chor Ee, told reporters the tenant would pay below-market rent. The monthly sum was left out of the announcement."
+     ],
+     [
+      "Walk the six addresses",
+      "Work at No. 5 ran from 2 January to 1 July 2024. Craftspeople repaired timber, terracotta tiles, windows and flooring. This was the sixth building in a pilot scheme. The other five stand at Nos. 23 and 25 Lebuh Queen, Nos. 41 and 42A Lebuh Bishop, and 1 Lorong Muda."
+     ],
+     [
+      "",
+      "The George Town Heritage Habitat Seed Fund offered owners help with materials and professional fees. In exchange, participating tenants were to get at least five years at a negotiated rent. That gave the person whose livelihood depended on the address a reason to welcome the scaffolding."
+     ],
+     [
+      "Who pays for a UNESCO street?",
+      "In November 2026, Penang executive councillor Wong Hon Wai told the state assembly that UNESCO does not pay for George Town’s building repairs. Three local schemes had allocations totalling RM18.79 million. The fund linking restoration and tenancy accounted for RM1.88 million of that breakdown."
+     ],
+     [
+      "",
+      "A tour of the six addresses can show how the woodwork has weathered. To find out whether the scheme has kept the neighbourhood’s trades alive, go back when those first agreements expire. Count how many of the same tenants can afford to sign again."
+     ]
+    ],
+    "sources": [
+     "https://www.buletinmutiara.com/six-heritage-buildings-revitalised-since-2018/",
+     "https://www.freemalaysiatoday.com/category/nation/2024/08/24/sixth-restoration-work-under-george-town-heritage-habitat-seed-fund-completed",
+     "https://gtwhi.com.my/our-work/george-town-heritage-habitat-seed-fund/",
+     "https://www.buletinmutiara.com/rm18-79-juta-diperuntuk-bantu-pemuliharaan-bangunan-warisan-george-town/"
+    ],
+    "evidence": [
+     "Buletin Mutiara · August 2024. Dates, exact repair cost and six pilot addresses.",
+     "Free Malaysia Today · 24 August 2024. The estate trustee’s account of the rent arrangement and the tenant’s trade.",
+     "George Town World Heritage Incorporated · The fund’s terms, including the tenancy commitment.",
+     "Buletin Mutiara · 4 November 2026. The assembly’s three allocations. The original RM3 million seed fund and the November breakdown cover different announcements."
+    ],
+    "context": [
+     "The November funding breakdown",
+     [
+      "RM1.88m",
+      "Heritage Habitat Seed Fund"
+     ],
+     [
+      "RM10.64m",
+      "Category I building repair incentives"
+     ],
+     [
+      "RM6.27m",
+      "Category II building repair incentives"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "R05",
+  "slug": "kedah-perlis",
+  "name": "Kedah & Perlis",
+  "short": "Kedah & Perlis",
+  "headline": "Find the right balance between town and quieter living.",
+  "description": "Practical home-search ideas for comparing town centres, suburban streets and quieter communities in Kedah and Perlis.",
+  "focus": [
+   "Access to essential facilities",
+   "Home condition and utilities",
+   "Town and outskirts comparisons"
+  ],
+  "areas": "Alor Setar, Sungai Petani, Kangar and other Kedah and Perlis communities",
+  "articles": [
+   {
+    "slug": "town-or-outskirts-home-search",
+    "title": "All four santan stalls taken, 30 fish tables vacant at Kangar’s Pasar Besar Sena",
+    "deck": "The number of stalls at Pasar Besar Sena looks impressive on paper. Try getting fresh coconut milk after work.",
+    "category": "Market life",
+    "sections": [
+     [
+      "",
+      "A family coming into Kangar for the ingredients for ketupat palas might make two stops inside Pasar Besar Sena. One is a santan stall. The other, for the leaves to wrap the rice, is fruit stall No. 5."
+     ],
+     [
+      "",
+      "On 13 March, as Aidilfitri approached, MalaysiaAktif reported that Ahmad Hamid at No. 5 had received about 4,000 palas shoots from Kedah. He expected another 2,000. The leaves were getting harder to source, he said, as collectors had to go deeper into swamp forest."
+     ],
+     [
+      "How much coconut can one stall get through?",
+      "Sunita Abd Hamid, a santan seller at the same market, put an ordinary day’s coconut processing at about 700kg. Near the festive peak it could reach two tonnes. At her estimated yield of 300kg of thick coconut milk per tonne, that works out to about 210kg on an ordinary day and as much as 600kg near Raya."
+     ],
+     [
+      "",
+      "Even with an early start, she said she usually ran out between 3pm and 4pm. Someone leaving work at five could live across the road and still miss her."
+     ],
+     [
+      "A market with two occupancy rates",
+      "The Perlis Municipal Council rental register lists all four santan stalls as occupied. The same goes for all 12 chicken tables and all 12 meat tables. In the fish section, only 18 of 48 tables were occupied. That leaves five of every eight vacant."
+     ],
+     [
+      "",
+      "The register records leases. How many traders opened this morning is another question. For a household on the outskirts weighing up a longer drive, the useful detail is when the last batch sells. Moving ten minutes closer to the market buys very little if the shopping has to wait until after work."
+     ]
+    ],
+    "sources": [
+     "https://www.mpperlis.gov.my/ms/tapak-sewaan",
+     "https://malaysiaaktif.my/2026/03/juadah-raya-lebih-enak-santan-segar-tetap-jadi-pilihan-masyarakat-perlis/",
+     "https://malaysiaaktif.my/2026/03/permintaan-daun-palas-meningkat-menjelang-syawal/"
+    ],
+    "evidence": [
+     "Perlis Municipal Council · Pasar Besar Sena rental register. Occupancy is a snapshot and can change.",
+     "MalaysiaAktif · 13 March 2026. Sunita Abd Hamid’s quantities, yield and sell-out times. The daily output estimates are our calculations.",
+     "MalaysiaAktif · 13 March 2026. Ahmad Hamid’s orders, supplier and stall location."
+    ],
+    "context": [
+     "Spaces taken at Pasar Besar Sena",
+     [
+      "4 of 4",
+      "Santan stalls"
+     ],
+     [
+      "18 of 48",
+      "Fish tables"
+     ],
+     [
+      "58 of 72",
+      "Vegetable tables"
+     ]
+    ]
+   },
+   {
+    "slug": "utility-checks-before-viewing",
+    "title": "Why water inspectors went looking for pumps in Taman Lembah Bujang",
+    "deck": "In March, residents heard about heat and rising demand. Within a month the water regulator was looking at what happened inside the gates of individual homes.",
+    "category": "Water pressure",
+    "sections": [
+     [
+      "",
+      "A pump can make the upstairs shower feel powerful during a viewing. At Taman Lembah Bujang, the question that brought water inspectors to the neighbourhood was where those pumps were drawing their water from."
+     ],
+     [
+      "",
+      "The first clue in the public record comes from a meeting on 29 March 2026. Residents of Phase 4 sat down with Syarikat Air Darul Aman, Kedah’s water operator, and its central region manager Mohd Ashraf Mohd Shariff."
+     ],
+     [
+      "Two visits, 29 days apart",
+      "In an account issued from Sungai Petani, the operator said increased consumption and hot, dry weather had contributed to disruptions. It described plans to stabilise pressure over several time frames. The account gave residents no pressure readings for their streets."
+     ],
+     [
+      "",
+      "On 27 April, the northern team from the National Water Services Commission joined the operator at Taman Lembah Bujang. Low-pressure complaints had raised suspicions about pump use. The inspectors stressed the importance of a suction tank on the inlet side of a pump."
+     ],
+     [
+      "What the tank changes",
+      "With a tank in between, water from the street fills a reservoir. The pump draws from that reserve, sparing the shared pipe the direct pull of the pump. It also explains how a strong shower and a weak incoming supply can exist at the same address."
+     ],
+     [
+      "",
+      "The April account names the wider taman. It identifies no offending household and gives no finding that pumps caused the March disruption. For a buyer, the more revealing demonstration is to watch the storage tank refill after water has been used. A shower lasting five minutes can run entirely on water collected hours earlier."
+     ]
+    ],
+    "sources": [
+     "https://www.sada.com.my/post/157",
+     "https://sada.com.my/post/165"
+    ],
+    "evidence": [
+     "Syarikat Air Darul Aman · 31 March 2026. Its account of the Phase 4 dialogue on 29 March.",
+     "Syarikat Air Darul Aman · 27 April 2026. The joint inspection with SPAN and the explanation of suction tanks."
+    ],
+    "context": [
+     "What the operator put on record",
+     [
+      "29 March",
+      "The meeting concerned Phase 4."
+     ],
+     [
+      "27 April",
+      "The inspection report covered Taman Lembah Bujang without naming a phase."
+     ],
+     [
+      "Still open",
+      "Neither report supplies pressure readings before and after the visits."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "R06",
+  "slug": "perak",
+  "name": "Perak",
+  "short": "Perak",
+  "headline": "Make a thoughtful home search across Perak.",
+  "description": "Practical guidance for comparing everyday access, property condition and the places that matter to you.",
+  "focus": [
+   "Neighbourhood exploration",
+   "Home-viewing observations",
+   "Maintenance and long-term fit"
+  ],
+  "areas": "Ipoh, Taiping, Teluk Intan and other Perak communities",
+  "articles": [
+   {
+    "slug": "compare-homes-perak",
+    "title": "Ipoh’s hospital has 1,323 parking bays. Patients and visitors get 678",
+    "deck": "Parents collecting children and families arriving at hospital compete for space on Jalan Raja Ashman Shah. A plan for 355 extra bays leaves one important number missing.",
+    "category": "Street pressure",
+    "sections": [
+     [
+      "",
+      "At noon on Jalan Raja Ashman Shah, hospital traffic meets the school run. A visitor who gave his name as Fazlan told StarMetro in October 2024 that parents were collecting children from two schools opposite Hospital Raja Permaisuri Bainun. He was trying to explain why a longer walk from a distant parking space could be such a burden for someone bringing a wheelchair or an infant."
+     ],
+     [
+      "",
+      "In June 2026 a video questioning parking summonses near the hospital drew a response from Perak health executive councillor A. Sivanesan. Cars in prohibited spots had obstructed ambulances and other emergency vehicles, he said. He also provided a breakdown of the hospital car park."
+     ],
+     [
+      "Where the 1,323 spaces go",
+      "Of the existing bays, 645 were for staff and 678 for the public. The hospital had 5,135 permanent and contract workers, roughly eight people on the payroll per staff bay. Shift patterns make that a poor measure of the queue at noon, but the figures explain why staff have a claim on new spaces too."
+     ],
+     [
+      "",
+      "Sivanesan said reorganising the car park and introducing mechanical parking could lift the total to 1,678. That would add 355 bays, an increase of almost 27%. In September the state health director said multilevel parking at three hospitals, including Ipoh’s, was expected to be operational in 2027."
+     ],
+     [
+      "What reaches the street",
+      "The announcements leave the split of those 355 bays open. A family living near the hospital could learn more from one hour of observation after the work opens. As the schools empty, how many cars still circle the block and how many drivers end up waiting across somebody’s gate?"
+     ]
+    ],
+    "sources": [
+     "https://www.thestar.com.my/metro/metro-news/2024/10/04/critical-need-for-larger-carpark-at-ipoh-hospital",
+     "https://www.utusan.com.my/nasional/2026/06/isu-parkir-hrpb-kenderaan-disaman-kerana-halang-laluan/",
+     "https://www.thestar.com.my/metro/metro-news/2026/09/14/more-parking-bays-for-three-perak-hospitals"
+    ],
+    "evidence": [
+     "StarMetro · 4 October 2024. Visitors describe the overlap with school collections and access difficulties.",
+     "Utusan Malaysia · 25 June 2026. Enforcement, staffing, the split of the 1,323 bays and the proposed capacity.",
+     "The Star · 14 September 2026. State health director’s forecast for three hospitals."
+    ],
+    "context": [
+     "Inside the hospital gates",
+     [
+      "645",
+      "Bays reserved for staff in the June figures"
+     ],
+     [
+      "678",
+      "Public bays at the same date"
+     ],
+     [
+      "355",
+      "Extra spaces proposed across both groups combined"
+     ]
+    ]
+   },
+   {
+    "slug": "maintenance-checklist-perak",
+    "title": "Two drains on opposite sides of Lot 509. Who is digging which one?",
+    "deck": "After flooding in Kamunting, a Taiping council meeting put a developer and a government department on different sides of the same boundary.",
+    "category": "Flood repairs",
+    "sections": [
+     [
+      "",
+      "At 2pm on 15 September, the temporary shelter at Dewan Orang Ramai Changkat Larah closed. It had been open for 17½ hours. District disaster committee chairman Nasrul Menhat said the floodwater had receded and everyone had gone home."
+     ],
+     [
+      "",
+      "Among those who had sought shelter were residents of Taman Kamunting Mutiara. The 76 people recorded at the hall that morning came from four neighbourhoods, including Taman Larah Damai, Kampung Changkat and Taman Lela. The shelter figures give no count of the houses that took water along any particular road."
+     ],
+     [
+      "A much smaller patch of ground",
+      "Two months later, on 17 November, representatives of Taman Kamunting Mutiara met Taiping Municipal Council. The council’s account pinpoints a boundary beside an open space in the housing estate. On the other side is a housing development on Lot 509."
+     ],
+     [
+      "",
+      "Inside the site, the developer was required to provide a temporary earth drain under its approved earthworks plan. The council said it issued a letter that day directing compliance. The aim was to keep surface water from the site out of the housing estate."
+     ],
+     [
+      "",
+      "On the open ground beside the boundary, the Department of Irrigation and Drainage planned a separate earth drain to intercept runoff coming from outside. The department was also deepening the river and building up its bank."
+     ],
+     [
+      "A letter and a finished drain",
+      "The council’s account assigns work. It stops short of establishing what caused the September flood. For a household facing the open space, a photograph of one freshly dug channel still leaves a question. Which side of the boundary is it on, and who has checked the other side?"
+     ]
+    ],
+    "sources": [
+     "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/banjir-perak-76-penduduk-terjejas-ditempatkan-di-pps/",
+     "https://mgperak.com/banjir-di-taiping-pulih-pps-ditutup/",
+     "https://www.govserv.org/MY/Taiping/380390088416/Majlis-Perbandaran-Taiping"
+    ],
+    "evidence": [
+     "RTM · 15 September 2026. The four communities using the hall and the morning count.",
+     "MG Perak · 15 September 2026. The district chairman’s confirmation of the closure and return home.",
+     "Taiping Municipal Council · November meeting and Lot 509 instructions, from the indexed copy of its update on GovServ. This rolling archive can show different dates."
+    ],
+    "context": [
+     "Who holds which record?",
+     [
+      "Taiping council",
+      "The 17 November direction on earthworks."
+     ],
+     [
+      "Developer",
+      "The temporary channel within Lot 509."
+     ],
+     [
+      "Drainage department",
+      "The proposed channel on the open ground beside the lot."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "R07",
+  "slug": "negeri-sembilan-melaka",
+  "name": "Negeri Sembilan & Melaka",
+  "short": "N. Sembilan & Melaka",
+  "headline": "A home that supports your everyday plans.",
+  "description": "Neighbourhood and home-search guidance across Negeri Sembilan and Melaka, built around real household needs.",
+  "focus": [
+   "Family and work routines",
+   "Access and neighbourhood character",
+   "Viewing preparation"
+  ],
+  "areas": "Seremban, Nilai, Melaka City and other communities in Negeri Sembilan and Melaka",
+  "articles": [
+   {
+    "slug": "neighbourhood-fit-negeri-sembilan-melaka",
+    "title": "Four schools near Tiara Sendayan. One father still left home at 6.40am",
+    "deck": "School pins on a map make a new township look well served. Two families on the same estate in Labu describe the very different mornings behind those pins.",
+    "category": "School places",
+    "sections": [
+     [
+      "",
+      "Hazura Zakariah and Shaharil Iham each had four children to get to school. Both families lived in Taman Tiara Sendayan. Both made a stop at SK Labu. From there, their mornings went in different directions."
+     ],
+     [
+      "",
+      "Hazura told Utusan Malaysia in July that she left as early as 6.50am. Two children attended SK Labu and the older two went to SMK Dato’ Shahardin on Jalan Labu. Shaharil set off ten minutes earlier. After dropping his youngest at SK Labu he still had three children to take to SMK Bandar Enstek, about 12km from home. Rain or a queue could make them late."
+     ],
+     [
+      "When the school run changes a job",
+      "Utusan counted four primary schools roughly five to 12km from the 13-phase estate. In neighbouring Taman Gadong Jaya, Saiful Kamarul had secured a place at the nearer SK Gadong Jaya for his child. Even so, he said he had left a steady job and started selling pau by the roadside so he could manage drop-offs and collection."
+     ],
+     [
+      "Which gate will open next year?",
+      "Further north in Nilai, state education director Khalidah Omar identified classes of up to 42 or 43 pupils in crowded areas in January. She explained that locality, the primary school a pupil attends and application timing can all affect placement. Families living in Negeri Sembilan sometimes send their children to primary school near work in Selangor, then seek a place back home for Form One."
+     ],
+     [
+      "",
+      "Khalidah expected the Desa Casuarina complex in Nilai to open in 2027. That forecast gives a family in Labu no guarantee of a shorter trip. Hazura and Shaharil shared a primary school stop. The address that separated their journeys was the secondary school. That is the second pin to put on the map before choosing a house."
+     ]
+    ],
+    "context": [
+     "Two routes from one estate",
+     [
+      "6.40am",
+      "Shaharil’s early start for SK Labu and SMK Bandar Enstek."
+     ],
+     [
+      "6.50am",
+      "Hazura’s early start for SK Labu and SMK Dato’ Shahardin."
+     ],
+     [
+      "12km",
+      "Approximate distance from Shaharil’s home to the secondary school alone."
+     ]
+    ],
+    "sources": [
+     "https://www.utusan.com.my/nasional/2026/07/sekolah-kurang-antara-rintihan-penduduk-labu/",
+     "https://www.utusan.com.my/nasional/2026/01/nilai-seremban-kawasan-tumpuan-sekolah-sesak/",
+     "https://bernama.com/bm/news.php?id=2511396"
+    ],
+    "evidence": [
+     "Utusan Malaysia · 22 July 2026. Interviews with Hazura, Shaharil and Saiful and distances from Tiara Sendayan.",
+     "Utusan Malaysia · 12 January 2026. The state education director on placement criteria and class sizes.",
+     "Bernama · 12 January 2026. The proposed timing of the new primary and secondary schools in Nilai."
+    ]
+   },
+   {
+    "slug": "rent-or-buy-comparison",
+    "title": "Klebang’s April key ceremony was for 800 homes. What happened to the other 255?",
+    "deck": "April’s key ceremony and November’s wait for a certificate both made news in Melaka. The difference comes down to which Klebang project a family applied for.",
+    "category": "Rent to own",
+    "sections": [
+     [
+      "",
+      "When Nor Azwani Lassim started waiting for a flat in Klebang, she had no children. By the time she spoke to Malaysia Gazette in March 2022, she had two. She was still living in a family home in Klebang Kechil and visiting the stalled site almost every day."
+     ],
+     [
+      "",
+      "The nasi lemak seller said alternative accommodation could cost RM800 a month, beyond her means. At that rent, even a six-month stopgap would have cost RM4,800."
+     ],
+     [
+      "The last tenth of the job",
+      "In that same report a state executive councillor put construction at 90% complete. A replacement contractor took over in June 2022. By July, Klebang assemblyman Lim Ban Hong was pointing to December 2023 as the new finish date for the public housing scheme."
+     ],
+     [
+      "",
+      "In March 2026 Lim told Melaka Hari Ini that final system tests remained. The state housing board would update the eligibility list for the 255 units under a rent-to-own arrangement. In September, Malaysia Gazette reported a target to place households in the development by year end."
+     ],
+     [
+      "Why the April photos were so easy to misread",
+      "On 2 April, a ceremony took place at Residensi Klebang 2. Those 800 units belonged to PR1MA. The flat Nor Azwani hoped to rent was one of 255 in the separate public housing project known as PPR Klebang, also called PRR Klebang."
+     ],
+     [
+      "",
+      "On 4 November, The Star put the two developments side by side. Lim reported the April handover for one and a Certificate of Completion and Compliance still pending for the other. The reports reviewed here do not establish when Nor Azwani received an offer or moved in. For her family, the milestone worth marking would be the day they could stop visiting the site and start going home."
+     ]
+    ],
+    "context": [
+     "Klebang’s two projects",
+     [
+      "800 units",
+      "PR1MA Residensi Klebang 2. Key ceremony on 2 April 2026."
+     ],
+     [
+      "255 units",
+      "PPR or PRR Klebang. The public housing project was still awaiting certification in the 4 November report."
+     ],
+     [
+      "RM800",
+      "Monthly rent Nor Azwani said she could not afford elsewhere in 2022."
+     ]
+    ],
+    "sources": [
+     "https://malaysiagazette.com/2022/03/29/sampai-dah-anak-dua-rumah-masih-terbengkalai-pembeli/",
+     "https://malaysiagazette.com/2022/07/22/selepas-4-tahun-terbengkalai-ppr-klebang-dijangka-siap-2023/",
+     "https://www.melakahariini.my/ppr-klebang-siap-tahun-ini/",
+     "https://www.pr1ma.my/contents/735",
+     "https://malaysiagazette.com/2026/09/10/melaka-sasar-bina-41190-unit-rmm-menjelang-2030/",
+     "https://www.thestar.com.my/news/nation/2026/11/04/new-township-waterfront-expansion-key-to-lim-ban-hongs-klebang-manifesto"
+    ],
+    "evidence": [
+     "Malaysia Gazette · 29 March 2022. Nor Azwani’s account and the reported 90% completion figure.",
+     "Malaysia Gazette · 22 July 2022. Appointment of the new contractor and the December 2023 target.",
+     "Melaka Hari Ini · 6 March 2026. Final tests, rent-to-own plans and the list of applicants.",
+     "PR1MA · 2 April 2026. Joint key ceremony at Residensi Klebang 2.",
+     "Malaysia Gazette · 10 September 2026. The state’s target for allocations at PRR Klebang.",
+     "The Star · 4 November 2026. Lim’s account of both developments during the state election campaign."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "R08",
+  "slug": "east-coast",
+  "name": "East Coast",
+  "short": "East Coast",
+  "headline": "Search with confidence along the East Coast.",
+  "description": "Practical property search guides for Pahang, Terengganu and Kelantan, with attention to access and environmental due diligence.",
+  "focus": [
+   "Property and environmental checks",
+   "Daily transport and access",
+   "Viewing and preparedness"
+  ],
+  "areas": "Pahang, Terengganu and Kelantan communities",
+  "articles": [
+   {
+    "slug": "environmental-due-diligence",
+    "title": "In Rantau Panjang, Asmah counts the flood in months of lost trade",
+    "deck": "The stall sells fish satay. The river project is measured in percentages. The number that matters to a trader is how long the shutters have to stay down.",
+    "category": "Kelantan floods",
+    "sections": [
+     [
+      "",
+      "Asmah Husin, 65, told Bernama in September that for three monsoons running she had shut her food stall in Rantau Panjang for more than a month at a time. Add those closures together and she lost more than a quarter of a year’s trading time."
+     ],
+     [
+      "",
+      "There’s a local expression for the water that hangs around after a flood. Banjir termenung. For a family earning its living from the town centre, the day the river peaks is only the beginning of the calculation."
+     ],
+     [
+      "When the school shuts too",
+      "Mukim head Wan Idris Wan Deraman named three schools that had had to close during floods, including SJK(C) Khay Boon. In nearby Kampung Tersang, Wan Rohaya Abdullah told Utusan Malaysia in October that people had lost belongings in earlier floods and were bracing for another monsoon."
+     ],
+     [
+      "Three deadlines on the same river",
+      "The Energy Transition and Water Transformation Ministry put the first phase of the Sungai Golok project at 73.01% complete in October. That phase includes river embankments and the Kuala Jambu outlet gate. Its target had slipped from August 2024 to July 2027."
+     ],
+     [
+      "",
+      "The wall designed for both flood control and border security falls under the second phase, due in October 2028. Work on several waterways stretches into April 2029 under the third. The ministry cited changes to land acquisition, the route and drainage capacity."
+     ],
+     [
+      "",
+      "A shoplot owner could point to July 2027 as the date the first works are due. A prospective tenant has a better question for the neighbours. After the last flood, on what day could a customer walk in and buy lunch again?"
+     ]
+    ],
+    "context": [
+     "The ministry’s October timetable",
+     [
+      "July 2027",
+      "Phase one includes the Kuala Jambu outlet gate."
+     ],
+     [
+      "October 2028",
+      "Phase two includes the flood and security wall."
+     ],
+     [
+      "April 2029",
+      "Phase three includes work on Sungai Meranti and Sungai Lanas."
+     ]
+    ],
+    "sources": [
+     "https://www.bernama.com/bm/news.php?id=2613103",
+     "https://www.utusan.com.my/nasional/2026/10/30000-penduduk-rantau-panjang-resah-plsb-sungai-golok-tertangguh/",
+     "https://www.petra.gov.my/uploads/content-downloads/file_20261011172401.pdf"
+    ],
+    "evidence": [
+     "Bernama · 29 September 2026. Interviews with Asmah Husin and the local headman about closures.",
+     "Utusan Malaysia · 8 October. Kampung Tersang residents and the revised first phase deadline.",
+     "Energy Transition and Water Transformation Ministry · 11 October, page 2. Works in each phase, progress and target dates."
+    ]
+   },
+   {
+    "slug": "access-and-services-east-coast",
+    "title": "One bridge out, one road left for 700 homes in Kuantan",
+    "deck": "After the road bridge at Lorong Indera Mahkota 19 collapsed, Taman Shahzan had a single way in and out. The council’s June update left one crucial date open.",
+    "category": "Neighbourhood access",
+    "sections": [
+     [
+      "",
+      "The second entrance to Taman Shahzan used to give drivers a choice. When the main bridge collapsed, that other entrance suddenly had to carry traffic in both directions for an estate of about 700 homes."
+     ],
+     [
+      "",
+      "Mohd Azeli Mohamad, a resident, told Utusan Malaysia that the ground had given way after heavy rain in November 2025. The bridge closed to all vehicles. By June 2026, residents were still reporting congestion and disruption to nearby businesses."
+     ],
+     [
+      "Why the council wanted a different crossing",
+      "Kuantan city councillor Nik Mohd Ridzuan Kamarudin said an inspection had raised doubts about the long-term safety of the existing structure. The proposed replacement would use an arch culvert, allowing water to pass through an opening beneath the road."
+     ],
+     [
+      "",
+      "At a community dialogue the neighbourhood association also raised a slope behind the houses. It proposed a height barrier on the bridge to control heavy vehicles. That proposal tells us what worried residents. The inspection account gave no finding that a particular vehicle had caused the collapse."
+     ],
+     [
+      "When would six months be up?",
+      "On 30 June, the councillor expected a contractor to be appointed in mid-July. Construction itself could take six to eight months, depending on site conditions. Even an immediate start in mid-July would have put the earliest finish in mid-January 2027."
+     ],
+     [
+      "",
+      "That is a calculation from the June forecast. Those reports give no confirmed start or reopening date. The practical test for a household considering a move to Taman Shahzan is how long the school run takes if every car on the estate has to use the same exit again."
+     ]
+    ],
+    "context": [
+     "Reading the six-month estimate",
+     [
+      "November 2025",
+      "Residents date the collapse to heavy rain that month."
+     ],
+     [
+      "Mid-July 2026",
+      "Expected contractor appointment in the council member’s June account."
+     ],
+     [
+      "Six to eight months",
+      "Estimated construction period, starting when work begins."
+     ]
+    ],
+    "sources": [
+     "https://www.utusan.com.my/berita/2026/06/setengah-tahun-tunggu-jambatan-runtuh-dibaik-pulih/",
+     "https://www.utusan.com.my/nasional/2026/06/jambatan-taman-shahzan-dijangka-siap-seawal-enam-bulan-lagi/"
+    ],
+    "evidence": [
+     "Utusan Malaysia · 12 June 2026. Resident Mohd Azeli’s account and the remaining route into the estate.",
+     "Utusan Malaysia · 30 June. Follow-up with a city councillor on the design, households affected and contracting timetable."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "R09",
+  "slug": "sabah-labuan",
+  "name": "Sabah & Labuan",
+  "short": "Sabah & Labuan",
+  "headline": "Choose a home around the life you live.",
+  "description": "Home-search and neighbourhood guides for Sabah and Labuan, focused on location, accessibility and viewing preparation.",
+  "focus": [
+   "Journey planning",
+   "Property condition and access",
+   "Practical home comparisons"
+  ],
+  "areas": "Kota Kinabalu, Sandakan, Tawau, Labuan and surrounding communities",
+  "articles": [
+   {
+    "slug": "choosing-location-sabah-labuan",
+    "title": "Labuan’s ferries got better at leaving on time. Can your car get aboard?",
+    "deck": "A passenger heading to Menumbok after work and a driver taking the family car across face two different bottlenecks. Only one of them stands to benefit from extra evening speedboats.",
+    "category": "Island commute",
+    "sections": [
+     [
+      "",
+      "A ferry can leave exactly on time and still ruin a family’s holiday. In November 2025, a regular Labuan traveller told the Daily Express that after more than an hour in a ticket queue, they reached the counter to find their preferred Christmas travel date sold out. Online booking was being upgraded."
+     ],
+     [
+      "A quicker departure",
+      "By 19 March 2026, Labuan Corporation had good news for drivers. Extra customs teams and the temporary closure of a drive-through immigration kiosk had helped cut average departure delays at the vehicle ferry terminal from 30 to 60 minutes to under ten."
+     ],
+     [
+      "",
+      "The Marine Department and operators were also getting stricter about late vehicles. A driver who had grown used to a ferry running half an hour behind could no longer count on that extra time."
+     ],
+     [
+      "The 6pm question",
+      "In May, deputy minister Lo Su Fui announced plans for more speedboats to Menumbok after 6pm. That could help someone finishing a shift in Labuan who can walk aboard and get a lift on the Sabah side."
+     ],
+     [
+      "",
+      "For anyone taking a car, the question remained whether there was space on a roll-on, roll-off ferry. On 20 May, regular user and local politician Abdul Wahab Zainal said peak dates could require booking weeks ahead. He called for round-the-clock service during busy periods."
+     ],
+     [
+      "",
+      "His suggestion was a proposal. For a household weighing a move to the island, one detail can change the calculation entirely. If there’s a car waiting in Menumbok, the last passenger boat matters. If the car is in Labuan, the last available vehicle space matters more."
+     ]
+    ],
+    "context": [
+     "Three different waits",
+     [
+      "Over an hour",
+      "One passenger’s queue for a ticket during a 2025 system change."
+     ],
+     [
+      "Under ten minutes",
+      "Average delay in vehicle ferry departures reported in March 2026."
+     ],
+     [
+      "After 6pm",
+      "May proposal for more passenger speedboats towards Menumbok."
+     ]
+    ],
+    "sources": [
+     "https://www.dailyexpress.com.my/news/270744/online-ticketing-upgrade-causes-gridlock",
+     "https://www.bernama.com/en/news.php?id=2536001",
+     "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sinergi-labuan-menumbok-perkukuh-pengangkutan-laut-tambah-perkhidmatan-malam/",
+     "https://www.dailyexpress.com.my/news/281819/feri-labuan-wajar-beroperasi-24-jam-pada-musim-puncak/"
+    ],
+    "evidence": [
+     "Daily Express · 18 November 2025. One traveller’s experience during the booking system upgrade.",
+     "Bernama · 19 March 2026. Labuan Corporation on departure delays and the rule for late vehicles.",
+     "RTM · 4 May. Proposed expansion of evening speedboat trips to Menumbok.",
+     "Daily Express · 20 May. Abdul Wahab Zainal’s call for longer vehicle ferry hours at busy times."
+    ]
+   },
+   {
+    "slug": "property-viewing-sabah-labuan",
+    "title": "Why Papar’s old backup water intake could cover just 39% of demand at two plants",
+    "deck": "A December upgrade at Kabang has changed the odds when salt gets into the river. The bigger Kogopon project has a new target date.",
+    "category": "Inside the water network",
+    "sections": [
+     [
+      "",
+      "When chloride levels climb at the Limbahau intake, two treatment plants in Papar can draw raw water from Kabang instead. Until recently there was a flaw in that arrangement. The entire backup supply fell short of what even the smaller plant needed on its own."
+     ],
+     [
+      "",
+      "Papar MP Armizan Mohd Ali put the daily requirements at ten million litres for the EWSS plant and 13 million for Jetama. The old intake at Kabang could provide nine million. If both plants had to rely on it alone, they would be short by 14 million litres a day."
+     ],
+     [
+      "What arrived in December",
+      "On 11 December, Armizan confirmed the upgraded intake was operating. The works included three new pumps, nine kilometres of pipeline and three bridges to carry the pipes. Kabang could now supply up to 30 million litres a day."
+     ],
+     [
+      "",
+      "At full capacity that would leave seven million litres above the two plants’ combined requirement. For households, the gain is a second source large enough to keep both plants supplied when the usual intake is too salty. The water still has to be treated and carried to each neighbourhood."
+     ],
+     [
+      "The November opening that slipped",
+      "In July, Chief Minister Hajiji Noor expected the expanded Kogopon plant to operate in November. Armizan’s December update put the target in the first quarter of 2027. He wanted treatment capacity brought online while land issues for pipes to Kimanis and a storage tank in Putatan were resolved."
+     ],
+     [
+      "",
+      "For a family at the end of that proposed pipeline, the telling date will be when treated water first reaches Kimanis through it. The pumps that started at Kabang in December feed a different part of the system."
+     ]
+    ],
+    "context": [
+     "Could Kabang cover both plants?",
+     [
+      "23 million litres",
+      "Combined daily requirement at Limbahau."
+     ],
+     [
+      "39%",
+      "Share the previous nine million litres a day could cover."
+     ],
+     [
+      "130%",
+      "Share the upgraded intake could cover at full capacity. Percentages rounded."
+     ]
+    ],
+    "sources": [
+     "https://bernama.com/en/general/news.php?id=2586887",
+     "https://www.bernama.com/en/news.php?id=2646856"
+    ],
+    "evidence": [
+     "Bernama · 28 July 2026. The chief minister’s original expectations for Kogopon and Kabang.",
+     "Bernama · 11 December. Commissioning, plant requirements and the revised Kogopon target. The capacity comparisons are our calculations."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "R10",
+  "slug": "sarawak",
+  "name": "Sarawak",
+  "short": "Sarawak",
+  "headline": "A clearer way to explore your next Sarawak home.",
+  "description": "Useful editorial guides for comparing neighbourhoods, travel and property essentials across Sarawak.",
+  "focus": [
+   "Local routines and connectivity",
+   "Viewing and utility checks",
+   "Home-search planning"
+  ],
+  "areas": "Kuching, Miri, Sibu and other Sarawak communities",
+  "articles": [
+   {
+    "slug": "daily-life-home-search-sarawak",
+    "category": "Kuching families",
+    "title": "When six months of rent support ends, what can a Kuching tenant apply for?",
+    "deck": "The Taman Dahlia offer covered the deposit and six months of rent. A separate state scheme changed before the first payment was due from the family. The distinction matters to anyone facing a similar handover.",
+    "sections": [
+     [
+      "",
+      "For a Kuching family of nine, the move announced on Christmas Eve 2025 came with two different bills. There was a deposit to find once, and rent to find every month. The offer from the Tupong service centre put a date on when that second bill would become the family’s responsibility."
+     ],
+     [
+      "What the offer covered",
+      "After the family’s eviction from Kampung Gita Laut, they had been living in Kampung Sungai Maong. State minister Fatimah Abdullah announced plans for a Housing Development Corporation flat in Taman Dahlia. The service centre pledged the deposit and the rent from January to June 2026. Under that arrangement the family would take over in July."
+     ],
+     [
+      "",
+      "The public record we found describes the promise. It does not confirm which payments were made, whether the family moved in or how they fared after June. A separate announcement in May helps answer a question other tenants can act on."
+     ],
+     [
+      "Who gained an extra chance to apply?",
+      "Consider a Kuching household with gross income of RM5,000 a month. Under the previous income test for Sarawak’s rental assistance scheme, the household was RM444 above the ceiling. Under the limit announced in May, it was RM504 below. The same pay packet now passes that one test."
+     ],
+     [
+      "",
+      "The Housing Development Corporation also announced an increase in the maximum support period from 36 to 48 months. Five more districts came into the scheme, including Serian and Siburan. Someone moving out of Kuching may now have a reason to check again using the new address."
+     ],
+     [
+      "The application is separate",
+      "Sarawak’s rental assistance scheme, known as SRAS, has its own application process. The Tupong offer to one family tells us nothing about that family’s eligibility. Passing the income test alone does not establish that a particular tenancy qualifies or when any payment would start."
+     ],
+     [
+      "Before the next rent date",
+      "Start on the Housing Development Corporation’s website and choose “SRAS Application”. Give the office the district, type of tenancy and date the present support ends. Ask whether that tenancy is covered, which proof of income is needed and when a first payment could arrive. If the landlord expects payment before then, the family still needs a plan for the gap."
+     ]
+    ],
+    "context": [
+     "Which support covers which period?",
+     [
+      "6 months",
+      "Rent pledged by the Tupong service centre for one family."
+     ],
+     [
+      "RM5,504",
+      "Gross monthly household income ceiling announced for SRAS in May 2026."
+     ],
+     [
+      "48 months",
+      "Maximum SRAS period announced in May. Individual approval is separate."
+     ]
+    ],
+    "comparison": {
+     "caption": "Illustration for a household earning RM5,000 gross a month. The rent offer in Taman Dahlia was separate from SRAS.",
+     "rows": [
+      [
+       "SRAS test",
+       "Before",
+       "May 2026"
+      ],
+      [
+       "Income ceiling",
+       "RM4,556",
+       "RM5,504"
+      ],
+      [
+       "RM5,000 income",
+       "RM444 over",
+       "RM504 under"
+      ],
+      [
+       "Maximum term",
+       "36 months",
+       "48 months"
+      ]
+     ]
+    },
+    "sources": [
+     "https://ukas.sarawak.gov.my/web/subpage/news_view/31256",
+     "https://ukas.sarawak.gov.my/web/subpage/news_view/40777",
+     "https://ukas.sarawak.gov.my/web/subpage/news_view/40974",
+     "https://hdc.sarawak.gov.my/web/subpage/webpage_view/139",
+     "https://apply-sras.ireka.my/"
+    ],
+    "evidence": [
+     "UKAS · 24 December 2025. Proposed Taman Dahlia placement and the January to June rent pledge. We found no public confirmation of the household’s later circumstances.",
+     "UKAS · 18 May 2026. HDC’s announcement on SRAS coverage, income and the maximum assistance period.",
+     "UKAS · 20 May 2026. Ministerial statement on gross income and the five districts added. The RM5,000 household is an illustration.",
+     "Housing Development Corporation · Scheme page and official SRAS application link, checked 26 December 2026.",
+     "SRAS · Application portal linked by HDC. Check the current conditions for a particular tenancy."
+    ],
+    "bm": [
+     "Apabila bantuan sewa enam bulan berakhir, apakah pilihan penyewa di Kuching?",
+     "Sebuah keluarga di Kuching dijanjikan bayaran deposit dan sewa dari Januari hingga Jun 2026. Mengikut tawaran itu, bayaran sewa mulai Julai menjadi tanggungjawab keluarga berkenaan. Rekod awam yang kami temui tidak mengesahkan apa yang berlaku selepas itu.",
+     "Secara berasingan, had pendapatan isi rumah kasar bagi SRAS dinaikkan daripada RM4,556 kepada RM5,504 sebulan pada Mei 2026. Tempoh maksimum bantuan kini 48 bulan. Hubungi HDC untuk menyemak jenis sewaan dan dokumen yang diperlukan."
+    ],
+    "zh": [
+     "一家九口，头六个月有人帮忙交租。第七个月呢？",
+     "押金凑够了，头半年租金也有人答应帮忙付。换作是你，翻开月历，最想圈起来的会是哪一天？",
+     "2025年平安夜，砂拉越公布了古晋一家九口的安顿安排。这家人被迫迁离 Kampung Gita Laut 后，暂住在 Kampung Sungai Maong。当时提出的住处，是 Taman Dahlia 的一间组屋。",
+     "Tupong 服务中心承诺代付押金，再包下2026年1月至6月的租金。按当时的安排，7月起就得自己交租。",
+     "后来有搬进去吗？租金付到几月？我们查到的公开记录只写了当时的承诺，一家人后来的情况，暂时无从证实。",
+     "2026年5月，砂拉越另一项租金援助计划（SRAS）改了条件。以前因为收入高了一点而没申请的租户，值得重算一次。",
+     "举个例子，假设一家人每月总收入5000令吉。以前上限4556令吉，超出444令吉。新上限5504令吉，薪水一分没少，反而低过门槛504令吉。最长援助期也从36个月延至48个月，新增的五个县包括西连和 Siburan。",
+     "这跟 Tupong 服务中心给一家九口的承诺是两回事。过了收入这一关，还得向砂拉越房屋发展机构（HDC）确认租约是否符合条件、要交什么收入证明、第一笔援助几时能到手。",
+     "如果屋主月头就来收租，援助要迟些才批，中间那笔钱，家里周转得过来吗？"
+    ]
+   },
+   {
+    "slug": "verify-utilities-sarawak",
+    "title": "When Miri’s taps went dry, why did the water tanks need hoses?",
+    "deck": "At temporary tanks around Miri, getting water into a container was a problem in itself. Now a 4.2km pipeline project is meant to change what happens at Batu 7.",
+    "category": "Miri water supply",
+    "sections": [
+     [
+      "",
+      "Some of the people who turned up for water in Miri during the June disruption brought big bottles and storage containers. Watching residents fill them, Senadin assemblyman Lee Kim Shin had a suggestion for the water company. Put a hose on each tap."
+     ],
+     [
+      "",
+      "Sarawak Water had set up temporary tanks while crews worked on a leaking main at Batu 7, on the Miri to Bintulu road. Lee described two collection points in Permyjaya, including one near MYY Mall, another two in Desa Senadin and one in Tudan. A hose would let people fill large containers directly and lose less water to spillage."
+     ],
+     [
+      "The weight of the walk home",
+      "A 20-litre container holds about 20kg of water. A household collecting 60 litres in containers that size would have three such loads to move. A collection point within walking distance looks rather different on the return journey."
+     ],
+     [
+      "",
+      "Crews finished repairing the 1,100mm main at about 8.30am on 12 June. The network still had to refill, regain pressure and undergo flushing. That day the state’s Public Communication Unit reported that all affected areas had supply again."
+     ],
+     [
+      "Changing sides on the road to Miri",
+      "On 29 November, Works Minister Alexander Nanta Linggi said land acquisition and demolition at the new site were complete. A 4.2km replacement line would run on the right as drivers head towards Miri. The existing line runs on the left."
+     ],
+     [
+      "",
+      "The target is three years. The promise worth keeping from Nanta’s announcement is the order of the work. The contractor has to demonstrate that water flows through the new line before taking the old one out of service. In June, Miri households had to carry part of that supply themselves."
+     ]
+    ],
+    "context": [
+     "At Batu 7",
+     [
+      "11 June",
+      "Utusan Borneo reports on the temporary tanks."
+     ],
+     [
+      "12 June",
+      "Repairs finish in the morning. The state confirms restoration the same day."
+     ],
+     [
+      "29 November",
+      "The federal works minister sets out how the new line will replace the existing one."
+     ]
+    ],
+    "sources": [
+     "https://www.utusanborneo.com.my/2026/06/11/penduduk-miri-mula-dapatkan-bekalan-air-dari-tangki-sarawak-water",
+     "https://www.utusanborneo.com.my/2026/06/12/bekalan-air-di-miri-dijangka-pulih-berperingkat-dalam-tempoh-12-jam",
+     "https://ukas.sarawak.gov.my/web/subpage/news_view/42477",
+     "https://www.bernama.com/en/news.php?id=2641147"
+    ],
+    "evidence": [
+     "Utusan Borneo · 11 June 2026. Locations, large containers and Lee’s suggestion. The 60-litre example illustrates the load.",
+     "Utusan Borneo · 12 June. The repair time and steps needed to restore supply.",
+     "Sarawak Public Communication Unit · 12 June. Confirmation of restoration across affected areas.",
+     "Bernama · 29 November. Route, target duration and the testing sequence for the replacement line."
+    ]
+   }
+  ]
+ }
 ]

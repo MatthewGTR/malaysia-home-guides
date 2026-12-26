@@ -44,17 +44,24 @@ def run(directory,origin):
                 docs[p]=Document(s)
                 text[p]=s
     require(home in docs,'missing homepage',home)
-    articles=set(docs)-{home}
-    require(len(articles)==15,'expected 15 articles, found',len(articles))
-    require(collections.Counter(p.relative_to(root).parts[0] for p in articles)=={'guides':2,'insights':1,'market':10,'news':2},'article distribution',root)
+    translations=set(root.glob('zh/*.html'))
+    articles=set(docs)-{home}-translations
+    require(len(translations) in (2,3),'Chinese article count',len(translations))
+    for tr in translations:
+        require('<html lang="zh-Hans">' in text[tr] and 'content="zh_MY"' in text[tr] and '资料来源与说明' in text[tr],'language metadata',tr)
+        require(any(q.name==tr.name for q in articles),'missing original',tr)
+
+    story_count=15+len(list((root/'reports').glob('*.html')))
+    require(story_count in (16,17) and len(articles)==story_count,'article count',len(articles),story_count)
+    require(collections.Counter(p.relative_to(root).parts[0] for p in articles)=={'guides':2,'insights':1,'market':10,'news':2,'reports':story_count-15},'article distribution',root)
     images=set(root.rglob('*.webp'))
-    require(len(images)==15,'expected 15 WebP assets',root,len(images))
+    require(len(images)==story_count,'expected one WebP per story assets',root,len(images))
     data=set()
     for path in images:
         b=path.read_bytes()
         require(b[:4]==b'RIFF' and b[8:12]==b'WEBP' and len(b)==int.from_bytes(b[4:8],'little')+8,'corrupt WebP',path)
         data.add(b)
-    require(len(data)==15,'duplicate WebP files in',root)
+    require(len(data)==story_count,'duplicate WebP files in',root)
     used=set()
     names=set()
     article_sources=set()
@@ -132,13 +139,13 @@ def run(directory,origin):
                 v=metas.get(prop,'')
                 require(v.startswith(base) and target(p,v) in photos,'wrong social image',p,prop,v)
         require(len(styles)>0,'no local stylesheet',p)
-        require(len(photos)==len(set(photos))==len(credits)==len(licenses)==(12 if p==home else 1),'photo/credit counts',p,len(photos),len(credits),len(licenses))
+        require(len(photos)==len(set(photos))==len(credits)==len(licenses)==(13 if p==home else 1),'photo/credit counts',p,len(photos),len(credits),len(licenses))
         if p==home:
-            require(articles.issubset(incoming),'articles missing from homepage',articles-incoming)
+            require((articles|translations).issubset(incoming),'articles missing from homepage',(articles|translations)-incoming)
             home_sources.update(credits)
         else:
             require(home in incoming,'no link to local homepage',p)
-            require(len(incoming & articles - {p})>=2,'missing related stories',p)
+            require(len(incoming & (articles|translations) - {p})>=2,'missing related stories',p)
             require('Photo credit' in text[p],'missing article photo credit',p)
             article_sources.update(credits)
             used.update(photos)
@@ -147,8 +154,8 @@ def run(directory,origin):
             if not href.startswith('data:'):
                 target(css,href)
     require(len(names)==1,'mixed publications',names)
-    require(used==images and len(article_sources)==15 and home_sources.issubset(article_sources),'photo or source mismatch',root)
-    print('PASS',base,next(iter(names)),'| 15 articles, 15 distinct credited photographs,',checked,'local URL and asset references')
+    require(used==images and len(article_sources)==story_count and home_sources.issubset(article_sources),'photo or source mismatch',root)
+    print('PASS',base,next(iter(names)),'|',story_count,'articles and distinct credited photographs,',checked,'local URL and asset references')
 
 if __name__=='__main__':
     if len(sys.argv)!=3:

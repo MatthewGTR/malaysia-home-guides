@@ -5,7 +5,7 @@ from regional_designs import PHOTOS
 BASE='https://matthewgtr.github.io/malaysia-home-guides/'
 def social(r,path,photo,article):
     url=BASE+r['slug']+'/'+path
-    x=PHOTOS[r['slug']]['new' if photo==r['insight']['slug'] else photo]
+    x=PHOTOS[r['slug']][next((a['photoKey'] for a in r['reports'] if a['slug']==photo), 'new' if photo==r['insight']['slug'] else photo)]
     meta={'og:site_name':r['publication'],'og:locale':'en_MY','og:type':'article' if article else 'website','og:url':url,
           'og:image':BASE+r['slug']+'/assets/'+x['file'],'og:image:alt':'Regional scene · '+x['caption']+' · '+x['author']+' · '+x['license']}
     return ''.join(f'<meta property="{k}" content="{e(v,quote=True)}">' for k,v in meta.items())+'<meta name="twitter:card" content="summary_large_image">'
@@ -17,7 +17,7 @@ SHARE='''<div class="send" hidden>
 <script>
 (()=>{
  const el=document.currentScript.parentElement, clip=el.querySelector('.clip'), device=el.querySelector('.device'), msg=el.querySelector('[role=status]'), link=el.querySelector('input');
- const url=location.href.split('#')[0].split('?')[0], title=document.querySelector('h1').textContent;
+ const url=location.href.split('#')[0], title=document.querySelector('h1').textContent;
  async function copy(){
    try{await navigator.clipboard.writeText(url); msg.textContent="Link copied";link.hidden=true}
    catch{link.value=url;link.hidden=false;link.focus();link.select();msg.textContent="Select and copy this link"}

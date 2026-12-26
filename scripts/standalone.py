@@ -25,6 +25,7 @@ def external_page(markup,key,origin,rel):
 def forward(markup):
     """Retain social tags, direct readers to the matching page and preserve anchors."""
     head=markup.split('</head>')[0].replace('<link rel="stylesheet" href="../assets/site.css">','').replace('<link rel="stylesheet" href="assets/site.css">','')
+    head=re.sub(r'<link rel="alternate"[^>]*>|<script defer src="[^"]+"></script>', '', head)
     url=re.search(r'<link rel="canonical" href="([^"]+)">',head)[1]
     label=re.search(r'<meta property="og:site_name" content="([^"]+)">',head)[1]
     return (head+f'<script>location.replace({json.dumps(url)}+location.search+location.hash)</script>'
@@ -41,6 +42,8 @@ def export(key,origin,dest):
     shutil.copyfile(ROOT/'src/editions.css',dest/'assets/site.css')
     for f in (ROOT/key/'assets').glob('view-*.webp'):
         shutil.copyfile(f,dest/'assets'/f.name)
+    from desks import extras
+    extras(edition,dest,origin)
     for rel,markup in articles(edition):
         target=dest/rel
         target.parent.mkdir(parents=True,exist_ok=True)

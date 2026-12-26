@@ -1,0 +1,1327 @@
+{
+ "kuala-lumpur": [
+  {
+   "slug": "putrajaya-cyberjaya-school-run",
+   "category": "Putrajaya · The school run",
+   "title": "Putrajaya or Cyberjaya? Two bus timetables disagree by 10 minutes",
+   "deck": "A parent arriving at Putrajaya Sentral at 5.45pm has 15 minutes before the evening peak ends. The official listings disagree on how often the P108 runs. That matters more than a RM1 fare.",
+   "sections": [
+    [
+     "",
+     "Suppose the nursery in Presint 9 charges by the quarter hour for late collection. A parent choosing between a Putrajaya flat on the P108 bus route and a Cyberjaya home with a car parked at the MRT has a deceptively simple question. What happens if I just miss the bus?"
+    ],
+    [
+     "One route, two answers",
+     "Perbadanan Putrajaya’s online directory puts the P108 at 20 minutes between buses during the weekday peak. Its route leaflet, dated 27 December 2022 and still online, gives 30 minutes. Both list 40 minutes off peak, with the evening peak ending at 6pm."
+    ],
+    [
+     "",
+     "That leaves a parent arriving at 5.45pm with a problem. Even the shorter published interval exceeds the time left in the peak. Neither document tells you the next departure at 5.45pm. Traffic and the change of service frequency can both affect the wait. Anyone promising a 6pm collection on that information alone is guessing."
+    ],
+    [
+     "The school gate matters",
+     "The leaflet lists stops at SK Putrajaya Presint 9 (2) and on the east side of SK Putrajaya Presint 9 (1). Putra Harmoni residents will also find separate stop references, PPJ88 and PPJ94. Walk from the stop on the homeward side to the gate your child actually uses. Repeat the trip in reverse before relying on the same stop in the morning."
+    ],
+    [
+     "The cost for one parent, then two",
+     "At the listed RM1 each way, one adult paying individual fares for 20 return journeys spends RM40. MRT Corp quotes RM4.50 for a qualifying same-day car entry at Cyberjaya Utara, or RM90 for 20 days. That leaves a RM50 advantage for the bus on this part of the journey."
+    ],
+    [
+     "",
+     "If two adults travel together every day, 80 single bus fares cost RM80. One shared car still costs RM90 to park. The difference falls to RM10, even before allowing for fuel, train fares, a travel pass or late collection. The parking rate requires the same Touch ’n Go card for parking and train travel and an exit within two hours of leaving the station fare gates."
+    ],
+    [
+     "",
+     "Before a viewing, set a latest acceptable arrival time with the nursery. At Putrajaya Sentral, check the next actual P108 departure and time the walk at the other end. On the Cyberjaya trip, start the clock at the train door and include getting out of the car park. The number to compare is the time left at the nursery gate."
+    ]
+   ],
+   "sources": [
+    "https://ezkiosk.ppj.gov.my/bus-schedule/",
+    "https://www.ppj.gov.my/storage/13033/Info-Laluan-Nadi-Putra.pdf",
+    "https://www.mymrt.com.my/projects/travel-with-mrt/park-n-ride/cyberjaya-utara/"
+   ],
+   "evidence": [
+    "Perbadanan Putrajaya · Online bus directory, P108, weekday peak hours and fare. The frequency is a planning interval.",
+    "Perbadanan Putrajaya · Nadiputra route leaflet, 27 December 2022, P108 stop list and published frequency. The two sources differ, so verify current service before travelling.",
+    "MRT Corp · Cyberjaya Utara parking rate and payment conditions. The comparison assumes 20 weekdays, two bus rides per adult per day and one qualifying car entry per day."
+   ],
+   "comparison": {
+    "caption": "20 weekdays of access to the train, excluding rail fares and fuel",
+    "rows": [
+     [
+      "Travellers",
+      "P108 fares",
+      "One car parked"
+     ],
+     [
+      "1 adult",
+      "RM40",
+      "RM90"
+     ],
+     [
+      "2 adults together",
+      "RM80",
+      "RM90"
+     ]
+    ]
+   },
+   "context": [
+    "The weekday P108 from Putrajaya Sentral",
+    [
+     "20 min",
+     "Peak interval in the online directory"
+    ],
+    [
+     "30 min",
+     "Peak interval in the older route leaflet"
+    ],
+    [
+     "40 min",
+     "Off-peak interval in both documents"
+    ]
+   ],
+   "bm": [
+    "Putrajaya atau Cyberjaya? Jadual P108 berbeza 10 minit",
+    "Direktori dalam talian Perbadanan Putrajaya menyatakan sela masa 20 minit bagi bas P108 pada waktu puncak. Risalah laluan bertarikh 27 Disember 2022 pula menyatakan 30 minit. Kedua-duanya menyenaraikan sela masa 40 minit di luar waktu puncak. Jika tiba di Putrajaya Sentral pada 5.45 petang, semak waktu bas seterusnya dan tempoh berjalan kaki ke pintu taska di Presint 9.",
+    "Bagi 20 hari bekerja, tambang biasa pergi balik seorang dewasa berjumlah RM40. Caj parkir bagi sebuah kereta di MRT Cyberjaya Utara ialah RM90 jika syarat dipenuhi. Jika dua orang dewasa berkongsi kereta, perbezaannya cuma RM10 berbanding RM80 untuk bas. Kiraan ini tidak merangkumi tambang tren, petrol atau caj lewat mengambil anak."
+   ],
+   "zh": [
+    "下午5点45分到布城，6点接孩子。那班巴士赶得上吗？",
+    "在布城第9区看屋，地图上的巴士站就在学校旁边。先别急着付订金。假设你下班赶到布城中央车站，刚好看着P108开走，下一班要等多久？",
+    "翻开布城管理局的两份资料，居然有两个答案。网上目录写着平日繁忙时段每20分钟一班，2022年12月27日的路线单张却写30分钟。两份资料倒是同意一件事，傍晚6点繁忙时段结束，之后每40分钟一班。",
+    "你手上只剩15分钟。就算照较密的班次来算，两班车之间也能隔上20分钟。更麻烦的是，班距根本没告诉你，今天下午5点45分过后，那班车几点才开。",
+    "换去赛城租，驾车到赛城北捷运站又如何？停车和搭捷运用同一张Touch ’n Go卡，出闸后两小时内驶离停车场，符合当天优惠条件，停车一天RM4.50，20天RM90。布城这边，P108单程RM1，一个人搭足20天来回才RM40，省下RM50。",
+    "等一等。两公婆一起出门呢？两个人的巴士费加起来RM80，共乘一辆车，停车费还是RM90。整个月只差RM10。油钱、轨道交通车费和托儿所迟接费都得另外算。",
+    "看屋那天，不妨约在放工时间。搭一趟回程巴士，下车走到孩子平时出来的那个门口。再试一次从赛城北站下车、取车、驶出停车场。两趟跑完，哪一边还来得及让你从容接孩子？"
+   ],
+   "photoKey": "dispatch",
+   "channel": "reports"
+  }
+ ],
+ "selangor": [
+  {
+   "slug": "smart-sewa-rm6000",
+   "category": "Family rents · Smart Sewa",
+   "title": "RM1,300 rents three bedrooms in PJ or Shah Alam. One flat has 350 extra square feet",
+   "deck": "We compared six homes on Selangor’s Smart Sewa list for a household earning RM6,000. On a 20-day commuting month, a cheaper option in Rawang leaves RM30 per working day for the extra journey.",
+   "sections": [
+    [
+     "",
+     "Two parents and a child could pay exactly the same rent for three bedrooms at Rima Riang in Petaling Jaya or Idaman Bukit Jelutong in Shah Alam. The first flat measures 650 square feet. The second measures 1,000. Both have two bathrooms."
+    ],
+    [
+     "",
+     "Those are the specifications published by Perumahan dan Hartanah Selangor for its Smart Sewa scheme. At RM1,300 a month, both would take 21.7% of a household’s RM6,000 gross income. Only one gives the family another 350 square feet to divide between sleeping, working and drying the laundry."
+    ],
+    [
+     "How far does RM600 go on a school morning?",
+     "The operator lists an even larger terrace in Antara Gapi, Rawang, at RM700 for 1,100 square feet. The difference against either RM1,300 flat is RM7,200 a year. A family with 20 commuting days a month has RM30 a day to spend on extra travel or after-school care before the saving disappears."
+    ],
+    [
+     "",
+     "If two adults travel separately and split that allowance equally, each has RM7.50 per one-way journey. That is the extra cost compared with their existing journey. A family already paying for a car park near work should only count a change in that bill."
+    ],
+    [
+     "A smaller move inside Kajang",
+     "Residensi Begonia at TTDI Grove is listed at RM650 for 700 square feet. Idaman Abadi in the same town is RM850 for 1,022. An extra RM200 buys 322 more square feet on the published plans. At 20 workdays, the larger flat could pay for itself if it saves the family RM10 a day in travel and childcare. Check the route to school before making that assumption."
+    ],
+    [
+     "Who can apply?",
+     "The RM6,000 household exceeds the published RM5,000 ceiling for Type A or low-cost homes. It sits within the income range for Types B, C and D. The operator also lists citizenship, family or dependant, Selangor voter, residence or employment and home ownership conditions. The project list alone cannot establish which units this household qualifies for."
+    ],
+    [
+     "",
+     "Call Smart Sewa on 03-5102 9612 with the exact development name. Ask which category applies, whether a unit is open for applications and which charges are extra. The advertised rates describe a state scheme. They say little about what a private landlord next door will ask."
+    ]
+   ],
+   "sources": [
+    "https://v4.phssb.com/SmartSewa.html",
+    "https://phssb.com/syarat-syarat-kelayakan-%20skim-smart-sewa/"
+   ],
+   "evidence": [
+    "Perumahan dan Hartanah Selangor · Smart Sewa property list, floor areas, advertised monthly rents, application details and contact. Current vacancies must be confirmed with the operator.",
+    "PHSSB · Eligibility rules by housing type and household circumstances. The RM6,000 household and its travel budget are illustrative."
+   ],
+   "comparison": {
+    "caption": "Selected Smart Sewa three-bedroom homes. The rent is monthly. Availability and eligibility vary.",
+    "rows": [
+     [
+      "Development",
+      "Area (sq ft)",
+      "Rent"
+     ],
+     [
+      "Antara Gapi, Rawang",
+      "1,100",
+      "RM700"
+     ],
+     [
+      "Begonia, Kajang",
+      "700",
+      "RM650"
+     ],
+     [
+      "Idaman Abadi, Kajang",
+      "1,022",
+      "RM850"
+     ],
+     [
+      "Seri Akasia, Puchong",
+      "900",
+      "RM750"
+     ],
+     [
+      "Rima Riang, PJ",
+      "650",
+      "RM1,300"
+     ],
+     [
+      "Idaman, Bukit Jelutong",
+      "1,000",
+      "RM1,300"
+     ]
+    ]
+   },
+   "context": [
+    "Rawang versus either RM1,300 flat",
+    [
+     "RM600",
+     "Monthly rent difference"
+    ],
+    [
+     "RM30",
+     "Extra daily expenses that would absorb the saving over 20 days"
+    ],
+    [
+     "RM7.50",
+     "Per person per leg if two adults make separate round trips"
+    ]
+   ],
+   "bm": [
+    "Sewa RM1,300 di PJ atau Shah Alam, keluasan berbeza 350 kaki persegi",
+    "Senarai Smart Sewa menunjukkan sewa RM1,300 sebulan bagi Rima Riang di Petaling Jaya dan Idaman Bukit Jelutong di Shah Alam. Kedua-duanya mempunyai tiga bilik tidur dan dua bilik air. Keluasan masing-masing ialah 650 dan 1,000 kaki persegi. Bagi isi rumah berpendapatan kasar RM6,000, sewa itu bersamaan 21.7% daripada pendapatan.",
+    "Rumah teres Antara Gapi di Rawang pula disenaraikan pada kadar RM700. Penjimatan RM600 sebulan akan habis jika perjalanan dan penjagaan anak menelan kos tambahan RM30 sehari selama 20 hari bekerja. Pendapatan RM6,000 melebihi had rumah Jenis A. Hubungi Smart Sewa di 03-5102 9612 untuk menyemak kategori, syarat dan kekosongan setiap projek."
+   ],
+   "zh": [
+    "搬去万挠，月租省600令吉。两公婆一人一趟，只剩7令吉50仙？",
+    "两公婆一个月合赚6,000令吉，有个孩子刚上小学。假如是你，晚上在雪州Smart Sewa租屋名单看到两间屋，都是三房两厕，月租同样1,300令吉。你会先点开哪一间？",
+    "八打灵再也的Rima Riang有650平方尺，莎阿南的Idaman Bukit Jelutong有1,000平方尺。租金同样占家庭每月总收入约21.7%，屋里却差了350平方尺。孩子在饭桌摊开功课，碰上你要开线上会议，那多出来的空间就很有用了。",
+    "再往下看，万挠Antara Gapi还有1,100平方尺的排屋，月租700令吉。一年少付7,200令吉。看到这里，很想马上搬，对吗？",
+    "把这笔钱拆到星期一早上。每月省600令吉，算上班20天，一天有30令吉。两个人分开上班，各有一去一回。四趟平分，每人每趟只要多花7令吉50仙，租金省下来的钱就用完了。",
+    "再假设安亲班因为迟接孩子，每月多收200令吉。这样一扣，每人每趟只剩5令吉。翻出上个月的油费、过路费和停车费，只算搬家后多付的部分。你那条上班路线，5令吉够吗？",
+    "这些是州政府计划列出的租金。月入6,000令吉已超过A类房屋的收入上限。先拨03-5102 9612，报上项目名称，问清类别、资格、空缺和额外收费。",
+    "一年省下来的7,200令吉，最后留在户口的还有多少？"
+   ],
+   "photoKey": "dispatch",
+   "channel": "reports"
+  }
+ ],
+ "johor": [
+  {
+   "slug": "skudai-kulai-bukit-chagar",
+   "category": "The Singapore commute",
+   "title": "Skudai Parade is halfway down the Kulai bus route. Why pay the same monthly fare?",
+   "deck": "We counted all 51 stops on the J30 to JB Sentral. For some Singapore workers, the financial case for moving closer to the border comes down to what happens after the bus ride ends.",
+   "sections": [
+    [
+     "",
+     "Start at Terminal Kulai and count every stop on Causeway Link’s published J30 list towards JB Sentral. KTM Kulai is second. The stop opposite UTM Skudai is 23rd. Skudai Parade lands at number 26, exactly halfway along a list of 51."
+    ],
+    [
+     "",
+     "Someone boarding at Skudai Parade skips 25 stretches of road between stops and has another 25 to go. The second half includes Paradigm Mall, Tampoi and the approaches to central Johor Bahru. Halving the stop count tells us nothing certain about how many minutes a tenant gets back in the morning."
+    ],
+    [
+     "Eight rides can change the arithmetic",
+     "The operator lists a maximum fare of RM4.20 on the journey from Terminal Kulai to JB Sentral. Seven rides at that price cost RM29.40. The eighth brings the total to RM33.60. Eligible Malaysian citizens aged 18 to 59 can buy a 30-day BAS.MY pass for RM30."
+    ],
+    [
+     "",
+     "On 20 working days within that pass period, a Kulai commuter taking the J30 both ways pays the equivalent of 75 sen a ride. A neighbour of Skudai Parade using the same pass equally often pays exactly the same. Someone who travels only occasionally should compare the fare for their own stop against the pass price."
+    ],
+    [
+     "What a room near Bukit Chagar buys",
+     "Suppose a room within walking distance of the planned RTS station costs RM250 more per month than the room in Skudai. That RM250 difference is an example. If the move eliminates a RM30 bus pass, there is still RM220 to account for. Over 20 workdays that comes to RM11 per day."
+    ],
+    [
+     "",
+     "An extra 15 minutes each way from Skudai would add up to 10 hours in those 20 days. In this example the nearer room costs RM22 for every hour it saves. A worker paying for occasional late rides home should deduct any avoided fares from the RM220 first."
+    ],
+    [
+     "Try the last leg on foot",
+     "The J30 arrives at JB Sentral. Bukit Chagar is the Malaysian end of the RTS, and the bus pass covers the local bus service only. As of 26 December 2026 the authorities were targeting February 2027 for passenger service, subject to approvals. For a lease starting sooner, time the trip to the crossing you actually use. Walk it again in the other direction after work."
+    ]
+   ],
+   "sources": [
+    "https://www.causewaylink.com.my/routes-schedules/bas-my-johor-bahru/?no=J30&view=route",
+    "https://www.causewaylink.com.my/BAS.MY-JohorBahru/",
+    "https://bas.my/pasperjalanan.php",
+    "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/10/news-releases/grantors-informed-rts-link-service-targeted-feb-2027.html",
+    "https://www.mymrt.com.my/projects/rts-link/"
+   ],
+   "evidence": [
+    "Causeway Link · J30. Select Terminal Kulai towards JB Sentral. We counted the stops in order, including both ends. RM4.20 is the published maximum in that direction.",
+    "Causeway Link · Johor Bahru 30-day pass price, age band, citizenship and registration methods.",
+    "BAS.MY · Pass coverage and validity. Forty rides over 20 workdays are assumed to fall within one pass period. The rental premium and journey times are examples.",
+    "Malaysia Ministry of Transport and Singapore Land Transport Authority · Joint announcement of the provisional passenger service target, 2 October 2026.",
+    "MRT Corp · RTS Link terminals, including Bukit Chagar."
+   ],
+   "comparison": {
+    "caption": "A 20-workday example for an eligible pass holder. Only the Malaysian trip to the crossing is compared.",
+    "rows": [
+     [
+      "Home base",
+      "Local bus cost",
+      "What to time"
+     ],
+     [
+      "Terminal Kulai",
+      "RM30 pass",
+      "50 intervals to JB"
+     ],
+     [
+      "Skudai Parade",
+      "RM30 pass",
+      "25 intervals to JB"
+     ],
+     [
+      "Bukit Chagar",
+      "RM0 if walking",
+      "Door to crossing"
+     ]
+    ]
+   },
+   "context": [
+    "A RM250 rent premium in exchange for a shorter commute",
+    [
+     "RM220",
+     "Premium after dropping a RM30 pass"
+    ],
+    [
+     "10 hours",
+     "Time saved if each of 40 journeys is 15 minutes shorter"
+    ],
+    [
+     "RM22",
+     "Extra rent net of the pass, per hour saved"
+    ]
+   ],
+   "bm": [
+    "Skudai terletak di tengah laluan J30 mengikut bilangan hentian. Tambang bulanan boleh sama dengan Kulai",
+    "Dalam senarai J30 dari Terminal Kulai ke JB Sentral, Skudai Parade ialah hentian ke-26 daripada 51. Dari situ, bas masih perlu melalui 25 lagi hentian termasuk JB Sentral. Tempoh perjalanan sebenar turut bergantung pada kesesakan. Warganegara Malaysia yang layak berumur 18 hingga 59 tahun boleh menggunakan pas BAS.MY RM30 untuk 30 hari.",
+    "Jika bilik berhampiran Bukit Chagar berharga RM250 lebih sebulan dan anda boleh berjalan kaki tanpa pas bas, perbezaannya tinggal RM220. Jika 40 perjalanan sehala dapat dipendekkan 15 minit setiap satu, kos tambahan ialah RM22 bagi setiap jam yang dijimatkan. Ini contoh pengiraan. Operasi penumpang RTS disasarkan pada Februari 2027, tertakluk pada kelulusan."
+   ],
+   "zh": [
+    "从古来搬到士姑来，少搭25站巴士，车费一仙都没省？",
+    "每天过长堤做工，想在新山租间近一点的房。要是从古来搬到士姑来，巴士路程少了一大截，一个月能省多少车钱？",
+    "翻开J30路线图，从古来巴士总站数到新山中央车站，连头带尾共51站。古来火车站排第2，工大对面排第23，Skudai Parade刚好排第26。",
+    "在这里上车，前面25段路省了，后面还有25段。偏偏往下还得经过Paradigm Mall、淡杯，再驶进新山市区。少坐一半站，车程能不能省下一半，还得看路况。",
+    "车费更有意思。按单程最高票价RM4.20计算，搭到第八趟就得付RM33.60，已超过整张通行证的价钱。",
+    "符合资格的18至59岁大马公民，RM30就能买到一张有效30天的BAS.MY通行证。期限内上班20天，来回搭40趟，摊下来一趟75仙。古来上车，75仙。士姑来上车，也是75仙。过关后的车费另计。",
+    "干脆搬去武吉查卡？假设步行就能到关卡的房间每月贵RM250，省掉通行证还得多掏RM220。要是单程真能省15分钟，一个月就买回10小时，每小时RM22。",
+    "截至2026年12月26日，新柔捷运暂定2027年2月载客，仍待批准。现在签租约，先照自己每天过关的路线，放工后再走一趟回家。如果搬家真能让你多睡15分钟，又早15分钟到家，你愿意多付这笔租金吗？"
+   ],
+   "photoKey": "dispatch",
+   "channel": "reports"
+  }
+ ],
+ "penang": [
+  {
+   "slug": "penang-two-shore-budget",
+   "category": "Island and mainland",
+   "title": "RM600,000 in Penang. Which side of the strait gets you a terrace?",
+   "deck": "The same budget cleared the upper quarter mark for terraces in two mainland districts. In the island’s southwest, it crossed that line for apartments instead.",
+   "sections": [
+    [
+     "",
+     "Take a family with a job in Bayan Lepas, RM600,000 to spend and one stubborn requirement. They want a bedroom on the ground floor. Should they spend Saturday viewing terraces across the bridges or apartments on the island?"
+    ],
+    [
+     "Start in Barat Daya",
+     "Among the 30 terrace sales in the district’s third-quarter 2026 price sample, the midpoint was RM640,000. A RM600,000 budget fell short by RM40,000. Some transactions did come in lower, with the bottom quarter ending at RM502,000."
+    ],
+    [
+     "",
+     "Now keep the district and change the property. For the 54 condominium and apartment sales, the upper quarter began at RM589,500. That put the same family RM10,500 above a threshold that roughly three quarters of those sales fell below."
+    ],
+    [
+     "The mainland has three different answers",
+     "In Seberang Perai Tengah, RM600,000 cleared the upper quarter of terrace prices by RM90,000. In Seberang Perai Selatan, the margin reached RM101,000. Travel north and the picture changes. In Seberang Perai Utara, the same budget beat the median by RM140,000 but fell RM45,000 short of the upper quarter."
+    ],
+    [
+     "",
+     "The island has its own divide. In Timur Laut, RM600,000 fell RM160,000 below even the lower quarter of terrace prices. There is little sense in using a single island figure to decide which streets to visit."
+    ],
+    [
+     "One Saturday, two tests",
+     "For a mainland terrace, ask to see the downstairs bedroom and bathroom on the plan before crossing the bridge. The price table groups terraces together. It cannot tell you where the rooms are. For an island apartment, walk from the car park to the unit with the family member who needs step-free access. Try the route to the second lift as well."
+    ],
+    [
+     "",
+     "Finally, run the mainland commute on a working day. If the return journey takes 40 minutes longer each day, 21 shifts amount to 14 extra hours a month. That is a test case to replace with your own timings. The figures describe recorded sales at different stages of construction, with no promise of a comparable home for sale today."
+    ]
+   ],
+   "sources": [
+    "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Harga%20Kediaman%20Sukuan/Q3%202026/3.%20Jadual%20Harga%20Kediaman%20Sukuan%20Tahunan%20Q3_2026.xlsx",
+    "https://napic.jpph.gov.my/ms/archives/harga-kediaman-sukuantahunan-terkini"
+   ],
+   "evidence": [
+    "NAPIC · Residential Prices Quarterly Update, Q3 2026. PPinang sheet, Table 6.0, rows 29–33 and 43. All margins compare RM600,000 with the stated percentile.",
+    "JPPH · Official price archive. The technical note covers primary and secondary transactions at planning, construction and completion stages."
+   ],
+   "comparison": {
+    "caption": "Terraces in Q3 2026. The upper quarter starts at the 75th percentile.",
+    "rows": [
+     [
+      "District",
+      "Median",
+      "Upper quarter"
+     ],
+     [
+      "Barat Daya",
+      "RM640,000",
+      "RM887,500"
+     ],
+     [
+      "Timur Laut",
+      "RM993,000",
+      "RM1,220,000"
+     ],
+     [
+      "Seberang Perai Utara",
+      "RM460,000",
+      "RM645,000"
+     ],
+     [
+      "Seberang Perai Tengah",
+      "RM450,000",
+      "RM510,000"
+     ],
+     [
+      "Seberang Perai Selatan",
+      "RM400,000",
+      "RM499,000"
+     ]
+    ]
+   },
+   "context": [
+    "A RM600,000 budget in Barat Daya",
+    [
+     "RM40,000",
+     "Short of the median terrace price"
+    ],
+    [
+     "RM10,500",
+     "Above the 75th percentile for condos and apartments"
+    ],
+    [
+     "14 hours",
+     "Extra monthly travel if crossing adds 40 minutes per workday over 21 days"
+    ]
+   ],
+   "bm": [
+    "Bajet RM600,000 di Pulau Pinang. Di mana lebih banyak pilihan rumah teres?",
+    "Bagi suku ketiga 2026, median harga rumah teres dalam sampel NAPIC di Barat Daya ialah RM640,000. Di daerah yang sama, harga pada persentil ke-75 bagi kondominium dan pangsapuri ialah RM589,500. Bajet RM600,000 melepasi paras itu sebanyak RM10,500.",
+    "Di Seberang Perai Tengah dan Seberang Perai Selatan, harga rumah teres pada persentil ke-75 masing-masing ialah RM510,000 dan RM499,000. Jika tempat kerja di Bayan Lepas, uji perjalanan pada hari bekerja. Tambahan 40 minit sehari selama 21 hari bermakna 14 jam lagi di jalan raya setiap bulan."
+   ],
+   "zh": [
+    "60万在槟城买屋，妈妈少爬楼梯，你每月却多花14小时在路上？",
+    "假设你在峇六拜上班，周末打算带妈妈去看屋。她只有一个要求，半夜起来上厕所，不必摸黑走楼梯。你把威省几间双层排屋的照片传给她。等一下，楼下那间房旁边有厕所吗？",
+    "国家产业资讯中心2026年第三季的成交价样本，解释了为什么手上有60万令吉，会想先过桥看屋。槟岛西南县30宗排屋成交，中位数64万。换到威中，排屋成交价从低排到高，排到四分之三的位置才51万。威南还低一些，49万9,000令吉。",
+    "不过，把地图收起来，换一种屋子看，结果又不同。留在西南县，同季54宗公寓及共管公寓成交，排到四分之三的位置是58万9,500令吉。原本比排屋中位数少了4万的预算，转个弯，已经高过这条线10,500令吉。",
+    "成交表可没画出妈妈要走的那段路。看公寓，请她从停车位一路走到家门，万一最靠近的电梯停用，另一架在哪里？看威省排屋，先拿平面图找齐楼下的房间和厕所，再选个工作日实测来回车程。",
+    "假设过桥上班每天来回多花40分钟，一个月做工21天，就是14个小时。换成每天陪妈妈吃一顿半小时的晚饭，够吃28顿。",
+    "一家人搬到一起，最后有几晚能坐在一起吃饭？"
+   ],
+   "photoKey": "dispatch",
+   "channel": "reports"
+  }
+ ],
+ "kedah-perlis": [
+  {
+   "slug": "kulim-factory-housing",
+   "category": "Industry and housing",
+   "title": "Kulim’s new factory promises over 1,000 jobs. How far will RM320,000 go?",
+   "deck": "A budget near the bottom quarter of Kulim’s terrace market came within RM5,000 of the top quarter in neighbouring Kuala Muda. We checked the sales that predate the factory opening.",
+   "sections": [
+    [
+     "",
+     "A technician weighing a move to Padang Meha might start with a tempting thought. If the new plant needs more than 1,000 people, surely a nearby terrace house will be easy to rent out later. Two dates should give that buyer pause."
+    ],
+    [
+     "Which came first?",
+     "Ferrotec opened its second Kulim plant on 28 October 2026. The Malaysian Investment Development Authority said on 5 November that the expansion would create over 1,000 skilled jobs. The residential price figures available for July through September already showed a substantial premium in Kulim."
+    ],
+    [
+     "",
+     "In the National Property Information Centre’s sample of 90 Kulim terrace sales, the lower quarter ended at RM320,000. In Kuala Muda, where the sample covered 163 sales, the upper quarter began at RM325,000. A buyer starting with RM320,000 in both districts would be looking at very different parts of the market."
+    ],
+    [
+     "The price of a shorter shift change",
+     "The gap at the middle was RM90,000. Suppose a household puts down 10% of the price. At the two medians, that means finding RM36,000 in Kulim or RM27,000 in Kuala Muda. The extra RM9,000 alone would take 18 months to save at RM500 a month, before fees. These are illustrative deposits. Actual financing terms vary."
+    ],
+    [
+     "",
+     "A house in Kuala Muda can still be an expensive choice if both adults work different shifts in Kulim. Try the route to the actual factory gate at handover time. Check whether the staff bus serves the street on the return shift, too. One missed connection can turn a one-car household into a two-car household."
+    ],
+    [
+     "What the announcement leaves open",
+     "A job offer can go to someone already living locally. Two colleagues might share one house. A third might commute. Before paying extra for a supposed waiting list of tenants, ask for recent leases on that street and how long the last two units took to fill."
+    ],
+    [
+     "",
+     "The district samples combine properties of different sizes, ages and construction stages. They cannot isolate prices next to the plant or measure a change caused by its opening."
+    ]
+   ],
+   "sources": [
+    "https://www.mida.gov.my/media-release/ferrotec-opens-second-kulim-plant-creating-over-1000-high-value-jobs-for-malaysians/",
+    "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Harga%20Kediaman%20Sukuan/Q3%202026/3.%20Jadual%20Harga%20Kediaman%20Sukuan%20Tahunan%20Q3_2026.xlsx",
+    "https://napic.jpph.gov.my/ms/archives/harga-kediaman-sukuantahunan-terkini",
+    "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/10.Jadual%20Transaksi%20Harta%20Tanah%20Kedah%20Q3%202026.xlsx"
+   ],
+   "evidence": [
+    "MIDA · 5 November 2026. Plant 2 opening date, location and projected roles. The announcement does not count new tenant households.",
+    "NAPIC · Q3 2026 residential price workbook, Kedah sheet, terrace rows 53 and 55. We subtracted the district medians and calculated the two deposit examples.",
+    "JPPH · Official quarterly price archive. Sales cover several construction stages. Each sample is district-wide.",
+    "NAPIC · Q2 and Q3 2026 residential transfers, Kulim, including vacant plots (XLSX)"
+   ],
+   "comparison": {
+    "caption": "Terrace sale prices in Q3 2026, by position in the NAPIC sample",
+    "rows": [
+     [
+      "Price point",
+      "Kulim",
+      "Kuala Muda"
+     ],
+     [
+      "Lower quarter",
+      "RM320,000",
+      "RM230,000"
+     ],
+     [
+      "Median",
+      "RM360,000",
+      "RM270,000"
+     ],
+     [
+      "Upper quarter",
+      "RM429,750",
+      "RM325,000"
+     ],
+     [
+      "Sales sampled",
+      "90",
+      "163"
+     ]
+    ]
+   },
+   "context": [
+    "The extra cash at the midpoint",
+    [
+     "RM90,000",
+     "Difference between the two median prices"
+    ],
+    [
+     "RM9,000",
+     "Additional deposit if both buyers put down 10%"
+    ],
+    [
+     "18 months",
+     "Time to save that difference at RM500 monthly"
+    ]
+   ],
+   "bm": [
+    "Lebih 1,000 pekerjaan dijangka di Kulim. Rumah teres mana yang mampu dibeli dengan RM320,000?",
+    "Kilang kedua Ferrotec di Padang Meha dibuka pada 28 Oktober 2026. Menurut MIDA, peluasan itu dijangka mewujudkan lebih 1,000 pekerjaan berkemahiran. Namun, sebelum pembukaan itu lagi, harga rumah teres di Kulim sudah jauh berbeza daripada harga di Kuala Muda.",
+    "Dalam sampel NAPIC bagi suku ketiga 2026, harga median rumah teres di Kulim ialah RM360,000 berbanding RM270,000 di Kuala Muda. Jika kedua-dua pembeli membayar deposit 10%, bezanya RM9,000. Sebelum memilih rumah yang lebih jauh, cuba perjalanan ketika pertukaran syif dan semak sama ada bas pekerja masih beroperasi selepas syif malam."
+   ],
+   "zh": [
+    "居林新厂要请逾千人，你家那间排屋就不怕租不出？",
+    "去居林看屋，刚好有一辆厂巴驶过。假如车上坐满穿制服的员工，你会不会也偷偷打个算盘？以后万一调去别州做工，这间屋放租，应该有人要吧？",
+    "先看日历。Ferrotec在巴东美哈的第二座居林厂，2026年10月28日才开幕。大马投资发展局在11月公布，扩建预计可创造逾千个技术职位。至于居林住宅成交冲破千宗，那是几时的事？早在7月至9月。",
+    "翻开国家产业资讯中心的初步数据，居林住宅成交从第二季的612宗，跳到第三季的1,022宗。多了410宗，差不多每多两宗，就有一宗是空地。光是住宅空地，就从19宗跳到204宗。地上连屋顶都还没有，哪来的锁匙交给租客？",
+    "工作机会要等，头期钱却要自己存。同季排屋成交价样本，居林中位数36万令吉，瓜拉姆拉27万。假设头期给一成，光是头期就差9,000令吉。两公婆每个月存500令吉，要存足一年半。",
+    "住远一点能不能省下这笔钱，要趁换班时跑一趟才知道。尤其家里只有一辆车，记得问清楚夜班收工后，最后一趟厂巴停哪里。至于打算放租的，问问同一排最近两间屋实际租了多少，空了多久。",
+    "即使这逾千个职位都请满了，本地员工可能本来就有家住。外地来的几个同事，也可能合租一间。",
+    "一辆载满人的厂巴驶过你家门口，你怎么知道它载来的是租客，还是送他们回自己家？"
+   ],
+   "photoKey": "dispatch",
+   "channel": "reports"
+  },
+  {
+   "slug": "perlis-rm250000",
+   "title": "Will RM250,000 put you in the cheaper half of the Perlis market?",
+   "deck": "The answer depends on just 27 sales. They sit inside a price band that hides the most useful number for a Kangar house hunter.",
+   "category": "Kangar budgets",
+   "comparison": {
+    "caption": "Residential transfers in Perlis, July to September 2026. Price bands include vacant plots.",
+    "rows": [
+     [
+      "Price band",
+      "Sales",
+      "Running total"
+     ],
+     [
+      "Up to RM100k",
+      "24",
+      "24"
+     ],
+     [
+      "RM100k to RM200k¹",
+      "56",
+      "80"
+     ],
+     [
+      "RM200k to RM300k¹",
+      "65",
+      "145"
+     ],
+     [
+      "Over RM300k",
+      "67",
+      "212"
+     ]
+    ]
+   },
+   "context": [
+    "What the RM250,000 buyer can establish",
+    [
+     "80 sales",
+     "Definitely within the buyer’s ceiling"
+    ],
+    [
+     "65 sales",
+     "Could fall on either side of RM250,000"
+    ],
+    [
+     "67 sales",
+     "Definitely above the ceiling"
+    ]
+   ],
+   "sections": [
+    [
+     "",
+     "A family arrives in Kangar with a limit of RM250,000. A seller says that sum would have covered most recent deals in Perlis. Ask for the figures and the seller might bring out a perfectly accurate government table. It still cannot settle the argument."
+    ],
+    [
+     "The 107th transaction",
+     "NAPIC counted 212 residential transfers statewide between July and September. To have a majority within budget, at least 107 must have sold for RM250,000 or less. The first 80 are easy. Every one of them changed hands for no more than RM200,000."
+    ],
+    [
+     "",
+     "The next 65 sold for more than RM200,000 and up to RM300,000. Just 27 of those 65 would have to fall at or below the family’s ceiling for the seller’s claim to hold. If 26 did, it would be an exact tie. The published table cannot distinguish those outcomes."
+    ],
+    [
+     "Why the midpoint is a bad shortcut",
+     "Suppose someone splits those 65 sales evenly because RM250,000 sits halfway between the band edges. A single estate with 20 similar terraces selling at RM265,000 could push a disproportionate share above the line. That estate is an illustration. Nothing in this table tells us where the prices cluster."
+    ],
+    [
+     "The better question to ask in Kangar",
+     "Bring the conversation down to the street. Ask for the last few completed transfers in the same taman, with the land area, house type and completion date beside each price. Ask separately about corner lots. A renovation that looks easy to finance can become expensive when the comparison was really a vacant lot."
+    ],
+    [
+     "",
+     "The state counted 12 vacant residential plots across all prices that quarter. Even if all 12 fell in the cheapest two bands, at least 68 other transfers still came in at RM200,000 or less. We know those transactions happened somewhere in Perlis. A seller still needs to show which ones resemble the house in front of you."
+    ],
+    [
+     "How to read the bands",
+     "¹ Each band excludes the lower endpoint and includes the higher one. These are preliminary statewide transactions. The figures do not establish asking prices, current availability or the condition of any building in Kangar."
+    ]
+   ],
+   "bm": [
+    "Adakah RM250,000 cukup untuk separuh pasaran Perlis?",
+    "Daripada 212 urus niaga kediaman di Perlis, 80 bernilai RM200,000 atau kurang. Untuk mencapai majoriti, sekurang-kurangnya 27 daripada 65 urus niaga dalam julat seterusnya mesti bernilai RM250,000 atau kurang.",
+    "Data suku ketiga 2026 tidak memecahkan julat itu. Minta harga pindah milik rumah serupa di taman yang sama dan asingkan lot kosong daripada rumah siap."
+   ],
+   "zh": [
+    "拿25万令吉去加央买屋，能买得起过半成交的房产吗？答案卡在第27宗",
+    "在加央看屋，假如有人拍胸口说，25万令吉够买下玻璃市最近成交的过半数住宅产业，还拿出一张政府统计表给你看。先别急着点头。那张表里，有65宗交易值得追问。",
+    "国家产业资讯中心的初步数据显示，2026年7月至9月，玻璃市全州共有212宗住宅产业转手。要说过半，至少得有107宗成交价在25万令吉或以下。",
+    "先数最便宜的两组。10万令吉或以下有24宗，超过10万至20万令吉有56宗。加起来80宗，离过半还差27宗。",
+    "偏偏接下来的65宗，官方把超过20万到30万令吉的交易全放在同一格。里头要是有26宗没超过25万，加起来刚好一半。多一宗，整句话才成立。",
+    "25万刚好落在中间，把65宗分一半来算不就好了？试想一下，假如同一个花园有20间排屋都卖26万5000令吉，数字马上偏向一边。表里看不到这些成交究竟挤在哪个价位。",
+    "还有个容易漏看的细节。全州这季有12宗是住宅空地。就算全部算进最便宜的两组，仍有至少68宗其他交易不超过20万令吉。至于有几宗就在加央，你得再问。",
+    "下次看屋，不妨请对方找出同一个花园近期成交的排屋，列出地段面积，把角头间分开放。跟你眼前这一间真正相似的，最近一宗到底卖了多少？"
+   ],
+   "sources": [
+    "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/14.%20Jadual%20Transaksi%20Harta%20Tanah%20Perlis%20Q3%202026.xlsx"
+   ],
+   "evidence": [
+    "NAPIC · Perlis Q3 2026 preliminary residential transfers, tables 14.1 and 14.5. The 107-sale threshold and lower bound are our calculations."
+   ],
+   "channel": "reports",
+   "photoKey": "extra"
+  }
+ ],
+ "perak": [
+  {
+   "slug": "perak-title-decoder",
+   "category": "Reading a land title",
+   "title": "When a Perak flat disappears from a title search, check the hyphen",
+   "deck": "In the state land office’s own example, M1-B can draw a blank where M1B works. Six short codes also tell you which office deals with your title.",
+   "sections": [
+    [
+     "",
+     "Imagine you are sitting at a kitchen table in Ipoh with a copy of the title to a flat. The family can see the block from the window. On Perak’s e-Tanah portal, a search says the title cannot be found. Before anyone rings the seller in alarm, look at the building reference."
+    ],
+    [
+     "One character worth checking",
+     "Perak’s land office gives a useful example in its instructions for strata searches. When the building reference reads M1-B, the portal expects M1B in that field. Leave the title document as it is. This example concerns how to enter one field on the form."
+    ],
+    [
+     "",
+     "Then check the mukim, or local land subdivision, and jenis hakmilik, the title type. Compare the title number against the field marked No. Hakmilik. For a strata property there are three more details to match. Bangunan identifies the building, tingkat the floor and petak the individual parcel."
+    ],
+    [
+     "Which office handles your title?",
+     "The portal offers six title types. The state’s land and mines office, known as PTG, administers Geran, Pajakan Negeri and Hakmilik Sementara Daftar. The district office handles Geran Mukim, Pajakan Mukim and Hakmilik Sementara Mukim. The word Mukim in the title type is a useful clue."
+    ],
+    [
+     "",
+     "That distinction matters when planning a trip. A nearby district office can accept a land tax payment. A different office may administer the title itself. Read out the full code and district before taking time off work."
+    ],
+    [
+     "The three-day window",
+     "A carian persendirian is a private search. A carian rasmi is an official search for which the portal provides a certificate. The state FAQ says search documents are available for printing for just three days. Download a copy immediately and keep it somewhere private."
+    ],
+    [
+     "",
+     "If the reference still fails, call the e-Tanah helpdesk on 05-525 3761. For an unresolved strata search, the state directs users to PTG Perak. A failed search alone settles nothing about ownership. For a sale, ask your conveyancing lawyer which search and supporting records are needed. The examples here explain how to use the portal."
+    ]
+   ],
+   "sources": [
+    "https://ptg.perak.gov.my/portal/e-tanah-soalan-lazim",
+    "https://ptg.perak.gov.my/etanah-awam/EBayaranSemakBayarCukaiTanahForm.xhtml",
+    "https://ptg.perak.gov.my/portal/awam-panduan-perkhidmatan"
+   ],
+   "evidence": [
+    "PTG Perak · e-Tanah FAQ, questions 5 and 13–18. Office responsibilities, strata entry example, search documents and three-day printing period.",
+    "Perak public portal · The title type list supplies the six abbreviations. The helpdesk number appears below the form.",
+    "PTG Perak · Public service manuals for online land administration."
+   ],
+   "comparison": {
+    "caption": "Perak’s six title codes and their administering offices",
+    "rows": [
+     [
+      "Code",
+      "Title type",
+      "Office"
+     ],
+     [
+      "GRN",
+      "Geran",
+      "PTG"
+     ],
+     [
+      "GM",
+      "Geran Mukim",
+      "District"
+     ],
+     [
+      "PN",
+      "Pajakan Negeri",
+      "PTG"
+     ],
+     [
+      "PM",
+      "Pajakan Mukim",
+      "District"
+     ],
+     [
+      "HSD",
+      "Hakmilik Sementara Daftar",
+      "PTG"
+     ],
+     [
+      "HSM",
+      "Hakmilik Sementara Mukim",
+      "District"
+     ]
+    ]
+   },
+   "context": [
+    "Before repeating a strata search",
+    [
+     "1",
+     "Match the mukim, title type and number."
+    ],
+    [
+     "2",
+     "Check the building, floor and parcel. Omit the hyphen in the building field as directed."
+    ],
+    [
+     "3",
+     "Save any search document immediately. Call 05-525 3761 for unresolved errors."
+    ]
+   ],
+   "bm": [
+    "Carian hak milik strata di Perak gagal? Semak tanda sempang dahulu",
+    "Dalam contoh yang diberikan oleh PTG Perak, pengguna perlu menaip M1B dalam ruangan bangunan walaupun rujukannya tertera sebagai M1-B. Semak juga mukim, jenis dan nombor hak milik, tingkat serta petak. Mesej ralat sahaja tidak membuktikan siapa pemiliknya.",
+    "Jika masalah berterusan, hubungi meja bantuan e-Tanah di 05-525 3761. Bagi masalah carian strata yang belum selesai, rujuk PTG Perak. Simpan dokumen carian sebaik sahaja diterima kerana tempoh mencetak melalui portal hanya tiga hari."
+   ],
+   "zh": [
+    "怡保的公寓明明就在眼前，网上一查，地契竟然找不到？",
+    "试想，星期天一家人围着饭桌，爸爸念地契号码，你负责打字。照着文件，一个字都没打错。霹雳州e-Tanah却查无记录。家人群组里那句「这间屋有问题啊？」先别发出去。",
+    "最吊诡的是，问题可能就出在你抄得太准了。",
+    "霹雳州土地及矿务局在常见问题里，特地举了一个分层地契的例子。楼栋编号写着M1-B，到了网上的Bangunan那一格，要打M1B。少打一横。只改输入方式，手上的文件原封不动。",
+    "跟爸爸分工，一个念，一个对。先对照地段所属的区（Mukim）、地契类别和号码，再逐项核对楼栋、楼层（Tingkat）和单位编号（Petak）。还是找不到，可以拨05-525 3761问服务台。分层地契查询若仍有问题，再找州土地及矿务局跟进。一次查询失败，说明不了业权归谁。",
+    "要请假跑一趟，也先看清地契上的几个字母。GRN、PN、HSD归州局管，GM、PM、HSM归县土地局管。平时交地税的柜台，未必就负责你手上这份地契。",
+    "查到了，还有一个数字比那一横更容易漏掉。州局列明，查册文件只开放打印三天。先下载收好。买卖需要私人查册还是附有证书的正式查册，再跟负责的律师确认。",
+    "平时爸爸叫你帮忙印东西，一句「下个礼拜回来才弄啦」就搞定。这次爸爸可以等你七天，网站会等你吗？"
+   ],
+   "photoKey": "dispatch",
+   "channel": "reports"
+  }
+ ],
+ "negeri-sembilan-melaka": [
+  {
+   "slug": "seremban-pulau-sebang-commute",
+   "category": "The intercity commute",
+   "title": "Seremban or Pulau Sebang? The same KL train adds 27 hours over 20 workdays",
+   "deck": "KTMB’s timetable for 4 January 2027 puts the two stations 41 minutes apart. For a family with an 8.30pm pickup, the bigger question is who can get home in time.",
+   "sections": [
+    [
+     "",
+     "At 6am a commuter near the Melaka border is already leaving Pulau Sebang. A colleague boarding the very same train in Seremban still has 41 minutes. Both are due at KL Sentral at 8.25am."
+    ],
+    [
+     "Read down one column",
+     "Those are the published times for KTM Komuter train 2010 under the weekday schedule due to start on 4 January 2027. A glance across the KL Sentral row can be misleading. Some morning trains start further up the line. Follow the column from your own station to see which departures you can actually board."
+    ],
+    [
+     "",
+     "The evening makes the gap twice as big. Train 2049 is scheduled out of KL Sentral at 6.31pm. It reaches Seremban at 8.07pm and Pulau Sebang at 8.48pm. One colleague has another 41 minutes on board after the other gets off."
+    ],
+    [
+     "What changes on a hybrid roster",
+     "For 20 office days, the two rides total 66 hours 40 minutes from Seremban and 94 hours from Pulau Sebang. Cut attendance to eight days and the monthly difference falls from 27 hours 20 minutes to 10 hours 56 minutes. Neither figure includes getting to the station, waiting or reaching the office."
+    ],
+    [
+     "",
+     "Suppose a home near Pulau Sebang saves RM400 in monthly rent. With 20 office days, that works out to RM14.63 saved for each extra hour on the train. At eight days it becomes RM36.59. The rent difference is an example. Subtract any extra fares, parking and station transfers first when using your own numbers."
+    ],
+    [
+     "The 8.30pm problem",
+     "For a family with an 8.30pm childcare deadline, the homeward train leaves a 23-minute margin at Seremban. At Pulau Sebang the deadline has passed 18 minutes before the train arrives. That gap might mean arranging a regular pickup, even when the fare looks manageable."
+    ],
+    [
+     "",
+     "This comparison covers one published pair of trains. Confirm the timetable for the travel date, particularly on weekends and public holidays, then time the actual walk between school, station and home."
+    ]
+   ],
+   "sources": [
+    "https://www.ktmb.com.my/wp-content/uploads/2026/12/Jadual-Komuter-BC-PS-BC-Weekday-04-Jan-2027.pdf",
+    "https://www.ktmb.com.my/train-timetable/"
+   ],
+   "evidence": [
+    "KTMB · Weekday Batu Caves–Pulau Sebang schedule effective 4 January 2027. We matched the three stations in train columns 2010 and 2049. Both one-way differences are 41 minutes.",
+    "KTMB · Timetable index and effective dates. Monthly examples use scheduled time, with no assumption about delays. RM400 and the childcare deadline are illustrative."
+   ],
+   "comparison": {
+    "caption": "Weekdays from 4 January 2027, using trains 2010 and 2049",
+    "rows": [
+     [
+      "Trip",
+      "Seremban",
+      "Pulau Sebang"
+     ],
+     [
+      "Leave for KL",
+      "6.41am",
+      "6am"
+     ],
+     [
+      "Reach KL Sentral",
+      "8.25am",
+      "8.25am"
+     ],
+     [
+      "Leave KL Sentral",
+      "6.31pm",
+      "6.31pm"
+     ],
+     [
+      "Arrive back",
+      "8.07pm",
+      "8.48pm"
+     ],
+     [
+      "Daily train time",
+      "3h 20m",
+      "4h 42m"
+     ]
+    ]
+   },
+   "context": [
+    "Extra time from Pulau Sebang",
+    [
+     "82 min",
+     "For one return trip"
+    ],
+    [
+     "10h 56m",
+     "Eight office days"
+    ],
+    [
+     "27h 20m",
+     "Twenty office days"
+    ]
+   ],
+   "bm": [
+    "Naik tren yang sama ke KL, penumpang dari Pulau Sebang menghabiskan 27 jam tambahan sebulan",
+    "Mengikut jadual hari bekerja KTMB yang berkuat kuasa mulai 4 Januari 2027, tren 2010 bertolak dari Pulau Sebang pada 6 pagi dan Seremban pada 6.41 pagi. Kedua-dua penumpang dijadualkan tiba di KL Sentral pada 8.25 pagi.",
+    "Tren 2049 bertolak dari KL Sentral pada 6.31 petang dan tiba di Seremban pada 8.07 malam, kemudian di Pulau Sebang pada 8.48 malam. Tambahan masa pergi balik ialah 82 minit sehari, atau 27 jam 20 minit untuk 20 hari bekerja di pejabat. Ambil kira juga tambang, parkir dan urusan menjemput anak."
+   ],
+   "zh": [
+    "月租省RM400，换来每月多坐27小时火车。你肯吗？",
+    "早上6点，住在马六甲边界普罗士邦的你已经坐上电动火车。在芙蓉上车的同事，还有41分钟才需要踏上同一班车。你起了个大早，最后跟他肩并肩，早上8点25分一起在吉隆坡中央车站下车。",
+    "这趟车有个号码，2010。翻开马来亚铁道公司将从2027年1月4日启用的平日时间表，顺着这一栏往下看，才会发现同一个上班时间，换个地方住，早晨能差这么多。",
+    "放工再来一次。傍晚6点31分搭2049号列车回家，同事晚上8点07分在芙蓉下车。你坐到普罗士邦，已经8点48分。",
+    "一天多坐82分钟。一个月进办公室20天，你在火车上度过94小时，芙蓉的同事坐了66小时40分钟。光是差额，就够一天一夜再加3小时20分钟。",
+    "假设住普罗士邦每月少付RM400租金，每多坐一小时火车，换回RM14.63。换成每月只进公司8天呢？差距缩到10小时56分钟，省下来的租金相当于每小时RM36.59。额外车费和停车费还得先扣掉。",
+    "家里有小孩，可能只看一个时间。假如晚上8点半前一定要接人，芙蓉下车还有23分钟赶路。到了普罗士邦，光是火车进站就迟了18分钟。这份租约签下去，往后谁来接孩子？"
+   ],
+   "photoKey": "dispatch",
+   "channel": "reports"
+  }
+ ],
+ "east-coast": [
+  {
+   "slug": "east-coast-flood-check",
+   "category": "Flood information · Three states",
+   "title": "Two rivers, two Rantau Panjangs. Which flood warning did your family receive?",
+   "deck": "A forwarded screenshot can lose the one detail that matters. Kelantan and Terengganu both have a Rantau Panjang gauge. Their danger thresholds differ by three metres.",
+   "sections": [
+    [
+     "",
+     "If you are in immediate danger, call 999. Follow evacuation instructions from the authorities straight away. Never wait for a gauge to change colour or try to drive through floodwater. This page explains the official services. It does not carry live alerts."
+    ],
+    [
+     "What the screenshot leaves out",
+     "Imagine a message in the family chat that says only “Rantau Panjang, 9.2 metres”. This is a hypothetical reading. The ambiguity is real. Search for Rantau Panjang and you can land on two different rivers in two different states."
+    ],
+    [
+     "",
+     "In Pasir Mas, Kelantan, the Sungai Golok gauge at Rantau Panjang has a danger threshold of 9 metres. Our example would be 20 centimetres above it. In Kemaman, Terengganu, the Sungai Kemaman gauge at Kampung Rantau Panjang has an alert threshold of 10 metres and a danger threshold of 12. The very same number would be below the first threshold there."
+    ],
+    [
+     "Pahang’s numbers use another local scale",
+     "At Lubuk Pasu in Temerloh, the Sungai Pahang station lists 29 metres for alert, 31 for warning and 33 for danger. Each gauge has its own reference point. A reading of 31 metres measures the river level against that reference point and tells you little about the depth of water in a house. A low reading at one station cannot tell you whether a nearby road is safe."
+    ],
+    [
+     "Four details to keep in the message",
+     "Open the Department of Irrigation and Drainage’s Public InfoBanjir table for your state. Select the district and station. When sharing a reading, keep the river name, district, last update time and status together. If a timestamp looks old or the field is empty, check current official announcements instead of assuming the water has receded."
+    ],
+    [
+     "",
+     "Waspada signals a rise above normal. Amaran means the river is approaching flood level and households should prepare to evacuate. Bahaya indicates dangerous flooding conditions. Follow local instructions even if a different reading is circulating online."
+    ],
+    [
+     "Where to find an open shelter",
+     "The Social Welfare Department’s InfoBencanaJKM service lists opened relief centres, known as PPS. Use its current information and the directions of local responders. Keep medicines and important documents ready. Before the next storm, ask who will collect a relative who cannot leave alone and how you will reach each other if the usual road closes."
+    ]
+   ],
+   "sources": [
+    "https://publicinfobanjir.water.gov.my/aras-air/data-paras-air/?state=KEL&lang=en",
+    "https://publicinfobanjir.water.gov.my/aras-air/data-paras-air/?state=TRG&lang=en",
+    "https://publicinfobanjir.water.gov.my/aras-air/data-paras-air/?state=PHG&lang=en",
+    "https://www.jkm.gov.my/bm/perkhidmatan-utama/pengurusan-krisis-bencana",
+    "https://www.nadma.gov.my/bm/media-2/infografik-dan-poster/7535-langkah-selamat-ketika-banjir",
+    "https://www.nadma.gov.my/bm/media-2/infografik-dan-poster/7647-kenali-pps-tempat-perlindungan-sementara-ketika-bencana",
+    "https://www.malaysia.gov.my/my/topics/talian-kecemasan-mers-999"
+   ],
+   "evidence": [
+    "JPS · Kelantan river levels. Search Pasir Mas for Sg. Golok di Rantau Panjang (F1), station 0740121WL.",
+    "JPS · Terengganu river levels. Search Kemaman for Sg. Kemaman di Kg. Rantau Panjang (F2), station 0600251WL.",
+    "JPS · Pahang river levels. Select Temerloh and Sg. Pahang di Lubuk Pasu (F1). The comparison uses published station thresholds, never a forecast.",
+    "JKM · Official InfoBencanaJKM portal and mobile services for relief centre openings.",
+    "NADMA · Flood safety, avoiding submerged roads and following evacuation instructions.",
+    "NADMA · Preparing to leave for a temporary evacuation centre.",
+    "Government of Malaysia · Emergency services on 999."
+   ],
+   "comparison": {
+    "caption": "Reference thresholds in metres, checked 26 December 2026. See JPS for live readings.",
+    "rows": [
+     [
+      "River and district",
+      "Warning",
+      "Danger"
+     ],
+     [
+      "Golok, Pasir Mas",
+      "8 m",
+      "9 m"
+     ],
+     [
+      "Kemaman, Kemaman",
+      "11 m",
+      "12 m"
+     ],
+     [
+      "Pahang, Temerloh",
+      "31 m",
+      "33 m"
+     ]
+    ]
+   },
+   "context": [
+    "Which service does what?",
+    [
+     "999",
+     "Emergency response when someone is in immediate danger"
+    ],
+    [
+     "JPS",
+     "River readings and thresholds on Public InfoBanjir"
+    ],
+    [
+     "JKM",
+     "Opened relief centres on InfoBencanaJKM"
+    ]
+   ],
+   "bm": [
+    "Dua Rantau Panjang, dua sungai. Amaran yang mana satu?",
+    "Jika nyawa terancam, hubungi 999. Patuhi arahan pemindahan dengan segera dan jangan redah jalan yang ditenggelami air. Halaman ini menerangkan cara menyemak maklumat rasmi. Bacaan semasa perlu dirujuk terus di Public InfoBanjir JPS.",
+    "Paras bahaya Sungai Golok di Rantau Panjang, Pasir Mas ialah 9 meter. Di Kampung Rantau Panjang, Kemaman pula, paras bahaya Sungai Kemaman ialah 12 meter. Di Lubuk Pasu, Temerloh, paras bahaya Sungai Pahang ialah 33 meter. Apabila berkongsi maklumat, sertakan nama sungai, daerah, masa kemas kini dan status. Semak pembukaan pusat pemindahan sementara melalui InfoBencanaJKM."
+   ],
+   "zh": [
+    "群里传来“兰斗班让水位9.2米”，怎么有人说危险，有人说还早？",
+    "若身处险境，请立即拨999。接到当局疏散指示就马上撤离，切勿驾车涉水。下文用假设数字说明怎样读水位表，实时警报请查官方通报。",
+    "试想一下，家族群组跳出一张截图，只剩“兰斗班让，9.2米”。有人说已经超过危险水位，有人说连第一级警戒线都还没到。两个人查的，可能都是水利灌溉局的表。",
+    "关键就在截图裁掉的那几个字。",
+    "吉兰丹巴西马县兰斗班让，测的是哥乐河。这里的危险水位是9米。假设读数是9.2米，已超出危险线20公分。",
+    "登嘉楼甘马挽县也有一个兰斗班让村。这里测的是甘马挽河，水位到10米才进入第一级戒备，12米才到危险线。同一个假设读数，放在这里，离第一级还差80公分。",
+    "再看彭亨淡马鲁。彭亨河在 Lubuk Pasu 站的警告水位是31米。这个数字从该站自己的基准点量起。你家客厅会淹多深、孩子放学那条路还能不能走，单看这个数字都答不了。",
+    "转发前，打开水利灌溉局 Public InfoBanjir，选对州属和县，把河名、县名、更新时间和警戒状态一起截进去。资料没更新，千万别当成水退了。要查哪一间临时疏散中心已开放，可看福利局的 InfoBencanaJKM。",
+    "趁路还通，家里有一件事更值得先讲好。万一平时接送爸妈的路封了，谁负责联络他们，帮他们安全撤离？"
+   ],
+   "photoKey": "dispatch",
+   "channel": "reports"
+  }
+ ],
+ "sabah-labuan": [
+  {
+   "slug": "sabah-water-ferry",
+   "category": "Water and ferry desk",
+   "title": "Two start times for one Tawau water cut, 10 hours apart",
+   "deck": "The Sabah water department’s list said 1.30am. Its attached notice said 11.30am. Here is how to check your street, report a dry tap and protect a Labuan crossing when plans change.",
+   "sections": [
+    [
+     "",
+     "A family on Jalan Bunga Raya could have found its street in two different water notices over Christmas. The first repair was on their own road. The next was outside Fujimart on Jalan Sin Onn. Search only for the name of the broken pipe’s street and you could miss the second warning."
+    ],
+    [
+     "What changed overnight",
+     "On 25 December 2026, Sabah’s water department listed a 150 mm pipe repair at Taman Thien Vun at 11am and another at Taman Hot Spring at 4pm. Both notices named a single neighbourhood and its surroundings. The next day a 375 mm pipe repair on Jalan Sin Onn drew in a much longer list, including Jalan Bunga Raya, Jalan Air Panas, Sabindo Square and Hospital Tawau."
+    ],
+    [
+     "",
+     "There was a second catch. When we compared the department’s online list with its attachment on 26 December, the list gave 1.30am for the Sin Onn disruption. The PDF, notice 94, gave 11.30am. Both left the finish open. The 10 hours measure a disagreement between records. Neither document establishes when a particular tap ran dry or came back on."
+    ],
+    [
+     "If your tap is dry",
+     "On the Sabah notice board, open the attachment and look for “Kawasan terjejas”, the affected areas. For Tawau, the three notices list 089-502666. Give the street, taman, time the flow changed and any notice number. Elsewhere in Sabah, use the local number on the current notice or file a report through JANS Careline. Save the reference number."
+    ],
+    [
+     "",
+     "In a flat, check with a neighbour on another floor and ask management when the building tank last refilled. The notice says supply returns in stages. A repair at street level and water reaching your floor are two different milestones."
+    ],
+    [
+     "On the Labuan side",
+     "Labuan has its own water office. Labuan Corporation lists 087-410200 for Jabatan Bekalan Air Labuan. The department’s directory also gives 1-300-22-0028 and aduanjbal@jba.gov.my. Ask the office to confirm your address against the latest affected area. The Tawau notices do not cover Labuan."
+    ],
+    [
+     "If a delay threatens your ferry",
+     "For a Galaxy or Blue Ocean crossing between Menumbok and Labuan, the operator asks passengers and vehicles to check in with immigration an hour before sailing. For an illustrative 2pm departure, that puts check-in at 1pm. Allow 70 minutes on the road and you would need to leave by 11.50am, even before adding a queue or parking time."
+    ],
+    [
+     "",
+     "Check both vehicle and passenger reservations. The operator lists 016-261 0899 for Labuan and 016-921 0899 for Menumbok. Call the relevant counter before changing plans. Other operators may set different deadlines. The records here were checked on 26 December 2026. For current service conditions, use the official links below."
+    ]
+   ],
+   "comparison": {
+    "caption": "Tawau repair notices, 25 and 26 December 2026. These are published start times, not current outage alerts.",
+    "rows": [
+     [
+      "Notice",
+      "Repair site",
+      "PDF start"
+     ],
+     [
+      "89 · 25 Dec",
+      "Thien Vun",
+      "11am"
+     ],
+     [
+      "91 · 25 Dec",
+      "Hot Spring",
+      "4pm"
+     ],
+     [
+      "94 · 26 Dec",
+      "Sin Onn",
+      "11.30am"
+     ]
+    ]
+   },
+   "context": [
+    "Numbers to save",
+    [
+     "089-502666",
+     "Tawau water hotline"
+    ],
+    [
+     "087-410200",
+     "Labuan water office"
+    ],
+    [
+     "1 hour",
+     "Galaxy and Blue Ocean immigration check-in before departure"
+    ]
+   ],
+   "sources": [
+    "https://water.sabah.gov.my/notice",
+    "https://careline.water.sabah.gov.my/",
+    "https://water.sabah.gov.my/sites/default/files/uploads/notice/2026-12/NOTIS%20DI%20TAWAU%20PADA%2026.12.2026%20%2894%29.pdf",
+    "https://water.sabah.gov.my/sites/default/files/uploads/notice/2026-12/NOTIS%20DI%20TAWAU%20PADA%2025.12.2026%20%2889%29.pdf",
+    "https://water.sabah.gov.my/sites/default/files/uploads/notice/2026-12/NOTIS%20DI%20TAWAU%20PADA%2025.12.2026%20%2891%29.pdf",
+    "https://www.pl.gov.my/hubungi/nombor-penting",
+    "https://www.jba.gov.my/?page_id=98",
+    "https://galaxyferry.com/",
+    "https://img1.wsimg.com/blobby/go/4c08d49b-0120-4173-8085-0ade31251559/T%26C%202025-fba5734.pdf"
+   ],
+   "evidence": [
+    "Sabah Water Department · Current notices. We read the Jalan Sin Onn listing on 26 December 2026. The list changes as new incidents are posted.",
+    "JANS Careline · The department’s online complaint and reporting service.",
+    "Sabah Water Department · Notice 94, 26 December 2026. The PDF lists 11.30am in the disruption field, names affected streets and gives the Tawau hotline.",
+    "Sabah Water Department · Notice 89, 25 December. Taman Thien Vun repair and affected area.",
+    "Sabah Water Department · Notice 91, 25 December. Taman Hot Spring repair and affected area.",
+    "Labuan Corporation · Local directory, item 7, Jabatan Bekalan Air Labuan.",
+    "Jabatan Bekalan Air · Labuan telephone and email under the branch listing.",
+    "Galaxy Ferry · Operator’s booking service and separate Labuan and Menumbok counter numbers.",
+    "Galaxy and Blue Ocean · Operator terms, November 2025 edition linked on 26 December 2026. Clause 12 covers check-in. The travel time and 2pm sailing are examples."
+   ],
+   "bm": [
+    "Gangguan air di Tawau, dua waktu mula yang berbeza 10 jam",
+    "Pada 26 Disember 2026, senarai dalam talian Jabatan Air Sabah menyatakan gangguan akibat pembaikan paip di Jalan Sin Onn bermula pada 1.30 pagi. Notis 94 yang dilampirkan pula menyatakan 11.30 pagi. Perbezaan 10 jam ini merujuk kepada dua waktu yang dipaparkan. Tempoh sebenar gangguan di rumah anda mungkin berbeza.",
+    "Semak bahagian “Kawasan terjejas” dalam lampiran kerana jalan yang terkesan boleh jauh dari lokasi pembaikan. Hubungi 089-502666 untuk Tawau atau 087-410200 untuk Labuan. Jika menaiki feri Galaxy atau Blue Ocean, pengendali meminta penumpang dan kenderaan mendaftar masuk di imigresen sejam sebelum berlepas."
+   ],
+   "zh": [
+    "斗湖几时制水？同一条水管，点开附件，时间差了10个钟",
+    "凌晨一点半，还是早上十一点半？如果你打算一早起来才储水，差别可大了。",
+    "2026年12月26日，我们翻查沙巴水务局网站。斗湖 Jalan Sin Onn 的水管要维修，网页列表写凌晨1时30分。点开第94号通告，写的却是上午11时30分。",
+    "哪一个才准？两份记录都没有列明几时完工。谁家几点断水，光看通告说不准。可别把这10个钟当成制水时间。",
+    "住 Jalan Bunga Raya 的人更容易漏看第二张通告。圣诞节当天，维修地点就在这条路。隔天维修地点换了，若你只扫一眼路名，可能就把通告滑过去了。",
+    "这次要修的水管直径375毫米。翻到附件的“Kawasan terjejas”（受影响地区），Jalan Bunga Raya 又上榜了，还有斗湖医院和 Sabindo Square。",
+    "斗湖住户可拨089-502666，报上住宅区、街名、通告编号和水压开始变小的时间，记下投诉编号。住组屋的，多问两句。楼下邻居的水龙头出水了吗？管理处那边，蓄水池几时开始进水？供水分阶段恢复，街边修好了，楼上未必马上有水。",
+    "以上是历史通告，最新消息请向当地水务部门查询。纳闽另有热线087-410200。",
+    "下次邻居群组传来一张制水截图，记得问一句“有拍到下面那排受影响的路名吗？”"
+   ],
+   "photoKey": "dispatch",
+   "channel": "reports"
+  },
+  {
+   "slug": "kk-penampang-take-home",
+   "category": "Moving across town",
+   "title": "KK and Penampang are RM90,000 apart for apartments. Switch to terraces and the gap falls to RM10,000",
+   "deck": "A budget of RM360,000 put a family above the 75th percentile for apartments in Penampang but below the midpoint in Kota Kinabalu. Putatan adds a twist.",
+   "sections": [
+    [
+     "",
+     "Suppose you work in Kota Kinabalu and your family wants an extra bedroom. You could move the search towards Donggongon or head south to Putatan. Before changing the school run, try changing one filter on the property search. The biggest difference in the figures comes from the kind of home you choose."
+    ],
+    [
+     "How far RM360,000 went",
+     "We compared 142 sales in the National Property Information Centre’s condominium and apartment category across the three districts in the third quarter of 2026. In KK the middle sale was RM390,000. Our example budget missed it by RM30,000."
+    ],
+    [
+     "",
+     "In Penampang the median came to RM300,000. Even at the point where the top quarter began, RM357,500, there was RM2,500 left. That apparent advantage almost disappeared as soon as we switched to terraces."
+    ],
+    [
+     "One road trip, two price gaps",
+     "The middle terrace in Penampang cost RM640,000, against RM650,000 in Kota Kinabalu. And at the upper end the order flipped. The 75th percentile was RM787,500 in Penampang, RM37,500 above KK. If a seller in Donggongon is asking more than a friend paid in KK, the district alone settles very little."
+    ],
+    [
+     "",
+     "For a household comparing a condo with a landed home, the difference between those two medians came to RM340,000 in Penampang and RM260,000 in KK. That is a comparison of two sets of sales. There is no floor area or bedroom count in these tables to tell you what the extra money bought."
+    ],
+    [
+     "Putatan changes the order again",
+     "Putatan had the lowest terrace median, RM480,000. But its middle condo or apartment cost RM320,000, which was RM20,000 above Penampang’s. Only five terraces and 11 condos or apartments made the Putatan sample. One different sale could move the midpoint considerably."
+    ],
+    [
+     "What to take to the viewing",
+     "Ask for the floor plan and a list of parking bays included in the price. Divide each asking price by the usable floor area measured on the same basis. Then compare maintenance charges and time to school. An extra room is worth little to a family if it disappears as soon as the beds go in."
+    ]
+   ],
+   "context": [
+    "Median gap between a terrace and a condo or apartment",
+    [
+     "RM340,000",
+     "Penampang"
+    ],
+    [
+     "RM260,000",
+     "Kota Kinabalu"
+    ],
+    [
+     "RM160,000",
+     "Putatan, based on 5 terraces and 11 condos or apartments"
+    ]
+   ],
+   "comparison": {
+    "caption": "Median recorded sales, Q3 2026. NAPIC groups condos with apartments and counts flats separately.",
+    "rows": [
+     [
+      "District",
+      "Condo or apartment",
+      "Terrace"
+     ],
+     [
+      "Kota Kinabalu",
+      "RM390,000",
+      "RM650,000"
+     ],
+     [
+      "Penampang",
+      "RM300,000",
+      "RM640,000"
+     ],
+     [
+      "Putatan",
+      "RM320,000",
+      "RM480,000"
+     ]
+    ]
+   },
+   "sources": [
+    "https://napic.jpph.gov.my/en/archives/harga-kediaman-sukuantahunan-terkini",
+    "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Harga%20Kediaman%20Sukuan/Q3%202026/3.%20Jadual%20Harga%20Kediaman%20Sukuan%20Tahunan%20Q3_2026.xlsx"
+   ],
+   "evidence": [
+    "NAPIC · Quarterly Residential Price Tables, Q3 2026. New and resale transactions include homes at planning, construction and completed stages. The comparisons do not establish current availability.",
+    "NAPIC · Sabah worksheet, rows 87, 95, 96, 137, 145 and 146. In KK, Penampang and Putatan respectively, sample sizes were 85, 46 and 11 condos or apartments and 61, 26 and 5 terraces. We compared sales within and across these categories."
+   ],
+   "bm": [
+    "Beza median harga apartmen antara Kota Kinabalu dengan Penampang RM90,000, tetapi bagi rumah teres hanya RM10,000",
+    "Bajet RM360,000 kurang RM30,000 daripada harga median kondominium dan apartmen di Kota Kinabalu dalam sampel NAPIC bagi suku ketiga 2026. Di Penampang, bajet yang sama melebihi paras persentil ke-75 sebanyak RM2,500.",
+    "Bagi rumah teres pula, harga median di Penampang ialah RM640,000 berbanding RM650,000 di Kota Kinabalu. Median di Putatan hanya RM480,000, namun sampelnya cuma lima rumah teres. Bandingkan keluasan ruang, bilangan bilik dan petak letak kereta sebelum membuat keputusan."
+   ],
+   "zh": [
+    "搬去兵南邦能省9万令吉？把公寓换成排屋，8万差价就不见了",
+    "在亚庇做工，家里想多一间房，预算36万令吉。周末要去兵南邦看屋，还是再往南跑一趟必打丹？翻完成交记录，我会先问家里人一句，排屋是不是非买不可？",
+    "国家产业资讯中心把共管公寓和一般公寓归在同一类，组屋另算。2026年第三季，这三个县一共有142宗公寓类成交。亚庇的中位价是39万令吉，预算还差3万。兵南邦呢？30万令吉。",
+    "在兵南邦，把公寓成交价从低排到高，排到四分之三的位置，也才35万7500令吉。手上的预算还有2500令吉松动。",
+    "一换到排屋，剧情就反过来了。亚庇排屋中位价65万，兵南邦64万。再往上看，同样排到四分之三的位置，兵南邦是78万7500令吉，反而比亚庇高出3万7500令吉。",
+    "那就去必打丹找排屋？48万令吉的中位价确实抢眼，可是整季只有5宗成交。再看当地公寓，11宗的中位价是32万令吉，倒比兵南邦贵了2万。",
+    "县里的数字没写明每间屋有多大。约看屋前，先请屋主传来平面图，问清楚包几个车位，再把家里的床和衣橱尺寸标上去。辛苦搬了一趟家，多出来的那间房，放下床以后，孩子还有地方摆书桌吗？"
+   ],
+   "channel": "reports",
+   "photoKey": "extra"
+  }
+ ],
+ "sarawak": [
+  {
+   "slug": "kuching-miri-bintulu",
+   "category": "Three housing markets",
+   "title": "RM500,000 beats Bintulu’s average terrace price. It still misses the middle by RM90,000",
+   "deck": "In Miri, the same budget clears the upper quartile. In Kuching, the jump from a terrace to a semi-detached house tells a different story again.",
+   "sections": [
+    [
+     "",
+     "Imagine an employer offers you the same salary in Miri, Kuching or Bintulu. You have RM500,000 for a terrace. A quick check of average sale prices makes all three places look possible. In one of them, at least 17 of the 33 homes in the sample sold for more than your entire budget."
+    ],
+    [
+     "How an average hides 17 homes",
+     "Bintulu’s average terrace price came to RM486,769 in the National Property Information Centre’s July to September 2026 sample. That leaves RM13,231 on paper. Put all 33 prices in ascending order and the 17th was RM590,000. That home and every one above it were beyond reach."
+    ],
+    [
+     "",
+     "The lower end helps explain the gap. Both the cheapest sale and the price a quarter of the way up the list were RM160,000. The upper quarter began at RM688,000. The table leaves out the addresses and condition of those RM160,000 homes, so a family cannot assume it could find another one near work."
+    ],
+    [
+     "The RM30,000 margin in Miri",
+     "In Miri, RM500,000 went RM110,000 beyond the middle terrace sale. It also cleared the point where the most expensive quarter began by RM30,000. Kuching fell between the two. Its middle sale left RM46,000 to spare, but reaching the top quarter took another RM47,500 beyond the budget."
+    ],
+    [
+     "What if the family needs a side garden?",
+     "Compare the middle semi-detached sale with the middle terrace sale. In Miri the step was RM150,000, from RM390,000 to RM540,000. In Kuching it was RM241,000, from RM454,000 to RM695,000. That RM91,000 difference in the size of the step matters to a household hoping to trade up without moving schools."
+    ],
+    [
+     "",
+     "We left Bintulu out of that last comparison. Its semi-detached sample had only three sales. Miri had 27 and Kuching 38. Even there, you are comparing different homes, possibly in different neighbourhoods. The difference cannot tell you the value of a strip of garden."
+    ],
+    [
+     "Before the relocation meeting",
+     "Ask for three recent transfers in the taman you would actually choose. Match the number of storeys, lot position and stage of construction. The official sample mixes new and resale transactions and includes homes still being planned or built. If work starts next month, a house that exists only on a plan cannot solve the move."
+    ]
+   ],
+   "context": [
+    "RM500,000 against the median terrace sale",
+    [
+     "RM110,000 left",
+     "Miri, 81 sales"
+    ],
+    [
+     "RM46,000 left",
+     "Kuching, 86 sales"
+    ],
+    [
+     "RM90,000 short",
+     "Bintulu, 33 sales"
+    ]
+   ],
+   "comparison": {
+    "caption": "Terraced houses in NAPIC’s Q3 2026 sample, by reporting area. The top quarter begins at the 75th percentile.",
+    "rows": [
+     [
+      "Area",
+      "Median",
+      "75th percentile"
+     ],
+     [
+      "Miri",
+      "RM390,000",
+      "RM470,000"
+     ],
+     [
+      "Kuching",
+      "RM454,000",
+      "RM547,500"
+     ],
+     [
+      "Bintulu",
+      "RM590,000",
+      "RM688,000"
+     ]
+    ]
+   },
+   "sources": [
+    "https://napic.jpph.gov.my/en/archives/harga-kediaman-sukuantahunan-terkini",
+    "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Harga%20Kediaman%20Sukuan/Q3%202026/3.%20Jadual%20Harga%20Kediaman%20Sukuan%20Tahunan%20Q3_2026.xlsx"
+   ],
+   "evidence": [
+    "NAPIC · Quarterly residential price tables, July to September 2026. These sale prices cannot establish present availability or mortgage eligibility.",
+    "NAPIC · Q3 2026 workbook, Sarawak Table 16.0, rows 37, 39, 41, 51, 53 and 55, plus technical notes. We subtracted the terrace medians from RM500,000 and compared medians across house types."
+   ],
+   "bm": [
+    "RM500,000 melebihi harga purata rumah teres di Bintulu, tetapi masih kurang RM90,000 daripada median",
+    "Daripada 33 urus niaga rumah teres di Bintulu yang direkodkan dalam sampel NAPIC bagi suku ketiga 2026, harga puratanya RM486,769. Jika harga disusun daripada yang terendah, rumah ke-17 berharga RM590,000. Ini bermakna sekurang-kurangnya 17 rumah dijual pada harga melebihi bajet RM500,000.",
+    "Dengan bajet yang sama, bakinya RM110,000 berbanding harga median di Miri dan RM46,000 di Kuching. Bagi keluarga yang perlu berpindah segera, semak urus niaga rumah yang sudah siap di taman pilihan. Sampel rasmi turut merangkumi rumah yang masih dalam perancangan dan pembinaan."
+   ],
+   "zh": [
+    "50万买民都鲁排屋，算了还剩13,231令吉。怎么一半以上都买不起？",
+    "假设公司给你三个选择，调去美里、古晋或民都鲁，薪水一样。你打算拿50万令吉买间排屋。查一查，三个地方的平均成交价都在预算内。可以放心选了？",
+    "先看民都鲁。国家产业资讯中心（NAPIC）2026年7月至9月录得的33宗排屋交易，平均一间486,769令吉。照这个算法，买了屋还有钱添家具。",
+    "现在把33间排屋从便宜排到贵。排在正中间的第17间，成交价已经去到59万令吉。连同后面那16间，至少有17间超出预算。刚才还剩一万多，现在差了整整9万。",
+    "均价怎么会低这么多？翻到表格另一头，最低成交价是16万令吉，排到四分之一处，价钱还是16万。低价交易拉低了平均数。至于那几间屋离你上班的地方多远，表里没写。",
+    "同样50万，在美里就宽松得多。当地排屋成交价中位数是39万令吉，排到四分之三处也才47万。换成古晋，这两个数字分别是45万4000和54万7500令吉。",
+    "还有一关。官方样本把新屋和二手屋算在一起，连还在规划和兴建的房子也包括在内。",
+    "下个月就要报到，试着请经纪找出三宗同一住宅区、同样层数、已经建好的排屋成交记录。筛到最后，你那50万令吉，在公司附近还买得到哪一间？"
+   ],
+   "photoKey": "dispatch",
+   "channel": "reports"
+  }
+ ]
+}

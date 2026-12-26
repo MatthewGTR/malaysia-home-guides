@@ -1,1256 +1,1256 @@
 {
-  "kuala-lumpur": {
-    "publication": "KL Street Report",
-    "label": "City Hall & the people next door",
-    "articles": [
-      {
-        "slug": "maluri-dumpsite",
-        "category": "Neighbourhood dispute",
-        "title": "Casa Ria’s dump has been cleared. What will keep the lorries out?",
-        "deck": "Two previous attempts to seal the site failed, says the building manager. This time, the federal waste agency has promised to monitor the site in Taman Maluri.",
-        "sections": [
-          [
-            "",
-            "For Catherine Loh, the test of a successful clean-up is as ordinary as being able to open a window. The Casa Ria resident told StarMetro that the smell kept her windows shut and made it difficult to dry laundry outside. A week after her account appeared, officials came to Jalan Jejaka with news for the 480-flat complex."
-          ],
-          [
-            "A promise at the flats",
-            "On 17 December, Nordin Amat, the Federal Territories director of waste agency SWCorp, confirmed that crews had cleared the ground behind Casa Ria. He said the agency had issued waste removal notices and its STRIKE enforcement team would monitor the site."
-          ],
-          [
-            "",
-            "Building manager Paul Poh welcomed the commitment to close it permanently. He also gave residents a reason to reserve judgement. The site had been sealed twice before and dumping had resumed. In its 10 December report, StarMetro described lorries, household rubbish and construction debris underneath the transmission tower."
-          ],
-          [
-            "How a breakdown in Kepong reached Maluri",
-            "Nordin said disruption at the Taman Beringin transfer station in Kepong had led to temporary use of the site for waste in transit earlier this year. That helps explain activity in 2026. Residents date their complaints back more than a decade."
-          ],
-          [
-            "The way back in",
-            "In November, SWCorp’s running count of illegal dumps closed across KL reached 188. For Casa Ria, one detail matters more than the tally. Who controls the entrance when the patrol moves on? After two failed closures, a fresh pile of rubble under the tower would tell residents more than a photograph of an empty site."
-          ]
-        ],
-        "sources": [
-          "https://www.thestar.com.my/metro/metro-news/2026/12/10/taman-maluri-residents-want-dumpsite-closed",
-          "https://www.thestar.com.my/metro/metro-news/2026/12/18/188-illegal-dumpsites-closed-in-kuala-lumpur"
-        ],
-        "date": "2026-12-26",
-        "context": [
-          "The December turnaround",
-          [
-            "10 Dec",
-            "StarMetro reports lorries at the site"
-          ],
-          [
-            "17 Dec",
-            "SWCorp confirms clearance at Casa Ria"
-          ],
-          [
-            "2",
-            "Earlier attempts to seal the site, according to management"
-          ]
-        ],
-        "evidence": [
-          "StarMetro · 10 December. Catherine Loh and other residents describe the waste behind Casa Ria.",
-          "StarMetro · 18 December. SWCorp confirms clearance and explains the monitoring plan."
-        ]
-      },
-      {
-        "slug": "hicks-flats-video",
-        "category": "Online outcry",
-        "title": "Who cleans Hicks Flats after City Hall’s crew leaves?",
-        "deck": "A viral video brought the mayor to Bukit Bintang. Two July enforcement visits followed, and only one dealt with the rubbish.",
-        "sections": [
-          [
-            "",
-            "On 3 July, Kuala Lumpur City Hall sent a crew to clear up Hicks Flats. Its officers had a blunt explanation for why the city was doing the job again. The block’s joint management body, responsible for keeping the common areas clean, had failed to follow a clean-up order."
-          ],
-          [
-            "A repeat visit in three days",
-            "Footage of conditions inside the Bukit Bintang flats spread on YouTube. The mayor visited on 30 June. As Malay Mail reported, the city had already intervened in clean-ups here before. It also asked the Commissioner of Buildings to arrange a special meeting over management of the property."
-          ],
-          [
-            "",
-            "Three days after the mayor’s visit, inspectors went back to the flats. Officers issued a nuisance notice requiring immediate action and two compounds. City Hall cited the risk to public health when it explained why it had stepped in to do the work."
-          ],
-          [
-            "Why officers came back on 16 July",
-            "There was another enforcement operation at the same address on Jalan Changkat Bukit Bintang less than two weeks later. Kosmo reported that officers were pursuing unpaid city assessment tax across 15 accounts. Those accounts tell us nothing about how much residents had paid towards the building’s own cleaning bill."
-          ],
-          [
-            "The first shift after City Hall left",
-            "City Hall promised to monitor the block. For owners paying maintenance fees, the July clean-up raises a more immediate question. Who cleaned the common areas on 4 July? The management body’s duty roster and signed cleaning log for the following week would show whether routine service resumed."
-          ]
-        ],
-        "sources": [
-          "https://www.malaymail.com/amp/news/malaysia/2026/07/02/dbkl-orders-immediate-clean-up-after-viral-video-reignites-scrutiny-of-hicks-flats-in-bukit-bintang/226079",
-          "https://www.dbkl.gov.my/en/news-events/dbkl-ambil-tindakan-penguatkuasaan-susulan-pemeriksaan-di-hicks-bukit-bintang",
-          "https://www.kosmo.com.my/2026/07/17/dbkl-sita-15-akaun-cukai-taksiran-tertunggak/"
-        ],
-        "date": "2026-12-26",
-        "photo": 0,
-        "evidence": [
-          "Malay Mail · 2 July. The mayor’s visit and earlier interventions at Hicks Flats.",
-          "Kuala Lumpur City Hall · Inspection findings and the clean-up order.",
-          "Kosmo · 17 July. The separate enforcement action over assessment tax."
-        ]
-      }
+ "kuala-lumpur": {
+  "publication": "KL Street Report",
+  "label": "City Hall & the people next door",
+  "articles": [
+   {
+    "slug": "maluri-dumpsite",
+    "category": "Neighbourhood dispute",
+    "title": "Casa Ria’s dump has been cleared. What will keep the lorries out?",
+    "deck": "Two previous attempts to seal the site failed, says the building manager. This time, the federal waste agency has promised to monitor the site in Taman Maluri.",
+    "sections": [
+     [
+      "",
+      "For Catherine Loh, the test of a successful clean-up is as ordinary as being able to open a window. The Casa Ria resident told StarMetro that the smell kept her windows shut and made it difficult to dry laundry outside. A week after her account appeared, officials came to Jalan Jejaka with news for the 480-flat complex."
+     ],
+     [
+      "A promise at the flats",
+      "On 17 December, Nordin Amat, the Federal Territories director of waste agency SWCorp, confirmed that crews had cleared the ground behind Casa Ria. He said the agency had issued waste removal notices and its STRIKE enforcement team would monitor the site."
+     ],
+     [
+      "",
+      "Building manager Paul Poh welcomed the commitment to close it permanently. He also gave residents a reason to reserve judgement. The site had been sealed twice before and dumping had resumed. In its 10 December report, StarMetro described lorries, household rubbish and construction debris underneath the transmission tower."
+     ],
+     [
+      "How a breakdown in Kepong reached Maluri",
+      "Nordin said disruption at the Taman Beringin transfer station in Kepong had led to temporary use of the site for waste in transit earlier this year. That helps explain activity in 2026. Residents date their complaints back more than a decade."
+     ],
+     [
+      "The way back in",
+      "In November, SWCorp’s running count of illegal dumps closed across KL reached 188. For Casa Ria, one detail matters more than the tally. Who controls the entrance when the patrol moves on? After two failed closures, a fresh pile of rubble under the tower would tell residents more than a photograph of an empty site."
+     ]
     ],
-    "headline": "Maluri’s dump is gone. Twice before, it came back.",
-    "description": "After a decade of complaints from Casa Ria, the federal waste agency has named the team that will patrol the ground behind the flats.",
-    "focus": [
-      "Neighbourhood dispute",
-      "Online outcry",
-      "Kuala Lumpur archive"
+    "sources": [
+     "https://www.thestar.com.my/metro/metro-news/2026/12/10/taman-maluri-residents-want-dumpsite-closed",
+     "https://www.thestar.com.my/metro/metro-news/2026/12/18/188-illegal-dumpsites-closed-in-kuala-lumpur"
     ],
-    "order": [
-      0,
-      1,
-      2,
-      3
+    "date": "2026-12-26",
+    "context": [
+     "The December turnaround",
+     [
+      "10 Dec",
+      "StarMetro reports lorries at the site"
+     ],
+     [
+      "17 Dec",
+      "SWCorp confirms clearance at Casa Ria"
+     ],
+     [
+      "2",
+      "Earlier attempts to seal the site, according to management"
+     ]
+    ],
+    "evidence": [
+     "StarMetro · 10 December. Catherine Loh and other residents describe the waste behind Casa Ria.",
+     "StarMetro · 18 December. SWCorp confirms clearance and explains the monitoring plan."
     ]
-  },
-  "selangor": {
-    "publication": "Selangor Neighbourhood Post",
-    "label": "Housing delays & local affairs",
-    "articles": [
-      {
-        "slug": "shah-alam-u5",
-        "category": "Abandoned twice",
-        "title": "Shah Alam’s 298 flats are built. Who will pay for the road?",
-        "deck": "The developer says it settled two bills on 3 December. The housing board has since confirmed one of those payments and identified the work that still stands between buyers and their keys.",
-        "sections": [
-          [
-            "",
-            "Rena Kumari was 27 when she signed for a RM42,000 flat in Shah Alam. At 53, having paid 90% of the price, she told StarMetro she still did not know which flat she would get. Out on Jalan Pluto U5/138, one part of the delay is visible from the street."
-          ],
-          [
-            "Where the council draws the line",
-            "Shah Alam City Council said the end-of-2025 report of completed flats excluded the main access road. The developer remains responsible for that unpaved stretch. The council says it can take over public facilities only after the project secures its Certificate of Completion and Compliance, or CCC."
-          ],
-          [
-            "",
-            "The Selangor assembly’s written answer to question 154 in July 2024 already listed this site as awaiting its architect’s certificate. Buyers had signed as early as 2000. The project was declared abandoned in 2002, taken over by ECL Management in 2009 and declared abandoned again in 2022."
-          ],
-          [
-            "One bill cleared, one road still to fund",
-            "ECL director R. Thamayanthi told StarMetro the company paid the drainage bill and Indah Water contributions on 3 December. On 16 December, Selangor Housing and Property Board architect Nik Rahimi Nik Roslan confirmed the drainage payment. He said the developer still lacked the money to meet the council’s road specifications."
-          ],
-          [
-            "",
-            "Nik Rahimi said financing needed to go before the Selangor Economic Action Council. He left open who would foot the bill. The federal Local Government Department lists 21 supporting forms for certification, eight requiring confirmation from technical agencies. ECL said it had completed several. The public accounts do not say how many remain."
-          ],
-          [
-            "The cost of another wet season",
-            "More than 50 buyers submitted a memorandum on 23 November. In December, Menteri Besar Amirudin Shari referred the case to state executive councillor Borhan Aman Shah. No handover date came with the referral."
-          ],
-          [
-            "",
-            "For Sarah Mohammad, who paid RM93,000 in 2021, the cost mounts with each flood in her rented Kampung Melayu Subang home. She told StarMetro water enters four or five times a year, damaging furniture and her children’s schoolbooks. Her estimate for the losses comes to RM1,500 a year. For Sarah, the most useful date ECL could give now is the day a funded road crew will start work."
-          ]
-        ],
-        "sources": [
-          "https://www.thestar.com.my/metro/metro-news/2026/12/15/quarter-century-on-and-still-keyless-in-shah-alam",
-          "https://www.thestar.com.my/metro/metro-news/2026/12/18/mb-abandoned-housing-project-referred-to-state-exco",
-          "https://dewan.selangor.gov.my/question/projek-terbengkalai-28/",
-          "https://mediaselangor.com/en/2026/12/413111",
-          "https://jkt.kpkt.gov.my/mengenai-jkt/soalan-lazim/soalan-lazim-kawalan-pemajuan"
-        ],
-        "date": "2026-12-26",
-        "photo": 0,
-        "evidence": [
-          "StarMetro · 15 December. Buyers’ experiences and the respective accounts of the council and developer.",
-          "The Star · 18 December. Referral to the state executive councillor.",
-          "Selangor Legislative Assembly · July 2024, question 154. Project status in the indexed written answer. The page did not open directly during our check.",
-          "Media Selangor · 16 December. The housing board identifies the remaining road works and financing issue.",
-          "Local Government Department · Documents supporting a completion certificate, including the eight technical confirmations."
-        ]
-      },
-      {
-        "slug": "klang-floods",
-        "category": "Year in review",
-        "title": "Klang has RM36 million for drainage. Is your way home on the list?",
-        "deck": "The city named 18 flood-prone places and announced 29 projects. Try matching the two lists at the Bukit Raja exit.",
-        "sections": [
-          [
-            "",
-            "Take the NKVE exit at Bukit Raja, head into Klang from Setia Alam or follow Jalan Meru towards Klang Market. All three approaches appear on the city council’s December list of flood-prone places. None is named in the examples of drainage upgrades in the same announcement."
-          ],
-          [
-            "Where the money goes",
-            "Klang Royal City Council says it expects to complete 29 projects worth RM36 million by mid-2027. On Jalan Yusuf Shahbudin 2 in Taman Sentosa, residents can point to a named upgrade. So can those near Jalan Pendamar in Pandamaran and Jalan Sungai Rasau 27 and 36."
-          ],
-          [
-            "",
-            "The council gave examples, leaving open which of the 29 projects could help drivers at Bukit Raja. A drain some distance away may carry water from the exit. The missing detail is where that water goes."
-          ],
-          [
-            "What happens at high tide",
-            "Mayor Abd Hamid Hussain explained that when a downpour meets a high tide, water drains more slowly to sea. Engineers were assessing pumps and structures to control flows near rivers and the coast. The city also told developers to maintain temporary ponds and silt traps at construction sites."
-          ],
-          [
-            "",
-            "The city’s six-year target through 2030 covers flood measures at half its hotspots. That percentage counts places receiving work. It makes no prediction about how often the road will close."
-          ],
-          [
-            "",
-            "For a household relying on Jalan Meru, a precise question for the council’s engineering department is whether any of the 29 projects serves the outlet draining the stretch towards the market. The answer matters even to someone living on the tenth floor."
-          ]
-        ],
-        "sources": [
-          "https://www.thestar.com.my/metro/metro-news/2026/12/23/flood-woes-plague-klang",
-          "https://www.mbdk.gov.my/en/news/29-flood-mitigation-projects-in-klang-worth-rm36-million-set-for-completion-by-mid-2027"
-        ],
-        "date": "2026-12-26",
-        "photo": 1,
-        "evidence": [
-          "StarMetro · 23 December. Routes that flood and the mayor’s explanation of the tide.",
-          "Klang Royal City Council · The 29 drainage projects, named examples and expected completion."
-        ]
-      }
+   },
+   {
+    "slug": "hicks-flats-video",
+    "category": "Online outcry",
+    "title": "Who cleans Hicks Flats after City Hall’s crew leaves?",
+    "deck": "A viral video brought the mayor to Bukit Bintang. Two July enforcement visits followed, and only one dealt with the rubbish.",
+    "sections": [
+     [
+      "",
+      "On 3 July, Kuala Lumpur City Hall sent a crew to clear up Hicks Flats. Its officers had a blunt explanation for why the city was doing the job again. The block’s joint management body, responsible for keeping the common areas clean, had failed to follow a clean-up order."
+     ],
+     [
+      "A repeat visit in three days",
+      "Footage of conditions inside the Bukit Bintang flats spread on YouTube. The mayor visited on 30 June. As Malay Mail reported, the city had already intervened in clean-ups here before. It also asked the Commissioner of Buildings to arrange a special meeting over management of the property."
+     ],
+     [
+      "",
+      "Three days after the mayor’s visit, inspectors went back to the flats. Officers issued a nuisance notice requiring immediate action and two compounds. City Hall cited the risk to public health when it explained why it had stepped in to do the work."
+     ],
+     [
+      "Why officers came back on 16 July",
+      "There was another enforcement operation at the same address on Jalan Changkat Bukit Bintang less than two weeks later. Kosmo reported that officers were pursuing unpaid city assessment tax across 15 accounts. Those accounts tell us nothing about how much residents had paid towards the building’s own cleaning bill."
+     ],
+     [
+      "The first shift after City Hall left",
+      "City Hall promised to monitor the block. For owners paying maintenance fees, the July clean-up raises a more immediate question. Who cleaned the common areas on 4 July? The management body’s duty roster and signed cleaning log for the following week would show whether routine service resumed."
+     ]
     ],
-    "headline": "298 flats and one unfinished road",
-    "description": "The drainage bill at Jalan Pluto has been paid. Selangor’s housing board says financing for the road is still holding up the certificate buyers in Shah Alam need.",
-    "focus": [
-      "Abandoned twice",
-      "Year in review",
-      "Selangor archive"
+    "sources": [
+     "https://www.malaymail.com/amp/news/malaysia/2026/07/02/dbkl-orders-immediate-clean-up-after-viral-video-reignites-scrutiny-of-hicks-flats-in-bukit-bintang/226079",
+     "https://www.dbkl.gov.my/en/news-events/dbkl-ambil-tindakan-penguatkuasaan-susulan-pemeriksaan-di-hicks-bukit-bintang",
+     "https://www.kosmo.com.my/2026/07/17/dbkl-sita-15-akaun-cukai-taksiran-tertunggak/"
     ],
-    "order": [
-      0,
-      1,
-      2,
-      3
+    "date": "2026-12-26",
+    "photo": 0,
+    "evidence": [
+     "Malay Mail · 2 July. The mayor’s visit and earlier interventions at Hicks Flats.",
+     "Kuala Lumpur City Hall · Inspection findings and the clean-up order.",
+     "Kosmo · 17 July. The separate enforcement action over assessment tax."
     ]
-  },
-  "johor": {
-    "publication": "Johor Property Dispatch",
-    "label": "Development & accountability",
-    "articles": [
-      {
-        "slug": "kulai-permata-impian",
-        "category": "Abandoned development",
-        "title": "The Kulai flats were due in 2004. Who kept the receipts?",
-        "deck": "By 2015, buyers were asking what had happened to a refund agreed three years earlier. The developer’s winding-up has brought a new round of questions.",
-        "sections": [
-          [
-            "",
-            "At noon on 29 November, the place 194 buyers were asked to bring their records was a car park at Taman Permata Impian, outside the Block B management office. For someone who bought at launch in 2002, the hunt for receipts could stretch back 24 years."
-          ],
-          [
-            "The refund that came up in 2012",
-            "The flats, marketed at RM49,800 according to Kulai MP Teo Nie Ching, were due in 2004. The National Housing Department recorded a complaint on 17 February 2012. An April 2015 report in Oriental Daily shows how early buyers were already pursuing a way out."
-          ],
-          [
-            "",
-            "Teo cited meeting records saying the developer had agreed in 2012 to refund phase two buyers. In 2015 she was still pressing for payment. By November 2026, RTM reported that some purchasers continued to service loans on homes they could not occupy."
-          ],
-          [
-            "Three sums to untangle",
-            "A refund to a purchaser was only one issue. Teo told RTM that the developer had failed to pay a sum offered by Affin Bank to settle outstanding loans. Separately, Bernama reported a promise of RM500 a month in compensation to about 86 buyers. A record of receiving compensation would still leave the bank balance to be checked."
-          ],
-          [
-            "",
-            "In August the Johor Bahru High Court ordered the developer wound up. After talks in Putrajaya on 16 November, the liquidator sought sale agreements, loan records and evidence of instalments from cash buyers. Those documents could establish how much each household paid and what it still owed."
-          ],
-          [
-            "Two balances for every buyer",
-            "A receipt can prove money went out in 2002. It cannot tell a buyer what the liquidator has accepted as a claim today, or what the bank still expects to collect. The November notices gave no payout figure or date. For a family still paying instalments, a refund announcement would answer only half the question."
-          ]
-        ],
-        "sources": [
-          "https://www.bernama.com/en/region/news.php?id=2637506",
-          "https://www.thestar.com.my/metro/metro-news/2026/11/28/buyers-of-abandoned-kulai-project-urged-to-meet-liquidator-tomorrow",
-          "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/parlimen-kulai-cari-penyelesaian-rumah-terbengkalai-di-taman-permata-impian/",
-          "https://www.orientaldaily.com.my/news/society/2015/04/12/78455",
-          "https://www.orientaldaily.com.my/news/south/2026/11/21/864723"
-        ],
-        "date": "2026-12-26",
-        "context": [
-          "What buyers were asked to reconstruct",
-          [
-            "2002",
-            "Launch at RM49,800, according to the Kulai MP"
-          ],
-          [
-            "2004",
-            "Expected completion"
-          ],
-          [
-            "2012",
-            "Refund decision cited by the MP in 2015"
-          ],
-          [
-            "Aug 2026",
-            "Court orders the developer wound up"
-          ]
-        ],
-        "evidence": [
-          "Bernama · Buyer compensation and the liquidator’s request.",
-          "StarMetro · 28 November. Meeting point and records requested from buyers.",
-          "RTM · Parliamentary account of the loans and the talks in Putrajaya.",
-          "Oriental Daily · April 2015. The MP’s account of the earlier refund agreement, in Chinese.",
-          "Oriental Daily · November 2026. The winding-up and follow-up arrangements, in Chinese."
-        ]
-      },
-      {
-        "slug": "simpang-renggam-certificates",
-        "category": "From the archive · 2025",
-        "title": "A decade to finish the homes, months to qualify for one in Layang-Layang",
-        "deck": "A family sharing a home with grandparents and a 25-year-old who applied just months earlier reached the same ceremony in Layang-Layang by very different routes.",
-        "sections": [
-          [
-            "",
-            "Izzat Syahir Mohd Romli had been living with his wife, two children and his parents. For the 37-year-old, a house at Taman Permata Layang meant his family of four could finally have space of their own, he told Media Digital Johor."
-          ],
-          [
-            "",
-            "Another recipient, Siti Maisarah Ramlan, was 25. She told the state news service she had applied early in 2025. By 31 May she was among those celebrating approval. Put those dates alongside the long delays at the site and an important distinction emerges. A project can take years to finish while a particular family waits only months."
-          ],
-          [
-            "A detached house of 731 square feet",
-            "RTM reported 47 affordable houses with prices starting at RM42,000. Johor’s housing portal describes the Category A design as a detached, single-storey home with 731 square feet of floor space. The Southeast Johor Development Authority, KEJORA, said the project aimed in part to give flood-affected families from Kampung Paya a safer place to live."
-          ],
-          [
-            "Why three different counts appeared",
-            "KEJORA counted 125 detached homes across the whole development, plus seven shops. The figure of 47 covered the affordable homes in RTM’s account. Media Digital Johor counted 41 homeownership eligibility certificates handed to recipients on 31 May."
-          ],
-          [
-            "",
-            "There was also a separate certificate for the development itself. KEJORA said it secured completion certification in May 2025. One document covered the buildings, the other the buyers. Neither tells us when Izzat’s family moved in. And subtracting 41 certificates from 47 homes cannot tell an applicant how many houses were still available."
-          ]
-        ],
-        "sources": [
-          "https://www.freemalaysiatoday.com/category/nation/2025/06/01/decade-long-wait-ends-for-abandoned-johor-house-buyers",
-          "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/perumahan-terbengkalai-lebih-10-tahun-berjaya-diselesaikan/",
-          "https://www.kejora.gov.my/taman-permata-layang-realisasi-impian-rumah-pertama-mampu-milik-untuk-masyarakat-luar-bandar/",
-          "https://mediadigitaljohor.gov.my/kerajaan-johor-realisasi-impian-miliki-rumah-sendiri/",
-          "https://pkpj.johor.gov.my/hartanah/view?categoryId=2&id=4159"
-        ],
-        "date": "2026-12-26",
-        "context": [
-          "What each figure counts",
-          [
-            "125",
-            "Detached homes across the development"
-          ],
-          [
-            "47",
-            "Affordable houses reported by RTM"
-          ],
-          [
-            "41",
-            "Eligibility certificates presented on 31 May 2025"
-          ]
-        ],
-        "evidence": [
-          "Free Malaysia Today · How long the project stalled.",
-          "RTM · The 47 affordable homes and advertised starting price.",
-          "KEJORA · The wider development, flood relocation and completion certificate.",
-          "Media Digital Johor · Izzat’s and Siti Maisarah’s accounts at the ceremony.",
-          "Johor housing portal · Floor area and design of the Category A house."
-        ]
-      }
+   }
+  ],
+  "headline": "Can you make the school pickup from Putrajaya Sentral?",
+  "description": "The P108 timetable and an older route leaflet disagree by 10 minutes. For a parent with 15 minutes to spare, that matters more than the fare.",
+  "focus": [
+   "Neighbourhood dispute",
+   "Online outcry",
+   "Kuala Lumpur archive"
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "selangor": {
+  "publication": "Selangor Neighbourhood Post",
+  "label": "Housing delays & local affairs",
+  "articles": [
+   {
+    "slug": "shah-alam-u5",
+    "category": "Abandoned twice",
+    "title": "Shah Alam’s 298 flats are built. Who will pay for the road?",
+    "deck": "The developer says it settled two bills on 3 December. The housing board has since confirmed one of those payments and identified the work that still stands between buyers and their keys.",
+    "sections": [
+     [
+      "",
+      "Rena Kumari was 27 when she signed for a RM42,000 flat in Shah Alam. At 53, having paid 90% of the price, she told StarMetro she still did not know which flat she would get. Out on Jalan Pluto U5/138, one part of the delay is visible from the street."
+     ],
+     [
+      "Where the council draws the line",
+      "Shah Alam City Council said the end-of-2025 report of completed flats excluded the main access road. The developer remains responsible for that unpaved stretch. The council says it can take over public facilities only after the project secures its Certificate of Completion and Compliance, or CCC."
+     ],
+     [
+      "",
+      "The Selangor assembly’s written answer to question 154 in July 2024 already listed this site as awaiting its architect’s certificate. Buyers had signed as early as 2000. The project was declared abandoned in 2002, taken over by ECL Management in 2009 and declared abandoned again in 2022."
+     ],
+     [
+      "One bill cleared, one road still to fund",
+      "ECL director R. Thamayanthi told StarMetro the company paid the drainage bill and Indah Water contributions on 3 December. On 16 December, Selangor Housing and Property Board architect Nik Rahimi Nik Roslan confirmed the drainage payment. He said the developer still lacked the money to meet the council’s road specifications."
+     ],
+     [
+      "",
+      "Nik Rahimi said financing needed to go before the Selangor Economic Action Council. He left open who would foot the bill. The federal Local Government Department lists 21 supporting forms for certification, eight requiring confirmation from technical agencies. ECL said it had completed several. The public accounts do not say how many remain."
+     ],
+     [
+      "The cost of another wet season",
+      "More than 50 buyers submitted a memorandum on 23 November. In December, Menteri Besar Amirudin Shari referred the case to state executive councillor Borhan Aman Shah. No handover date came with the referral."
+     ],
+     [
+      "",
+      "For Sarah Mohammad, who paid RM93,000 in 2021, the cost mounts with each flood in her rented Kampung Melayu Subang home. She told StarMetro water enters four or five times a year, damaging furniture and her children’s schoolbooks. Her estimate for the losses comes to RM1,500 a year. For Sarah, the most useful date ECL could give now is the day a funded road crew will start work."
+     ]
     ],
-    "headline": "Clock off at 8.30pm. How do you get home to Kulai?",
-    "description": "The RTS plans to run until midnight. The last shuttle to Kulai leaves JB Sentral at 8.35pm on January’s timetable. A few late shifts could wipe out the rent saving.",
-    "focus": [
-      "Abandoned development",
-      "From the archive · 2025",
-      "Johor archive"
+    "sources": [
+     "https://www.thestar.com.my/metro/metro-news/2026/12/15/quarter-century-on-and-still-keyless-in-shah-alam",
+     "https://www.thestar.com.my/metro/metro-news/2026/12/18/mb-abandoned-housing-project-referred-to-state-exco",
+     "https://dewan.selangor.gov.my/question/projek-terbengkalai-28/",
+     "https://mediaselangor.com/en/2026/12/413111",
+     "https://jkt.kpkt.gov.my/mengenai-jkt/soalan-lazim/soalan-lazim-kawalan-pemajuan"
     ],
-    "order": [
-      2,
-      0,
-      3,
-      1
-    ],
-    "cover": 1
-  },
-  "penang": {
-    "publication": "The Penang Ledger",
-    "label": "Planning, streets & housing",
-    "articles": [
-      {
-        "slug": "gelugor-lot-642",
-        "category": "Planning dispute",
-        "title": "Why Gelugor’s 3,513 apartments became a debate about 6,363 homes",
-        "deck": "The two figures describe different pieces of the same neighbourhood. Which one belongs in the traffic study depends on who is already on the road.",
-        "sections": [
-          [
-            "",
-            "Residents of Taman Tun Sardon, Taman Brown and Minden Heights share a problem with their neighbours in Bukit Gelugor. A planning application has a boundary. The morning queue on the way out of the neighbourhood can stretch well beyond it."
-          ],
-          [
-            "",
-            "On 13 May, about 30 people took their objections to Penang’s state assembly in Lebuh Light. The proposal for part of Lot 642 included two towers of 61 storeys and two of 45. In June, The Star put the residential component at 3,513 apartments, alongside commercial and office space."
-          ],
-          [
-            "Where the extra 2,850 came from",
-            "Bukit Gelugor MCA chairman Wong Chin Chong wanted planners to look at the combined effect of three developments. He included another 2,850 homes in two nearby projects. That brought his neighbourhood tally to 6,363. The developer of Lot 642 hadn’t suddenly added another pair of towers."
-          ],
-          [
-            "",
-            "There’s a third number in the assembly record. When the federal government handed the lot to Penang in January 2015, it stipulated a minimum of 100 homes for civil servants, state executive councillor Jason H’ng explained. That condition set a floor for one group of occupants. It said nothing about how many trips the roads could take."
-          ],
-          [
-            "The question for the city council",
-            "By the May sitting, Penang Island City Council had held two hearings and was assessing the traffic study. The Public Works Department was considering the road safety audit. The developer’s social impact study was still outstanding."
-          ],
-          [
-            "",
-            "Suppose a neighbouring block was already full when the traffic counter went up. Its drivers would be in the morning count. Add them again as future traffic and the queue looks worse than it is. Leave out an empty block about to fill up and the reverse happens. The two entries to look for in the council’s study are the survey date and occupancy of the neighbouring blocks that week."
-          ]
-        ],
-        "sources": [
-          "https://www.thestar.com.my/news/nation/2026/05/13/gelugor-brought-a-high-rise-objection-to-state-assembly",
-          "https://www.buletinmutiara.com/state-reviewing-mixed-development-proposal-for-lot-642-in-gelugor-says-exco-man/",
-          "https://www.thestar.com.my/news/nation/2026/06/18/study-full-impact-of-gelugor-mega-project-before-proceeding-mca-leader-tells-mbpp",
-          "https://dun.penang.gov.my/index.php/arkib-hansard/1157-arkib-penyata-rasmi/1398-penyata-rasmi-2026/1399-mesyuarat-pertama-penggal-keempat-dun-kelima-belas?download=17123%3A4-penyata-rasmi-13-mei-2026#page=25"
-        ],
-        "date": "2026-12-26",
-        "context": [
-          "Lot 642 at the May sitting",
-          [
-            "Traffic study",
-            "Under evaluation at the city council"
-          ],
-          [
-            "Road safety audit",
-            "Under consideration by the Public Works Department"
-          ],
-          [
-            "Social impact study",
-            "Still awaited from the developer"
-          ]
-        ],
-        "evidence": [
-          "The Star · 13 May. The residents’ objections and proposed tower heights.",
-          "Buletin Mutiara · Status of the impact studies at the May sitting.",
-          "The Star · 18 June. Wong Chin Chong’s calculation for three developments.",
-          "Penang Legislative Assembly · 13 May, page 25. Conditions attached to the 2015 land transfer."
-        ]
-      },
-      {
-        "slug": "kampung-manis",
-        "category": "Resettlement",
-        "title": "Kampung Manis has a 24-month building timetable. When does the clock start?",
-        "deck": "A family in Perai has waited four decades for a permanent home. The October ceremony settled who would get one free, but left a gap in the moving calendar.",
-        "sections": [
-          [
-            "",
-            "Ken Fang’s grandfather had waited 40 years for the housing issue in Kampung Manis to be settled. In November, the 29-year-old sales assistant told The Star that he and his parents would stay in the village until they had to move."
-          ],
-          [
-            "",
-            "For Siti Hajar Abdul Samad, 39, the move involved finding space for her son, her brother and her ailing mother. She expected to leave in early 2027. That was one household’s estimate of when to pack up. Families still needed a date for coming home."
-          ],
-          [
-            "Two prices for 850 square feet",
-            "The village grew up beside a sugar factory. Its redevelopment involves 3.97 acres on parts of three Railway Assets Corporation lots in Bandar Perai. At a ceremony in Chai Leng Park in October, families received documents setting out the arrangements."
-          ],
-          [
-            "",
-            "Penang housing executive councillor S. Sundarajoo said 174 families still living there would receive an 850 sq ft home free. The Star reported a separate offer for 53 others. Property owners with ties to the settlement who no longer lived there permanently could take a similar unit for RM150,000 through rent-to-own."
-          ],
-          [
-            "What the RM700 covers",
-            "The developer’s RM700 monthly contribution is meant to help families rent elsewhere until the new homes are complete. It is separate from the rent-to-own arrangement for the second group."
-          ],
-          [
-            "",
-            "The state put construction at 24 months from approval of the development plans. Counting forward two years from the October ceremony would give families a handover date the announcement never promised."
-          ],
-          [
-            "",
-            "For a household about to sign a tenancy, the two dates worth getting in writing are the first month covered by the rental allowance and the date the plans were approved. A family can be paying rent before the builder’s 24 months have even begun."
-          ]
-        ],
-        "sources": [
-          "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/174-keluarga-di-kampung-manis-terima-rumah-gantian-percuma/",
-          "https://www.kosmo.com.my/2026/10/19/174-keluarga-kampung-manis-lega-dapat-rumah-percuma/",
-          "https://www.buletinmutiara.com/after-70-years-kampung-manis-residents-finally-receive-long-awaited-housing-solution/",
-          "https://www.thestar.com.my/metro/metro-news/2026/11/06/kg-manis-folk-one-step-closer-to-new-houses"
-        ],
-        "date": "2026-12-26",
-        "photo": 1,
-        "evidence": [
-          "RTM · The arrangements for 174 resident households.",
-          "Kosmo · October ceremony and relocation terms.",
-          "Buletin Mutiara · The site, financing arrangements and start of the construction period.",
-          "The Star · 6 November. Ken Fang and Siti Hajar on the prospect of moving."
-        ]
-      }
-    ],
-    "headline": "The last ferry depends on which shore you call home",
-    "description": "Finish work at 11pm in George Town and you have half an hour before the last ferry. Finish in Butterworth and the boat is already due to leave.",
-    "focus": [
-      "Planning dispute",
-      "Resettlement",
-      "Penang archive"
-    ],
-    "order": [
-      2,
-      0,
-      3,
-      1
-    ],
-    "cover": 1
-  },
-  "kedah-perlis": {
-    "publication": "Northern Ground",
-    "label": "Kedah & Perlis • Town and country",
-    "articles": [
-      {
-        "slug": "bukit-malut",
-        "category": "Langkawi housing",
-        "title": "A home below RM200,000 in Bukit Malut. Where does the boat engine go?",
-        "deck": "The case for keeping Langkawi fishing families near the sea comes down to the things they carry home from work.",
-        "sections": [
-          [
-            "",
-            "Nets, oars and a boat engine all need somewhere to go at the end of a fishing trip. In August, those three items turned up in the debate over what sort of homes Kedah should build for Bukit Malut families."
-          ],
-          [
-            "",
-            "Sinar Harian reported that Menteri Besar Muhammad Sanusi Md Nor favoured landed homes by the sea, in part because fishermen need room to store their equipment. Community leader Mohamad Fadzli Abdullah told Utusan Malaysia that most residents fish for a living. He welcomed the prospect of safer housing with basic amenities on nearby fisheries land."
-          ],
-          [
-            "A proposal four years in the making",
-            "In March 2022, Sanusi described a plan for the National Security Council to acquire 24 hectares out of a 77-hectare holding belonging to the Fisheries Development Authority of Malaysia, known as LKIM. The proposal then was for about 1,200 homes."
-          ],
-          [
-            "",
-            "On 10 August 2026 he estimated that Bukit Malut had about 1,300 dwellings, some built over water. He said a state subsidiary could build homes priced below RM200,000 for residents if the council secured the land. Four days later, Utusan reported a proposal for 1,400 homes."
-          ],
-          [
-            "Can everyone fit?",
-            "It’s tempting to subtract the 1,300 existing dwellings and declare 100 homes spare. A dwelling count tells us little about how many families share a roof or which households would qualify. The August figures also leave open whether the 1,400 homes would occupy the same 24 hectares discussed in 2022."
-          ],
-          [
-            "",
-            "The next document that would tell fishing families something useful is a plan of the land actually secured. Trace the route from the boat landing to the front door. That’s the distance someone has to carry the engine."
-          ]
-        ],
-        "sources": [
-          "https://www.sinarharian.com.my/article/791460/edisi/utara/kedah-sedia-bangunkan-penempatan-baharu-di-bukit-malut",
-          "https://bernama.com/bm/news.php?id=2592637",
-          "https://www.utusan.com.my/nasional/2026/08/penduduk-bukit-malut-sedia-pindah-ke-tempat-baharu/",
-          "https://www.sinarharian.com.my/ampArticle/192677",
-          "https://www.sinarharian.com.my/ampArticle/793233"
-        ],
-        "date": "2026-12-26",
-        "photo": 0,
-        "evidence": [
-          "Sinar Harian · Proposed price ceiling and land arrangements.",
-          "Bernama · The state’s conditions for building new homes.",
-          "Utusan Malaysia · Residents’ views and the proposed 1,400 homes.",
-          "Sinar Harian · The 2022 land area and earlier plan for 1,200 homes.",
-          "Sinar Harian · Why the state considered landed houses for fishing families."
-        ]
-      },
-      {
-        "slug": "kangar-kedah-floods",
-        "category": "Flood diary",
-        "title": "Zero evacuation centres, seven families away from home in Kangar",
-        "deck": "For more than 40 hours, a hall at Batu 5 served families from Kampung Telok. A search of the official evacuation centre tally alone would miss their stay.",
-        "sections": [
-          [
-            "",
-            "At 6pm on 27 October, the weather in Kangar was fine. Perlis had yet to open a single temporary evacuation centre. And 16 people from seven families were still sheltering at Dewan Batu 5."
-          ],
-          [
-            "",
-            "All three details came from the same Civil Defence update. The clue was in the Malay name given to the hall’s role that week. It opened as a pusat transit, a transit centre. The zero referred to a different category, pusat pemindahan sementara, usually shortened to PPS."
-          ],
-          [
-            "Forty hours at Batu 5",
-            "The hall opened at 1.50am on 26 October for flood victims from Kampung Telok. By 11am, Perlis Civil Defence director Mohd Izaimi Md Daud reported eight people from three families there. An early afternoon report by Kosmo put the number at 12 from four families."
-          ],
-          [
-            "",
-            "By the following evening the headcount had doubled from the first morning’s eight. Those figures are successive counts at one hall. Adding them together could count the same family more than once."
-          ],
-          [
-            "Across the state line, the record looks different",
-            "On 29 November, Kedah Civil Defence initially reported 20 houses affected in Taman Sang Kancil in Lunas, Kulim. The neighbourhood surau opened as a PPS. By 8pm the next day, 65 people from 21 families were sheltering there."
-          ],
-          [
-            "",
-            "That difference changes how to look up an address. Search for ‘Kampung Telok’ alongside ‘Dewan Batu 5’ and ‘pusat transit’. For Taman Sang Kancil, try the surau and ‘PPS’. Both records document people leaving home. To find out which row of houses took water, you still need a street name and the date of the flood."
-          ]
-        ],
-        "sources": [
-          "https://www.bernama.com/bm/news.php?id=2626489",
-          "https://www.bernama.com/en/crime_courts/news.php?id=2641789",
-          "https://www.astroawani.com/berita-malaysia/dewan-batu-5-dibuka-sebagai-transit-tempatkan-lapan-mangsa-banjir-kilat-di-kangar",
-          "https://www.kosmo.com.my/2026/10/26/12-mangsa-banjir-kilat-perlis-ditempatkan-di-pps/",
-          "https://www.kosmo.com.my/2026/11/29/hujan-lebat-sejak-pukul-3-petang-79-mangsa-dipindah-ke-pps/"
-        ],
-        "date": "2026-12-26",
-        "photo": 1,
-        "evidence": [
-          "Bernama · The Perlis transit centre update.",
-          "Bernama · Follow-up count for displaced families in Kedah.",
-          "Astro Awani · Opening time and the first count at Dewan Batu 5.",
-          "Kosmo · 26 October. Updated count at the Kangar hall.",
-          "Kosmo · 29 November. The initial flood response in Lunas."
-        ]
-      }
-    ],
-    "headline": "Where will the fishing nets go?",
-    "description": "Kedah’s plan for Bukit Malut has grown by 200 homes since 2022. In this corner of Langkawi, a good site also has to work as a place to fish from.",
-    "focus": [
-      "Langkawi housing",
-      "Flood diary",
-      "Kedah & Perlis archive"
-    ],
-    "order": [
-      0,
-      1,
-      2,
-      3
+    "date": "2026-12-26",
+    "photo": 0,
+    "evidence": [
+     "StarMetro · 15 December. Buyers’ experiences and the respective accounts of the council and developer.",
+     "The Star · 18 December. Referral to the state executive councillor.",
+     "Selangor Legislative Assembly · July 2024, question 154. Project status in the indexed written answer. The page did not open directly during our check.",
+     "Media Selangor · 16 December. The housing board identifies the remaining road works and financing issue.",
+     "Local Government Department · Documents supporting a completion certificate, including the eight technical confirmations."
     ]
-  },
-  "perak": {
-    "publication": "Perak Land Journal",
-    "label": "Land, leases & communities",
-    "articles": [
-      {
-        "slug": "sungai-siput-memo",
-        "category": "Land claims",
-        "title": "26 families got titles in Kampung Veerasamy. Their neighbours are still waiting",
-        "deck": "Eight years after a letter to Perak’s menteri besar recorded progress for 26 households, the village was back on the agenda at the Sungai Siput land office.",
-        "sections": [
-          [
-            "",
-            "In July 2018, a letter from the PSM service centre to Perak’s menteri besar recorded that 26 families in Kampung Veerasamy had secured land titles. In July 2026, residents of the same village were still trying to get an answer on applications dating back to 2010, according to campaigners."
-          ],
-          [
-            "",
-            "The gap between neighbours helps explain why about 150 people from seven communities turned up at the Sungai Siput District and Land Office on 22 July. They wanted to know where their individual claims stood."
-          ],
-          [
-            "Beyond the office gate",
-            "In the account published by PSM’s Sosialis, officials initially intended to collect the memorandum at the gate. Residents held out for a meeting. Sixteen representatives eventually sat down with chief assistant district officer Khaizurul Ezwan Baharuddin."
-          ],
-          [
-            "",
-            "The campaigners described four different routes for the seven communities. For Kampung Veerasamy, Kampung Bengali and Kampung Sungai Buloh, the office would recommend titles for the land people already occupied. Jalan Lintang’s case would go through a state housing board project."
-          ],
-          [
-            "",
-            "Residents of Perak Hydro and Pokok Api were asked to apply again for plots under the Rancangan Perkampungan Tersusun scheme, with the office’s backing. For Taman Dovenby Phase 2, where residents complained of dust and vibration from a nearby quarry, a land acquisition proposal would go back to the state through the land and mines director’s office."
-          ],
-          [
-            "Which file should a family chase?",
-            "The account stops at recommendations and applications. It leaves unanswered why some Veerasamy claims took so much longer. A family there can ask when its existing plot recommendation went to the state. A Perak Hydro applicant needs the reference for the new village scheme application. The Sungai Siput office lists 05-598 2055 and pdtss@perak.gov.my for enquiries."
-          ]
-        ],
-        "sources": [
-          "https://www.malaysiakini.com/news/780343",
-          "https://sosialis.net/2026/07/22/penduduk-7-kawasan-di-sungai-siput-perjuangkan-hak-tanah/",
-          "https://partisosialis.org/wp-content/uploads/2018/10/Laporan-terhadap-Isu-Isu-Rakyat-Sungai-Siput-kepada-MB-Perak.pdf",
-          "https://ptg.perak.gov.my/portal/ms/web/sungai-siput/alamat-dan-lokasi"
-        ],
-        "date": "2026-12-26",
-        "photo": 0,
-        "evidence": [
-          "Malaysiakini · The delegation at the Sungai Siput land office.",
-          "Sosialis · The campaigners’ account of what officials said about each settlement.",
-          "PSM service centre · July 2018 letter to the menteri besar, including Kampung Veerasamy.",
-          "Sungai Siput District and Land Office · Public contact details."
-        ]
-      },
-      {
-        "slug": "manjoi-land-leases",
-        "category": "State assembly",
-        "title": "Can a Manjoi owner pay less for a lease renewal, or just pay later?",
-        "deck": "A special fund came up in the state assembly. The help described for low-income owners centred on two different questions. How much is due, and how soon?",
-        "sections": [
-          [
-            "",
-            "When Manjoi assemblyman Mohd Hafez Sabri raised the cost of keeping a family home in Gugusan Manjoi on 26 November, he proposed a special fund. Menteri Besar Saarani Mohamad acknowledged the suggestion. His reply gave residents no funding amount or opening date for applications."
-          ],
-          [
-            "",
-            "For owners in neighbourhoods such as Kampung Manjoi and Kampung Sungai Tapah, the more immediate part of the exchange concerned a document called Notice 5A. It’s the demand for the land premium, the amount an owner is asked to pay after the valuation process."
-          ],
-          [
-            "A smaller bill or more time to pay?",
-            "Saarani said the Valuation and Property Services Department assesses the land at current market value. Owners can appeal for a lower premium, with the state considering cases individually."
-          ],
-          [
-            "",
-            "A low-income owner can also request instalments, backed by a written undertaking to settle the bill within a reasonable period. An instalment arrangement changes the payment timetable. A household seeking a lower total needs a decision on the reduction itself."
-          ],
-          [
-            "Where the 99 years begin",
-            "The existing expiry date matters twice. While the lease is active, the registered owner can seek an extension. Once it has expired, the original owner may apply for a fresh grant. In describing residential terms of up to 99 years, Saarani said the state takes the remaining years into account."
-          ],
-          [
-            "",
-            "That makes a renewal receipt a poor answer to a buyer asking how many years are left. Perak’s e-Tanah portal lets applicants follow the file through e-Semakan using the receipt or application number. If a sale price already includes the benefit of a longer lease, ask to see the approved expiry date and whether the Notice 5A premium has been settled."
-          ]
-        ],
-        "sources": [
-          "https://www.bernama.com/en/region/news.php?id=2639620",
-          "https://www.utusan.com.my/nasional/2026/11/tabung-khas-dicadang-selamatkan-tanah-melayu-di-manjoi/",
-          "https://ptg.perak.gov.my/portal/web/guest/e-tanah-soalan-lazim",
-          "https://ptg.perak.gov.my/portal/web/guest/semakan-permohonan-atas-talian"
-        ],
-        "date": "2026-12-26",
-        "photo": 1,
-        "evidence": [
-          "Bernama · The state’s response on renewal costs.",
-          "Utusan Malaysia · The proposed Manjoi fund in the state assembly.",
-          "Perak Land and Mines Office · e-Tanah questions on the renewal process.",
-          "Perak Land and Mines Office · Checking the status of an application."
-        ]
-      }
+   },
+   {
+    "slug": "klang-floods",
+    "category": "Year in review",
+    "title": "Klang has RM36 million for drainage. Is your way home on the list?",
+    "deck": "The city named 18 flood-prone places and announced 29 projects. Try matching the two lists at the Bukit Raja exit.",
+    "sections": [
+     [
+      "",
+      "Take the NKVE exit at Bukit Raja, head into Klang from Setia Alam or follow Jalan Meru towards Klang Market. All three approaches appear on the city council’s December list of flood-prone places. None is named in the examples of drainage upgrades in the same announcement."
+     ],
+     [
+      "Where the money goes",
+      "Klang Royal City Council says it expects to complete 29 projects worth RM36 million by mid-2027. On Jalan Yusuf Shahbudin 2 in Taman Sentosa, residents can point to a named upgrade. So can those near Jalan Pendamar in Pandamaran and Jalan Sungai Rasau 27 and 36."
+     ],
+     [
+      "",
+      "The council gave examples, leaving open which of the 29 projects could help drivers at Bukit Raja. A drain some distance away may carry water from the exit. The missing detail is where that water goes."
+     ],
+     [
+      "What happens at high tide",
+      "Mayor Abd Hamid Hussain explained that when a downpour meets a high tide, water drains more slowly to sea. Engineers were assessing pumps and structures to control flows near rivers and the coast. The city also told developers to maintain temporary ponds and silt traps at construction sites."
+     ],
+     [
+      "",
+      "The city’s six-year target through 2030 covers flood measures at half its hotspots. That percentage counts places receiving work. It makes no prediction about how often the road will close."
+     ],
+     [
+      "",
+      "For a household relying on Jalan Meru, a precise question for the council’s engineering department is whether any of the 29 projects serves the outlet draining the stretch towards the market. The answer matters even to someone living on the tenth floor."
+     ]
     ],
-    "headline": "One village, two very different waits for a title",
-    "description": "A 2018 letter recorded a breakthrough in Kampung Veerasamy. Eight years later, neighbours still waiting for an answer went to the land office with six other communities.",
-    "focus": [
-      "Land claims",
-      "State assembly",
-      "Perak archive"
+    "sources": [
+     "https://www.thestar.com.my/metro/metro-news/2026/12/23/flood-woes-plague-klang",
+     "https://www.mbdk.gov.my/en/news/29-flood-mitigation-projects-in-klang-worth-rm36-million-set-for-completion-by-mid-2027"
     ],
-    "order": [
-      0,
-      2,
-      1,
-      3
+    "date": "2026-12-26",
+    "photo": 1,
+    "evidence": [
+     "StarMetro · 23 December. Routes that flood and the mayor’s explanation of the tide.",
+     "Klang Royal City Council · The 29 drainage projects, named examples and expected completion."
     ]
-  },
-  "negeri-sembilan-melaka": {
-    "publication": "Southern Town Record",
-    "label": "Melaka & Negeri Sembilan • Public affairs",
-    "articles": [
-      {
-        "slug": "bukit-katil-keys",
-        "category": "Delayed homes",
-        "title": "Bukit Katil buyers were promised keys before Raya. What does the April ceremony prove?",
-        "deck": "PR1MA once aimed to finish 407 flats by the end of 2024. The sales brochure moved that target back a year. The ministry later confirmed the buildings had been certified. When could people move in?",
-        "sections": [
-          [
-            "",
-            "The first date is buried on the second page of a PR1MA site update. Structural work had begun at Block A while crews were already working on the architectural finishes at Block C. PR1MA expected Bukit Katil to be complete in the last three months of 2024."
-          ],
-          [
-            "",
-            "It was already talking about the cost of waiting. The same update earmarked about RM70,000 in delay compensation for ten buyers. The figure applied to that group. The document gives neither the amount paid to any one buyer nor confirmation that the payments went through."
-          ],
-          [
-            "A year slips between two documents",
-            "The sales brochure filed with the National Housing Department gave a later estimate, December 2025. On 23 November that year, the Housing and Local Government Ministry said 32 of its 34 troubled PR1MA projects had been completed and handed over. The remaining two were both in Melaka, at Bukit Katil and Klebang 2. The ministry still expected both to be resolved the following month."
-          ],
-          [
-            "",
-            "By 4 February 2026 the ministry confirmed Bukit Katil had its Certificate of Completion and Compliance. In Parliament, Housing Minister Nga Kor Ming promised buyers their keys before Aidilfitri."
-          ],
-          [
-            "What happened before the photograph?",
-            "On 2 April, PR1MA held a joint ceremony at Klebang 2. By then Nga said the keys had been handed over across the programme. That tells us what the ministry reported in April. It leaves the question of who could collect before Raya open."
-          ],
-          [
-            "",
-            "The date to compare with the minister’s promise is the first collection slot PR1MA offered each household. A buyer could have been offered a date before Raya but chosen to collect the keys afterwards. An invitation and a signed receipt would show the difference. An April photograph cannot."
-          ]
-        ],
-        "sources": [
-          "https://www.pr1ma.my/storage/files/shares/News_Highlights/PR1MA_-_Siaran_Media_Status_Projek_PR1MA_Melaka.pdf",
-          "https://hims.kpkt.gov.my/files/14169/P45/P45-20241219-00014280/IKLAN_BROSUR_01.pdf",
-          "https://www.kpkt.gov.my/kpkt/resources/user_1/media_akhbar/2025/SM_Semua_34_Projek_Sakit_Prima_Seluruh_Negara_Berjaya_Diselesaikan%2C_Tiada_Projek_Menjelang_2026.pdf",
-          "https://www.kpkt.gov.my/kpkt/resources/user_1/media_akhbar/2026/SM_KPKT_Komited_Perkasa_kesejahteraan_Rakyat_Dan_Reformasi_Perkhidmatan_Bandarpdf.pdf",
-          "https://www.thestar.com.my/news/nation/2026/02/04/nga-makes-hari-raya-promise-to-039sick039-project-house-owners-in-bukit-katil",
-          "https://www.pr1ma.my/contents/735",
-          "https://www.edgeprop.my/content/1915756/all-34-sick-pr1ma-projects-completed-over-22000-buyers-received-homes-says-nga"
-        ],
-        "date": "2026-12-26",
-        "context": [
-          "Bukit Katil on paper",
-          [
-            "Q4 2024",
-            "PR1MA’s earlier completion target"
-          ],
-          [
-            "December 2025",
-            "Expected completion in the approved brochure"
-          ],
-          [
-            "4 February 2026",
-            "Ministry confirms certification"
-          ],
-          [
-            "2 April 2026",
-            "Joint event at Klebang 2"
-          ]
-        ],
-        "evidence": [
-          "PR1MA · Melaka site update, page 2. Block progress and the compensation allocation.",
-          "National Housing Department · Approved project brochure, page 1. Unit count and projected completion.",
-          "Housing Ministry · 23 November 2025. The two remaining projects.",
-          "Housing Ministry · 4 February 2026, page 2. Certification status.",
-          "The Star · 4 February. What the minister promised buyers.",
-          "PR1MA · 2 April. Joint key ceremony record.",
-          "Bernama via EdgeProp · Programme handover statement."
-        ]
-      },
-      {
-        "slug": "seremban-land-complaints",
-        "category": "Land dispute",
-        "title": "Seremban offered five families new homes. What happened to the other seven?",
-        "deck": "A letter from 2022 set off a new argument in July 2026. By then the district land office had drawn up proposals for the remaining homes, according to the state’s account. A decision on those proposals is harder to find.",
-        "sections": [
-          [
-            "",
-            "Five offers. Seven cases still awaiting an answer in the July account. No list showing which village each house was in. That last detail matters for anyone who saw Kampung Pasir named when an old letter began circulating again."
-          ],
-          [
-            "",
-            "The complaints concerned alleged occupation of state land across several Seremban villages. On 23 July, Pakatan Harapan communications director Fahmi Fadzil relayed Menteri Besar Aminuddin Harun’s explanation at a press conference. Fahmi said a review had identified 12 houses on state land. His account covered the villages together. It would be wrong to put all 12 in Kampung Pasir or to identify a particular home from the letter."
-          ],
-          [
-            "Where the files parted company",
-            "Fahmi said five households had received offers of affordable housing and relocation was under way. An offer tells us what the state proposed. The number of households that actually moved was not given."
-          ],
-          [
-            "",
-            "For the remaining houses, Fahmi said the district office had prepared recommendations by May for the State Executive Council. He attributed delays in administrative decisions to the June dissolution of the state assembly. Neither Bernama nor RTM recorded a final decision for the seven in their coverage of the briefing."
-          ],
-          [
-            "What to ask for in a follow-up",
-            "Seremban’s land office distinguishes a reply from a resolution. Its public FAQ says it prepares a response within three working days. The time needed to settle a technical complaint depends on the issue."
-          ],
-          [
-            "",
-            "For anyone following the seven cases, a reply saying the file has been received would add little. Ask the district office when the State Executive Council considered the May recommendations and for the reference number of its decision. Neither requires putting a neighbour’s name or photograph back into circulation."
-          ]
-        ],
-        "sources": [
-          "https://www.bernama.com/en/news.php?id=2584973",
-          "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/dakwaan-tiada-tindakan-isu-pencerobohan-tanah-kerajaan-negeri-di-seremban-tidak-benar/",
-          "https://seremban.ns.gov.my/help/soalan-lazim/"
-        ],
-        "date": "2026-12-26",
-        "photo": 1,
-        "context": [
-          "The official account on 23 July",
-          [
-            "12 houses",
-            "Across several villages in Seremban"
-          ],
-          [
-            "5 households",
-            "Affordable housing offered. Completed moves were not counted."
-          ],
-          [
-            "7 other cases",
-            "Recommendations prepared for state consideration. No final outcome in the briefing."
-          ]
-        ],
-        "evidence": [
-          "Bernama · 23 July. Housing offers and the May recommendations, as described by Fahmi Fadzil.",
-          "RTM · Malay-language coverage of the same briefing and the original letter.",
-          "Seremban District and Land Office · Questions 17 and 18 on public complaints. The indexed FAQ was available, but the office’s page did not load during our check."
-        ]
-      }
+   }
+  ],
+  "headline": "298 flats in Shah Alam. The road still stands between families and their keys.",
+  "description": "The drainage bill at Jalan Pluto has been paid. Selangor’s housing board says financing for the road is still holding up the certificate buyers in Shah Alam need.",
+  "focus": [
+   "Abandoned twice",
+   "Year in review",
+   "Selangor archive"
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "johor": {
+  "publication": "Johor Property Dispatch",
+  "label": "Development & accountability",
+  "articles": [
+   {
+    "slug": "kulai-permata-impian",
+    "category": "Abandoned development",
+    "title": "The Kulai flats were due in 2004. Who kept the receipts?",
+    "deck": "By 2015, buyers were asking what had happened to a refund agreed three years earlier. The developer’s winding-up has brought a new round of questions.",
+    "sections": [
+     [
+      "",
+      "At noon on 29 November, the place 194 buyers were asked to bring their records was a car park at Taman Permata Impian, outside the Block B management office. For someone who bought at launch in 2002, the hunt for receipts could stretch back 24 years."
+     ],
+     [
+      "The refund that came up in 2012",
+      "The flats, marketed at RM49,800 according to Kulai MP Teo Nie Ching, were due in 2004. The National Housing Department recorded a complaint on 17 February 2012. An April 2015 report in Oriental Daily shows how early buyers were already pursuing a way out."
+     ],
+     [
+      "",
+      "Teo cited meeting records saying the developer had agreed in 2012 to refund phase two buyers. In 2015 she was still pressing for payment. By November 2026, RTM reported that some purchasers continued to service loans on homes they could not occupy."
+     ],
+     [
+      "Three sums to untangle",
+      "A refund to a purchaser was only one issue. Teo told RTM that the developer had failed to pay a sum offered by Affin Bank to settle outstanding loans. Separately, Bernama reported a promise of RM500 a month in compensation to about 86 buyers. A record of receiving compensation would still leave the bank balance to be checked."
+     ],
+     [
+      "",
+      "In August the Johor Bahru High Court ordered the developer wound up. After talks in Putrajaya on 16 November, the liquidator sought sale agreements, loan records and evidence of instalments from cash buyers. Those documents could establish how much each household paid and what it still owed."
+     ],
+     [
+      "Two balances for every buyer",
+      "A receipt can prove money went out in 2002. It cannot tell a buyer what the liquidator has accepted as a claim today, or what the bank still expects to collect. The November notices gave no payout figure or date. For a family still paying instalments, a refund announcement would answer only half the question."
+     ]
     ],
-    "headline": "Two Klebangs, one photo of the keys",
-    "description": "A mother of two once checked the stalled flats almost daily. The April ceremony in Klebang celebrated a different development. Here’s how to tell them apart.",
-    "focus": [
-      "Housing recovery",
-      "Government response",
-      "N. Sembilan & Melaka archive"
+    "sources": [
+     "https://www.bernama.com/en/region/news.php?id=2637506",
+     "https://www.thestar.com.my/metro/metro-news/2026/11/28/buyers-of-abandoned-kulai-project-urged-to-meet-liquidator-tomorrow",
+     "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/parlimen-kulai-cari-penyelesaian-rumah-terbengkalai-di-taman-permata-impian/",
+     "https://www.orientaldaily.com.my/news/society/2015/04/12/78455",
+     "https://www.orientaldaily.com.my/news/south/2026/11/21/864723"
     ],
-    "order": [
-      3,
-      2,
-      0,
-      1
+    "date": "2026-12-26",
+    "context": [
+     "What buyers were asked to reconstruct",
+     [
+      "2002",
+      "Launch at RM49,800, according to the Kulai MP"
+     ],
+     [
+      "2004",
+      "Expected completion"
+     ],
+     [
+      "2012",
+      "Refund decision cited by the MP in 2015"
+     ],
+     [
+      "Aug 2026",
+      "Court orders the developer wound up"
+     ]
     ],
-    "cover": 0
-  },
-  "east-coast": {
-    "publication": "East Coast Current",
-    "label": "Coastal homes & public works",
-    "articles": [
-      {
-        "slug": "pantai-sabak",
-        "category": "Coastal erosion",
-        "title": "A land grant for a home under the sea in Pantai Sabak",
-        "deck": "Azammanan Ahmad could still show a reporter the grant for his old home. To find the neighbourhood itself, he pointed out to sea.",
-        "sections": [
-          [
-            "",
-            "From the rock embankment in Kampung Pantai Sabak, the former village head put the distance to the old residential area at nearly 500 metres. He told Sinar in June 2025 that 107 homes had been destroyed in the five years beginning in 1988. Those are his recollections of the coast where he grew up."
-          ],
-          [
-            "",
-            "Ramli Yusof counts the loss in homes of his own. The sea had taken three. On 23 November 2026, he told Bernama he was living in his fourth. The day before, water in front of the house had reached his knees."
-          ],
-          [
-            "Why the school and the mosque matter",
-            "Firefighters checking the area on 22 November had recorded water up to half a metre deep in some locations. Their list included the area around SK Sabak and the old village mosque. The Pengkalan Chepa station chief described water pooling and inadequate drainage before the evening high tide."
-          ],
-          [
-            "",
-            "That sequence matters for someone looking at a house behind the embankment. A wall facing the sea and a drain carrying water out of a lane do different jobs. Asking how far the waves came misses the question of how long water sat on the way to school."
-          ],
-          [
-            "Where the families went",
-            "Azammanan identified resettlement areas at Pulau Gajah, Baruh Masin and Kampung Tok Guru. He put the number of families still awaiting resettlement at 26 in 2024. That is a historical count. The November 2026 interviews did not establish how many were still waiting."
-          ],
-          [
-            "",
-            "Fisherman Mohd Othman Isa explained the choice facing his own household. The catch changes from day to day. A landlord would expect rent every month. Even if a move inland puts the front door out of reach of the waves, it adds a fixed bill to an income that can fall with the weather."
-          ]
-        ],
-        "sources": [
-          "https://www.sinardaily.my/article/727755/focus/national/true",
-          "https://www.bernama.com/bm/news.php?id=2637880",
-          "https://www.bernama.com/en/general/news.php?id=2638267"
-        ],
-        "date": "2026-12-26",
-        "context": [
-          "Three views of one coastline",
-          [
-            "1988 onwards",
-            "Five years in which the former village head recalls losing 107 homes."
-          ],
-          [
-            "22 November 2026",
-            "Fire crews find flooding around Sabak before the evening high tide."
-          ],
-          [
-            "23 November",
-            "Ramli Yusof recounts three previous homes lost to the sea."
-          ]
-        ],
-        "evidence": [
-          "Sinar Daily · 5 June 2025. Azammanan Ahmad’s land grant, recollections and resettlement figures.",
-          "Bernama · 22 November 2026. Fire service observations and named locations, in Malay.",
-          "Bernama · 23 November 2026. Interviews with Ramli Yusof and Mohd Othman Isa."
-        ]
-      },
-      {
-        "slug": "kelantan-ecrl-quarters",
-        "category": "Rail & land",
-        "title": "A rail line through the site of Tunjong’s planned police quarters",
-        "deck": "Kelantan’s new police headquarters already had a contractor. Then the proposed rail link to Rantau Panjang cut across the land set aside for officers’ homes.",
-        "sections": [
-          [
-            "",
-            "The Kelantan police headquarters was due to move from a building dating to 1980 to a site of more than eight hectares in Tunjong. According to Home Minister Saifuddin Nasution Ismail, the contractor had been chosen. The issue on his 17 December site visit was how much of the land the proposed rail extension would need."
-          ],
-          [
-            "Where the two projects meet",
-            "The proposed route crosses part of the ground earmarked for officers’ homes. Saifuddin said the headquarters project would proceed. The minister gave no measurement for the strip the railway would need."
-          ],
-          [
-            "",
-            "Saifuddin said he had raised the issue with Kelantan Menteri Besar Mohd Nassuruddin Daud on 12 December. The state offered to help secure nearby replacement land. The Home Ministry, rail project team and Public Works Department were to work through the adjustments. The account of the site visit gave no replacement lot number or count of homes to be moved."
-          ],
-          [
-            "What the rail budget actually buys",
-            "On 3 November the Finance Ministry described more than RM200 million for preliminary work on the proposed Kota Bharu to Rantau Panjang extension. It listed surveys, soil investigations, design, an environmental assessment, preparation of the railway scheme and site work. A separate RM30 million allocation was for a bus terminal at Kota Bharu station."
-          ],
-          [
-            "",
-            "Neither sum gives the cost of replacing the quarters. For a family planning around a shift at headquarters, the useful detail on the next drawing will be the position of the staff entrance relative to the new homes and the crossing. A nearby plot on the opposite side of the tracks can still mean a longer trip."
-          ]
-        ],
-        "sources": [
-          "https://www.mof.gov.my/portal/ms/berita/siaran-media/kerajaan-madani-perkukuh-masa-depan-kelantan-melalui-pembangunan-infrastruktur-pengangkutan",
-          "https://www.bernama.com/en/news.php?id=2649299",
-          "https://www.sinarharian.com.my/ampArticle/809080"
-        ],
-        "date": "2026-12-26",
-        "context": [
-          "The Tunjong site",
-          [
-            "Over 8 hectares",
-            "Size of the proposed police complex site. The affected strip was not quantified."
-          ],
-          [
-            "Over RM400 million",
-            "Estimated cost of the headquarters project."
-          ],
-          [
-            "17 December 2026",
-            "The Home Minister confirms the plan for the quarters needs revision."
-          ]
-        ],
-        "evidence": [
-          "Finance Ministry · 3 November. Early rail work and bus terminal allocations.",
-          "Bernama · 17 December. State cooperation and the proposed realignment.",
-          "Sinar Harian · 17 December. Site size, contractor and design status, in Malay."
-        ]
-      }
-    ],
-    "headline": "The homes beyond the seawall",
-    "description": "A former village head remembers 107 homes lost in five years. At Pantai Sabak, families are still weighing the cost of staying against the rent they would pay inland.",
-    "focus": [
-      "Coastal erosion",
-      "Rail & land",
-      "East Coast archive"
-    ],
-    "order": [
-      0,
-      1,
-      2,
-      3
+    "evidence": [
+     "Bernama · Buyer compensation and the liquidator’s request.",
+     "StarMetro · 28 November. Meeting point and records requested from buyers.",
+     "RTM · Parliamentary account of the loans and the talks in Putrajaya.",
+     "Oriental Daily · April 2015. The MP’s account of the earlier refund agreement, in Chinese.",
+     "Oriental Daily · November 2026. The winding-up and follow-up arrangements, in Chinese."
     ]
-  },
-  "sabah-labuan": {
-    "publication": "Sabah & Labuan Signal",
-    "label": "Utilities & community voices",
-    "articles": [
-      {
-        "slug": "putatan-tanker-bill",
-        "category": "Residents speak out",
-        "title": "Kingfisher Putatan got a water promise. Who picked up the RM120,000 bill?",
-        "deck": "In July, the Sabah Water Department agreed to make up any shortfall by tanker. A month later, residents were disputing the cost of the tankers that came before.",
-        "sections": [
-          [
-            "",
-            "For 55 days in April and May, families at Kingfisher Putatan condominium went without their usual supply. Some bought bottled water to cook and clean. What rankled was the source of the private tanker deliveries. Residents said the water came from the same department that usually supplied their taps."
-          ],
-          [
-            "",
-            "The developer and management arranged the deliveries. By 23 July, when Sabah Media reported a meeting between residents, management and the Sabah Water Department (JANS), the complex had already run up more than RM120,000 in costs."
-          ],
-          [
-            "What JANS agreed to supply",
-            "Putatan MP Shahelmey Yahya said JANS had committed to supplying the condominium with 180,000 to 200,000 litres a day. If the pipes delivered too little, the department would send tankers to close the gap. Kota Kinabalu district engineer Douglas Gumbilai represented JANS at the talks."
-          ],
-          [
-            "",
-            "That gives residents a way to check the agreement. Over seven days the promised volume adds up to 1.26 million to 1.4 million litres. Even a week that hits the target could hide a dry Tuesday. Daily readings at the building’s inlet, paired with the volume and arrival time of each tanker, would show when the department made up a shortfall."
-          ],
-          [
-            "Why residents challenged the earlier charge",
-            "On 17 August, Malay Mail reported that residents objected to paying an extra RM7.50 per 1,000 litres after the normal RM1.30 tariff had been deducted. The surcharge alone came to nearly six times the usual water price."
-          ],
-          [
-            "",
-            "The July agreement covered future deliveries. The reports leave two questions open for management to answer from the accounts. How much of the private tanker bill was ultimately passed on to owners? Did anyone reimburse the complex?"
-          ]
-        ],
-        "sources": [
-          "https://sabahmedia.com/2026/07/23/jans-pihak-pengurusan-kondominum-kingfisher-putatan-capai-kata-sepakat-menangani-isu-air/",
-          "https://www.malaymail.com/amp/news/malaysia/2026/08/17/no-water-for-nearly-two-months-then-a-rm120000-bill-putatan-condo-dwellers-ask-why-pay-for-water-sabah-water-utility-was-already-treating/231648",
-          "https://www.dailyexpress.com.my/news/286752/refusal-to-pay-rm120k-water-bill/"
-        ],
-        "date": "2026-12-26",
-        "context": [
-          "For every 1,000 litres",
-          [
-            "RM1.30",
-            "Standard tariff in the August report"
-          ],
-          [
-            "RM7.50",
-            "Reported additional charge after the tariff deduction"
-          ],
-          [
-            "5.8 times",
-            "The extra charge compared with the standard tariff"
-          ]
-        ],
-        "evidence": [
-          "Sabah Media · 23 July. The daily supply commitment and tanker arrangements.",
-          "Malay Mail · 17 August. Residents’ account of the disruption and charges.",
-          "Daily Express · The dispute over payment for private deliveries."
-        ]
-      },
-      {
-        "slug": "sandakan-pressure",
-        "category": "Water supply",
-        "title": "Two leak notices, 69 hours apart, at the same Sandakan junction",
-        "deck": "A pair of water department notices put Bandar Rickoh on the repair schedule twice between Friday afternoon and Monday lunchtime. Across Sandakan, families on higher ground have a different measure of recovery. Can they refill their tanks?",
-        "sections": [
-          [
-            "",
-            "At 4.30pm on Friday, 30 October, the Sabah Water Department (JANS) scheduled emergency repairs at the entrance to Bandar Rickoh. At 1.30pm the following Monday, 2 November, the same junction appeared in another notice. Both described a leak in a 150mm distribution pipe."
-          ],
-          [
-            "",
-            "The start times are 69 hours apart. Neither notice gives a finish time. The public record leaves room for two very different weekends in Bandar Rickoh. Did homes get water back between the repairs? And did the second crew return to the same stretch of pipe?"
-          ],
-          [
-            "When the tank sits uphill",
-            "Six weeks later, on 15 December, Liberal Democratic Party vice-president Chong Thien Ming described a wider problem in Sandakan. Residents on higher ground reported that pressure was too weak to refill storage tanks. Chong estimated a full 400-gallon tank could last a household three to four days."
-          ],
-          [
-            "",
-            "There is no established link between those complaints and the Rickoh repairs. What the repair notices lack, though, is precisely the information an uphill household needs. When did pressure recover at the higher end of the supply area?"
-          ],
-          [
-            "The darkest bottle in the photograph",
-            "Tanjung Papat assemblyman Alex Thien Ching Qiang also called for an investigation into discoloured water. In the photograph published by Daily Express on 16 December, the first bottle held water flushed out of a filter after four days. The other two held incoming water collected before filtration."
-          ],
-          [
-            "",
-            "The filter had time to collect material. Only the incoming samples show what reached the home at collection time. When reporting discolouration to JANS Careline, residents can give the street, time and sampling point, then ask for the test result for that supply area. Colour alone cannot identify what was in the water."
-          ]
-        ],
-        "sources": [
-          "https://water.sabah.gov.my/ms/node/31080",
-          "https://water.sabah.gov.my/ms/node/31138",
-          "https://borneonews.net/2026/12/15/chong-urges-jans-to-address-sandakan-water-issues/",
-          "https://www.dailyexpress.com.my/news/293327/sandakan-s-water-crisis-persists-amid-inadequate-supply-poor-quality/",
-          "https://water.sabah.gov.my/form/incident-reporting"
-        ],
-        "date": "2026-12-26",
-        "photo": 0,
-        "evidence": [
-          "Sabah Water Department · 30 October. Emergency repairs at Bandar Rickoh.",
-          "Sabah Water Department · 2 November. The second notice for the junction.",
-          "BorneoNews · 15 December. Chong’s account of low pressure, from the indexed report. The original page was slow to respond.",
-          "Daily Express · 16 December. How the three water samples were collected.",
-          "Sabah Water Department · Incident reporting form."
-        ]
-      }
+   },
+   {
+    "slug": "simpang-renggam-certificates",
+    "category": "From the archive · 2025",
+    "title": "A decade to finish the homes, months to qualify for one in Layang-Layang",
+    "deck": "A family sharing a home with grandparents and a 25-year-old who applied just months earlier reached the same ceremony in Layang-Layang by very different routes.",
+    "sections": [
+     [
+      "",
+      "Izzat Syahir Mohd Romli had been living with his wife, two children and his parents. For the 37-year-old, a house at Taman Permata Layang meant his family of four could finally have space of their own, he told Media Digital Johor."
+     ],
+     [
+      "",
+      "Another recipient, Siti Maisarah Ramlan, was 25. She told the state news service she had applied early in 2025. By 31 May she was among those celebrating approval. Put those dates alongside the long delays at the site and an important distinction emerges. A project can take years to finish while a particular family waits only months."
+     ],
+     [
+      "A detached house of 731 square feet",
+      "RTM reported 47 affordable houses with prices starting at RM42,000. Johor’s housing portal describes the Category A design as a detached, single-storey home with 731 square feet of floor space. The Southeast Johor Development Authority, KEJORA, said the project aimed in part to give flood-affected families from Kampung Paya a safer place to live."
+     ],
+     [
+      "Why three different counts appeared",
+      "KEJORA counted 125 detached homes across the whole development, plus seven shops. The figure of 47 covered the affordable homes in RTM’s account. Media Digital Johor counted 41 homeownership eligibility certificates handed to recipients on 31 May."
+     ],
+     [
+      "",
+      "There was also a separate certificate for the development itself. KEJORA said it secured completion certification in May 2025. One document covered the buildings, the other the buyers. Neither tells us when Izzat’s family moved in. And subtracting 41 certificates from 47 homes cannot tell an applicant how many houses were still available."
+     ]
     ],
-    "headline": "An on-time ferry with no room for your car",
-    "description": "Departure delays at Labuan’s vehicle terminal fell below ten minutes. Families still have to clear a different hurdle before they can drive aboard.",
-    "focus": [
-      "Residents speak out",
-      "Water supply",
-      "Sabah & Labuan archive"
+    "sources": [
+     "https://www.freemalaysiatoday.com/category/nation/2025/06/01/decade-long-wait-ends-for-abandoned-johor-house-buyers",
+     "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/perumahan-terbengkalai-lebih-10-tahun-berjaya-diselesaikan/",
+     "https://www.kejora.gov.my/taman-permata-layang-realisasi-impian-rumah-pertama-mampu-milik-untuk-masyarakat-luar-bandar/",
+     "https://mediadigitaljohor.gov.my/kerajaan-johor-realisasi-impian-miliki-rumah-sendiri/",
+     "https://pkpj.johor.gov.my/hartanah/view?categoryId=2&id=4159"
     ],
-    "order": [
-      2,
-      1,
-      0,
-      3
+    "date": "2026-12-26",
+    "context": [
+     "What each figure counts",
+     [
+      "125",
+      "Detached homes across the development"
+     ],
+     [
+      "47",
+      "Affordable houses reported by RTM"
+     ],
+     [
+      "41",
+      "Eligibility certificates presented on 31 May 2025"
+     ]
     ],
-    "cover": 1
-  },
-  "sarawak": {
-    "publication": "Sarawak River Post",
-    "label": "Customary land & infrastructure",
-    "articles": [
-      {
-        "slug": "saratok-appeal",
-        "category": "Court report",
-        "title": "Who drew the boundary in Saratok’s RM51.76 million land case?",
-        "deck": "The Court of Appeal agreed that the High Court could hear the dispute. That still left four appellants to show exactly where people had used the land beside Sungai Geruyu.",
-        "sections": [
-          [
-            "",
-            "The river in the Saratok case goes by two names, Sungai Geruyu and Sungai Ruyu. The real difficulty for Edward Gella Baul and his three fellow appellants was drawing a line around the 474 hectares they claimed along it, then showing who had used that ground before 1958."
-          ],
-          [
-            "",
-            "The four acted for themselves and 20 others. They sought RM51.76 million in damages for alleged trespass. On 23 October, Free Malaysia Today reported that all three appeal judges had voted to dismiss the appeal with costs. Yet on one point, the appellants had persuaded the court."
-          ],
-          [
-            "Why the company name on the title mattered",
-            "THP Saribas Sdn Bhd held the registered title. In his supporting judgment, Justice Wong Kian Kheong explained that the rule requiring a dispute of this kind to go first to the district native court applied to disputes between natives. A company held the title here. The High Court had been entitled to hear the dispute over Lot 21."
-          ],
-          [
-            "Two hands on one map",
-            "The High Court record reveals an important detail about the map. The Lands and Survey Department supplied the base. The claimants’ lawyer drew the boundary on it in his office, following their instructions. Only part of the 474 hectares lay inside Lot 21. The line showed where the claimants said their land lay. It offered no independent proof of who had occupied it before 1 January 1958."
-          ],
-          [
-            "",
-            "According to Free Malaysia Today’s account of the appeal, Justice Evrol Mariette Peters found the testimony too vague and the maps unreliable for fixing the boundaries. The claimants had failed to establish native customary rights over the disputed land. The company’s title remained protected."
-          ],
-          [
-            "",
-            "Even a clearer map would have left a second obstacle. The claimants discovered the alleged trespass in 2005 and began proceedings in 2017. Peters found the claim was out of time. The RM51.76 million was the sum the appellants sought. The court awarded them no damages."
-          ]
-        ],
-        "sources": [
-          "https://www.freemalaysiatoday.com/category/nation/2026/10/23/sarawak-natives-lose-rm51-7mil-land-claim-despite-jurisdiction-ruling",
-          "https://www.studocu.com/my/document/universiti-kebangsaan-malaysia/land-general/edward-gella-baul-ors-v-superintendent/126607273",
-          "https://ir2.chartnexus.com/thplantation/doc/ar/ar2019.pdf#page=208"
-        ],
-        "date": "2026-12-26",
-        "context": [
-          "Three dates in the judgment",
-          [
-            "1 Jan 1958",
-            "The judges considered evidence of customary use before this date"
-          ],
-          [
-            "2005",
-            "Alleged trespass discovered"
-          ],
-          [
-            "2017",
-            "Proceedings began"
-          ]
-        ],
-        "evidence": [
-          "Free Malaysia Today · 23 October 2026. The appeal decision and the judges’ reasons, as reported. We could not access the full appeal judgment.",
-          "Edward Gella Baul & Ors v Superintendent of Land and Survey & Ors · [2021] 4 CLJ 525, paragraphs 36 to 38. Copy of the earlier High Court report on Studocu.",
-          "TH Plantations · 2019 annual report, note 37. The company’s account of the 474-hectare claim before trial."
-        ]
-      },
-      {
-        "slug": "sadong-bridge",
-        "category": "Land acquisition",
-        "title": "Seven parcels, 29 recipients and 37 cheques for Serian’s new bridge",
-        "deck": "The Batang Sadong crossing will link Sorak Melayu and Sorak Sumpung. The state’s land survey shows how the project reached beyond those two villages.",
-        "sections": [
-          [
-            "",
-            "Sorak Dayak appears in the compensation announcement for the new Batang Sadong bridge. Look for it among the six villages the state expects to benefit most directly from the route to Serian and the name is missing. Three Koran villages appear on the route list alone."
-          ],
-          [
-            "",
-            "The two lists tell different stories. One follows the people with a claim to the land beneath the project. The other follows the journeys the bridge is meant to shorten."
-          ],
-          [
-            "Four parcels had titles",
-            "Serian Land and Survey superintendent Abdul Khalil Amit said survey work ran from 24 June to 17 July. The acquisition covered seven parcels, four with titles and three without, according to Sarawak’s Public Communication Unit (UKAS)."
-          ],
-          [
-            "",
-            "In August, 29 landowners and claimants from Sorak Sumpung, Sorak Dayak, Sorak Mawang and Sorak Melayu received 37 cheques worth RM1,423,550.90 in total. The state gave no parcel-by-parcel breakdown. A family trying to compare its payment with a neighbour’s would need the area taken from each plot and the award tied to that land. The cheque count gives no price per hectare."
-          ],
-          [
-            "A 100-metre bridge and 1.7km of road",
-            "UKAS put the bridge span at 100 metres and the new road alignment at roughly 1.7km. Alongside Sorak Melayu, Sorak Sumpung and Sorak Mawang, the state named Koran Bari, Koran Mawang and Koran Plaman as likely beneficiaries of the RM28.8 million project."
-          ],
-          [
-            "",
-            "At the July groundbreaking in Sorak Sumpung, Bukit Semuja assemblyman John Ilus recalled how floods disrupted travel to Serian and hampered relief teams going the other way. The project is due for completion on 5 May 2028. The first flood season after opening will test the full route. Can a relief vehicle reach the villages along the approach roads while the river is high?"
-          ]
-        ],
-        "sources": [
-          "https://ukas.sarawak.gov.my/web/subpage/news_view/46862",
-          "https://ukas.sarawak.gov.my/web/subpage/news_view/44568",
-          "https://www.sarawaktribune.com/landowners-receive-compensation-for-sungai-sadong-bridge-acquisition/",
-          "https://dayakdaily.com/rm28-8-mln-batang-sadong-bridge-to-transform-connectivity-rural-economy-by-2028/"
-        ],
-        "date": "2026-12-26",
-        "photo": 1,
-        "evidence": [
-          "UKAS · Survey dates, title status and compensation recipients.",
-          "UKAS · Groundbreaking and villages along the proposed route.",
-          "Sarawak Tribune · Details of the acquisition awards.",
-          "DayakDaily · Approach roads, route and expected completion."
-        ]
-      }
+    "evidence": [
+     "Free Malaysia Today · How long the project stalled.",
+     "RTM · The 47 affordable homes and advertised starting price.",
+     "KEJORA · The wider development, flood relocation and completion certificate.",
+     "Media Digital Johor · Izzat’s and Siti Maisarah’s accounts at the ceremony.",
+     "Johor housing portal · Floor area and design of the Category A house."
+    ]
+   }
+  ],
+  "headline": "Clock off at 8.30pm. How do you get home to Kulai?",
+  "description": "A cheaper room in Kulai can get expensive when the last train has left. Test the cost of ending a Singapore shift too late for the connection.",
+  "focus": [
+   "Abandoned development",
+   "From the archive · 2025",
+   "Johor archive"
+  ],
+  "order": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "cover": 1
+ },
+ "penang": {
+  "publication": "The Penang Ledger",
+  "label": "Planning, streets & housing",
+  "articles": [
+   {
+    "slug": "gelugor-lot-642",
+    "category": "Planning dispute",
+    "title": "Why Gelugor’s 3,513 apartments became a debate about 6,363 homes",
+    "deck": "The two figures describe different pieces of the same neighbourhood. Which one belongs in the traffic study depends on who is already on the road.",
+    "sections": [
+     [
+      "",
+      "Residents of Taman Tun Sardon, Taman Brown and Minden Heights share a problem with their neighbours in Bukit Gelugor. A planning application has a boundary. The morning queue on the way out of the neighbourhood can stretch well beyond it."
+     ],
+     [
+      "",
+      "On 13 May, about 30 people took their objections to Penang’s state assembly in Lebuh Light. The proposal for part of Lot 642 included two towers of 61 storeys and two of 45. In June, The Star put the residential component at 3,513 apartments, alongside commercial and office space."
+     ],
+     [
+      "Where the extra 2,850 came from",
+      "Bukit Gelugor MCA chairman Wong Chin Chong wanted planners to look at the combined effect of three developments. He included another 2,850 homes in two nearby projects. That brought his neighbourhood tally to 6,363. The developer of Lot 642 hadn’t suddenly added another pair of towers."
+     ],
+     [
+      "",
+      "There’s a third number in the assembly record. When the federal government handed the lot to Penang in January 2015, it stipulated a minimum of 100 homes for civil servants, state executive councillor Jason H’ng explained. That condition set a floor for one group of occupants. It said nothing about how many trips the roads could take."
+     ],
+     [
+      "The question for the city council",
+      "By the May sitting, Penang Island City Council had held two hearings and was assessing the traffic study. The Public Works Department was considering the road safety audit. The developer’s social impact study was still outstanding."
+     ],
+     [
+      "",
+      "Suppose a neighbouring block was already full when the traffic counter went up. Its drivers would be in the morning count. Add them again as future traffic and the queue looks worse than it is. Leave out an empty block about to fill up and the reverse happens. The two entries to look for in the council’s study are the survey date and occupancy of the neighbouring blocks that week."
+     ]
     ],
-    "headline": "Who paid the rent in July?",
-    "description": "On Christmas Eve 2025, a family of nine in Kuching was offered a flat and six months of rent. A year later, the seventh payment is the one the announcement leaves unexplained.",
-    "focus": [
-      "Court report",
-      "Land acquisition",
-      "Sarawak archive"
+    "sources": [
+     "https://www.thestar.com.my/news/nation/2026/05/13/gelugor-brought-a-high-rise-objection-to-state-assembly",
+     "https://www.buletinmutiara.com/state-reviewing-mixed-development-proposal-for-lot-642-in-gelugor-says-exco-man/",
+     "https://www.thestar.com.my/news/nation/2026/06/18/study-full-impact-of-gelugor-mega-project-before-proceeding-mca-leader-tells-mbpp",
+     "https://dun.penang.gov.my/index.php/arkib-hansard/1157-arkib-penyata-rasmi/1398-penyata-rasmi-2026/1399-mesyuarat-pertama-penggal-keempat-dun-kelima-belas?download=17123%3A4-penyata-rasmi-13-mei-2026#page=25"
     ],
-    "order": [
-      2,
-      1,
-      0,
-      3
+    "date": "2026-12-26",
+    "context": [
+     "Lot 642 at the May sitting",
+     [
+      "Traffic study",
+      "Under evaluation at the city council"
+     ],
+     [
+      "Road safety audit",
+      "Under consideration by the Public Works Department"
+     ],
+     [
+      "Social impact study",
+      "Still awaited from the developer"
+     ]
     ],
-    "cover": 0
-  }
+    "evidence": [
+     "The Star · 13 May. The residents’ objections and proposed tower heights.",
+     "Buletin Mutiara · Status of the impact studies at the May sitting.",
+     "The Star · 18 June. Wong Chin Chong’s calculation for three developments.",
+     "Penang Legislative Assembly · 13 May, page 25. Conditions attached to the 2015 land transfer."
+    ]
+   },
+   {
+    "slug": "kampung-manis",
+    "category": "Resettlement",
+    "title": "Kampung Manis has a 24-month building timetable. When does the clock start?",
+    "deck": "A family in Perai has waited four decades for a permanent home. The October ceremony settled who would get one free, but left a gap in the moving calendar.",
+    "sections": [
+     [
+      "",
+      "Ken Fang’s grandfather had waited 40 years for the housing issue in Kampung Manis to be settled. In November, the 29-year-old sales assistant told The Star that he and his parents would stay in the village until they had to move."
+     ],
+     [
+      "",
+      "For Siti Hajar Abdul Samad, 39, the move involved finding space for her son, her brother and her ailing mother. She expected to leave in early 2027. That was one household’s estimate of when to pack up. Families still needed a date for coming home."
+     ],
+     [
+      "Two prices for 850 square feet",
+      "The village grew up beside a sugar factory. Its redevelopment involves 3.97 acres on parts of three Railway Assets Corporation lots in Bandar Perai. At a ceremony in Chai Leng Park in October, families received documents setting out the arrangements."
+     ],
+     [
+      "",
+      "Penang housing executive councillor S. Sundarajoo said 174 families still living there would receive an 850 sq ft home free. The Star reported a separate offer for 53 others. Property owners with ties to the settlement who no longer lived there permanently could take a similar unit for RM150,000 through rent-to-own."
+     ],
+     [
+      "What the RM700 covers",
+      "The developer’s RM700 monthly contribution is meant to help families rent elsewhere until the new homes are complete. It is separate from the rent-to-own arrangement for the second group."
+     ],
+     [
+      "",
+      "The state put construction at 24 months from approval of the development plans. Counting forward two years from the October ceremony would give families a handover date the announcement never promised."
+     ],
+     [
+      "",
+      "For a household about to sign a tenancy, the two dates worth getting in writing are the first month covered by the rental allowance and the date the plans were approved. A family can be paying rent before the builder’s 24 months have even begun."
+     ]
+    ],
+    "sources": [
+     "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/174-keluarga-di-kampung-manis-terima-rumah-gantian-percuma/",
+     "https://www.kosmo.com.my/2026/10/19/174-keluarga-kampung-manis-lega-dapat-rumah-percuma/",
+     "https://www.buletinmutiara.com/after-70-years-kampung-manis-residents-finally-receive-long-awaited-housing-solution/",
+     "https://www.thestar.com.my/metro/metro-news/2026/11/06/kg-manis-folk-one-step-closer-to-new-houses"
+    ],
+    "date": "2026-12-26",
+    "photo": 1,
+    "evidence": [
+     "RTM · The arrangements for 174 resident households.",
+     "Kosmo · October ceremony and relocation terms.",
+     "Buletin Mutiara · The site, financing arrangements and start of the construction period.",
+     "The Star · 6 November. Ken Fang and Siti Hajar on the prospect of moving."
+    ]
+   }
+  ],
+  "headline": "The last ferry depends on which shore you call home",
+  "description": "The last crossing matters as much as the rent for a worker on a late shift. Compare the last leg home with the cost of living closer to work.",
+  "focus": [
+   "Planning dispute",
+   "Resettlement",
+   "Penang archive"
+  ],
+  "order": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "cover": 1
+ },
+ "kedah-perlis": {
+  "publication": "Northern Ground",
+  "label": "Kedah & Perlis • Town and country",
+  "articles": [
+   {
+    "slug": "bukit-malut",
+    "category": "Langkawi housing",
+    "title": "A home below RM200,000 in Bukit Malut. Where does the boat engine go?",
+    "deck": "The case for keeping Langkawi fishing families near the sea comes down to the things they carry home from work.",
+    "sections": [
+     [
+      "",
+      "Nets, oars and a boat engine all need somewhere to go at the end of a fishing trip. In August, those three items turned up in the debate over what sort of homes Kedah should build for Bukit Malut families."
+     ],
+     [
+      "",
+      "Sinar Harian reported that Menteri Besar Muhammad Sanusi Md Nor favoured landed homes by the sea, in part because fishermen need room to store their equipment. Community leader Mohamad Fadzli Abdullah told Utusan Malaysia that most residents fish for a living. He welcomed the prospect of safer housing with basic amenities on nearby fisheries land."
+     ],
+     [
+      "A proposal four years in the making",
+      "In March 2022, Sanusi described a plan for the National Security Council to acquire 24 hectares out of a 77-hectare holding belonging to the Fisheries Development Authority of Malaysia, known as LKIM. The proposal then was for about 1,200 homes."
+     ],
+     [
+      "",
+      "On 10 August 2026 he estimated that Bukit Malut had about 1,300 dwellings, some built over water. He said a state subsidiary could build homes priced below RM200,000 for residents if the council secured the land. Four days later, Utusan reported a proposal for 1,400 homes."
+     ],
+     [
+      "Can everyone fit?",
+      "It’s tempting to subtract the 1,300 existing dwellings and declare 100 homes spare. A dwelling count tells us little about how many families share a roof or which households would qualify. The August figures also leave open whether the 1,400 homes would occupy the same 24 hectares discussed in 2022."
+     ],
+     [
+      "",
+      "The next document that would tell fishing families something useful is a plan of the land actually secured. Trace the route from the boat landing to the front door. That’s the distance someone has to carry the engine."
+     ]
+    ],
+    "sources": [
+     "https://www.sinarharian.com.my/article/791460/edisi/utara/kedah-sedia-bangunkan-penempatan-baharu-di-bukit-malut",
+     "https://bernama.com/bm/news.php?id=2592637",
+     "https://www.utusan.com.my/nasional/2026/08/penduduk-bukit-malut-sedia-pindah-ke-tempat-baharu/",
+     "https://www.sinarharian.com.my/ampArticle/192677",
+     "https://www.sinarharian.com.my/ampArticle/793233"
+    ],
+    "date": "2026-12-26",
+    "photo": 0,
+    "evidence": [
+     "Sinar Harian · Proposed price ceiling and land arrangements.",
+     "Bernama · The state’s conditions for building new homes.",
+     "Utusan Malaysia · Residents’ views and the proposed 1,400 homes.",
+     "Sinar Harian · The 2022 land area and earlier plan for 1,200 homes.",
+     "Sinar Harian · Why the state considered landed houses for fishing families."
+    ]
+   },
+   {
+    "slug": "kangar-kedah-floods",
+    "category": "Flood diary",
+    "title": "Zero evacuation centres, seven families away from home in Kangar",
+    "deck": "For more than 40 hours, a hall at Batu 5 served families from Kampung Telok. A search of the official evacuation centre tally alone would miss their stay.",
+    "sections": [
+     [
+      "",
+      "At 6pm on 27 October, the weather in Kangar was fine. Perlis had yet to open a single temporary evacuation centre. And 16 people from seven families were still sheltering at Dewan Batu 5."
+     ],
+     [
+      "",
+      "All three details came from the same Civil Defence update. The clue was in the Malay name given to the hall’s role that week. It opened as a pusat transit, a transit centre. The zero referred to a different category, pusat pemindahan sementara, usually shortened to PPS."
+     ],
+     [
+      "Forty hours at Batu 5",
+      "The hall opened at 1.50am on 26 October for flood victims from Kampung Telok. By 11am, Perlis Civil Defence director Mohd Izaimi Md Daud reported eight people from three families there. An early afternoon report by Kosmo put the number at 12 from four families."
+     ],
+     [
+      "",
+      "By the following evening the headcount had doubled from the first morning’s eight. Those figures are successive counts at one hall. Adding them together could count the same family more than once."
+     ],
+     [
+      "Across the state line, the record looks different",
+      "On 29 November, Kedah Civil Defence initially reported 20 houses affected in Taman Sang Kancil in Lunas, Kulim. The neighbourhood surau opened as a PPS. By 8pm the next day, 65 people from 21 families were sheltering there."
+     ],
+     [
+      "",
+      "That difference changes how to look up an address. Search for ‘Kampung Telok’ alongside ‘Dewan Batu 5’ and ‘pusat transit’. For Taman Sang Kancil, try the surau and ‘PPS’. Both records document people leaving home. To find out which row of houses took water, you still need a street name and the date of the flood."
+     ]
+    ],
+    "sources": [
+     "https://www.bernama.com/bm/news.php?id=2626489",
+     "https://www.bernama.com/en/crime_courts/news.php?id=2641789",
+     "https://www.astroawani.com/berita-malaysia/dewan-batu-5-dibuka-sebagai-transit-tempatkan-lapan-mangsa-banjir-kilat-di-kangar",
+     "https://www.kosmo.com.my/2026/10/26/12-mangsa-banjir-kilat-perlis-ditempatkan-di-pps/",
+     "https://www.kosmo.com.my/2026/11/29/hujan-lebat-sejak-pukul-3-petang-79-mangsa-dipindah-ke-pps/"
+    ],
+    "date": "2026-12-26",
+    "photo": 1,
+    "evidence": [
+     "Bernama · The Perlis transit centre update.",
+     "Bernama · Follow-up count for displaced families in Kedah.",
+     "Astro Awani · Opening time and the first count at Dewan Batu 5.",
+     "Kosmo · 26 October. Updated count at the Kangar hall.",
+     "Kosmo · 29 November. The initial flood response in Lunas."
+    ]
+   }
+  ],
+  "headline": "1,400 homes proposed for Langkawi. Where will fishing families keep their boats?",
+  "description": "A landed home below RM200,000 is one part of the Bukit Malut proposal. The walk from the landing to the front door could determine whether families can still earn a living.",
+  "focus": [
+   "Langkawi housing",
+   "Flood diary",
+   "Kedah & Perlis archive"
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "perak": {
+  "publication": "Perak Land Journal",
+  "label": "Land, leases & communities",
+  "articles": [
+   {
+    "slug": "sungai-siput-memo",
+    "category": "Land claims",
+    "title": "26 families got titles in Kampung Veerasamy. Their neighbours are still waiting",
+    "deck": "Eight years after a letter to Perak’s menteri besar recorded progress for 26 households, the village was back on the agenda at the Sungai Siput land office.",
+    "sections": [
+     [
+      "",
+      "In July 2018, a letter from the PSM service centre to Perak’s menteri besar recorded that 26 families in Kampung Veerasamy had secured land titles. In July 2026, residents of the same village were still trying to get an answer on applications dating back to 2010, according to campaigners."
+     ],
+     [
+      "",
+      "The gap between neighbours helps explain why about 150 people from seven communities turned up at the Sungai Siput District and Land Office on 22 July. They wanted to know where their individual claims stood."
+     ],
+     [
+      "Beyond the office gate",
+      "In the account published by PSM’s Sosialis, officials initially intended to collect the memorandum at the gate. Residents held out for a meeting. Sixteen representatives eventually sat down with chief assistant district officer Khaizurul Ezwan Baharuddin."
+     ],
+     [
+      "",
+      "The campaigners described four different routes for the seven communities. For Kampung Veerasamy, Kampung Bengali and Kampung Sungai Buloh, the office would recommend titles for the land people already occupied. Jalan Lintang’s case would go through a state housing board project."
+     ],
+     [
+      "",
+      "Residents of Perak Hydro and Pokok Api were asked to apply again for plots under the Rancangan Perkampungan Tersusun scheme, with the office’s backing. For Taman Dovenby Phase 2, where residents complained of dust and vibration from a nearby quarry, a land acquisition proposal would go back to the state through the land and mines director’s office."
+     ],
+     [
+      "Which file should a family chase?",
+      "The account stops at recommendations and applications. It leaves unanswered why some Veerasamy claims took so much longer. A family there can ask when its existing plot recommendation went to the state. A Perak Hydro applicant needs the reference for the new village scheme application. The Sungai Siput office lists 05-598 2055 and pdtss@perak.gov.my for enquiries."
+     ]
+    ],
+    "sources": [
+     "https://www.malaysiakini.com/news/780343",
+     "https://sosialis.net/2026/07/22/penduduk-7-kawasan-di-sungai-siput-perjuangkan-hak-tanah/",
+     "https://partisosialis.org/wp-content/uploads/2018/10/Laporan-terhadap-Isu-Isu-Rakyat-Sungai-Siput-kepada-MB-Perak.pdf",
+     "https://ptg.perak.gov.my/portal/ms/web/sungai-siput/alamat-dan-lokasi"
+    ],
+    "date": "2026-12-26",
+    "photo": 0,
+    "evidence": [
+     "Malaysiakini · The delegation at the Sungai Siput land office.",
+     "Sosialis · The campaigners’ account of what officials said about each settlement.",
+     "PSM service centre · July 2018 letter to the menteri besar, including Kampung Veerasamy.",
+     "Sungai Siput District and Land Office · Public contact details."
+    ]
+   },
+   {
+    "slug": "manjoi-land-leases",
+    "category": "State assembly",
+    "title": "Can a Manjoi owner pay less for a lease renewal, or just pay later?",
+    "deck": "A special fund came up in the state assembly. The help described for low-income owners centred on two different questions. How much is due, and how soon?",
+    "sections": [
+     [
+      "",
+      "When Manjoi assemblyman Mohd Hafez Sabri raised the cost of keeping a family home in Gugusan Manjoi on 26 November, he proposed a special fund. Menteri Besar Saarani Mohamad acknowledged the suggestion. His reply gave residents no funding amount or opening date for applications."
+     ],
+     [
+      "",
+      "For owners in neighbourhoods such as Kampung Manjoi and Kampung Sungai Tapah, the more immediate part of the exchange concerned a document called Notice 5A. It’s the demand for the land premium, the amount an owner is asked to pay after the valuation process."
+     ],
+     [
+      "A smaller bill or more time to pay?",
+      "Saarani said the Valuation and Property Services Department assesses the land at current market value. Owners can appeal for a lower premium, with the state considering cases individually."
+     ],
+     [
+      "",
+      "A low-income owner can also request instalments, backed by a written undertaking to settle the bill within a reasonable period. An instalment arrangement changes the payment timetable. A household seeking a lower total needs a decision on the reduction itself."
+     ],
+     [
+      "Where the 99 years begin",
+      "The existing expiry date matters twice. While the lease is active, the registered owner can seek an extension. Once it has expired, the original owner may apply for a fresh grant. In describing residential terms of up to 99 years, Saarani said the state takes the remaining years into account."
+     ],
+     [
+      "",
+      "That makes a renewal receipt a poor answer to a buyer asking how many years are left. Perak’s e-Tanah portal lets applicants follow the file through e-Semakan using the receipt or application number. If a sale price already includes the benefit of a longer lease, ask to see the approved expiry date and whether the Notice 5A premium has been settled."
+     ]
+    ],
+    "sources": [
+     "https://www.bernama.com/en/region/news.php?id=2639620",
+     "https://www.utusan.com.my/nasional/2026/11/tabung-khas-dicadang-selamatkan-tanah-melayu-di-manjoi/",
+     "https://ptg.perak.gov.my/portal/web/guest/e-tanah-soalan-lazim",
+     "https://ptg.perak.gov.my/portal/web/guest/semakan-permohonan-atas-talian"
+    ],
+    "date": "2026-12-26",
+    "photo": 1,
+    "evidence": [
+     "Bernama · The state’s response on renewal costs.",
+     "Utusan Malaysia · The proposed Manjoi fund in the state assembly.",
+     "Perak Land and Mines Office · e-Tanah questions on the renewal process.",
+     "Perak Land and Mines Office · Checking the status of an application."
+    ]
+   }
+  ],
+  "headline": "One Sungai Siput village. Two very different waits for a land title.",
+  "description": "A 2018 letter recorded a breakthrough in Kampung Veerasamy. Eight years later, neighbours still waiting for an answer went to the land office with six other communities.",
+  "focus": [
+   "Land claims",
+   "State assembly",
+   "Perak archive"
+  ],
+  "order": [
+   0,
+   2,
+   1,
+   3
+  ]
+ },
+ "negeri-sembilan-melaka": {
+  "publication": "Southern Town Record",
+  "label": "Melaka & Negeri Sembilan • Public affairs",
+  "articles": [
+   {
+    "slug": "bukit-katil-keys",
+    "category": "Delayed homes",
+    "title": "Bukit Katil buyers were promised keys before Raya. What does the April ceremony prove?",
+    "deck": "PR1MA once aimed to finish 407 flats by the end of 2024. The sales brochure moved that target back a year. The ministry later confirmed the buildings had been certified. When could people move in?",
+    "sections": [
+     [
+      "",
+      "The first date is buried on the second page of a PR1MA site update. Structural work had begun at Block A while crews were already working on the architectural finishes at Block C. PR1MA expected Bukit Katil to be complete in the last three months of 2024."
+     ],
+     [
+      "",
+      "It was already talking about the cost of waiting. The same update earmarked about RM70,000 in delay compensation for ten buyers. The figure applied to that group. The document gives neither the amount paid to any one buyer nor confirmation that the payments went through."
+     ],
+     [
+      "A year slips between two documents",
+      "The sales brochure filed with the National Housing Department gave a later estimate, December 2025. On 23 November that year, the Housing and Local Government Ministry said 32 of its 34 troubled PR1MA projects had been completed and handed over. The remaining two were both in Melaka, at Bukit Katil and Klebang 2. The ministry still expected both to be resolved the following month."
+     ],
+     [
+      "",
+      "By 4 February 2026 the ministry confirmed Bukit Katil had its Certificate of Completion and Compliance. In Parliament, Housing Minister Nga Kor Ming promised buyers their keys before Aidilfitri."
+     ],
+     [
+      "What happened before the photograph?",
+      "On 2 April, PR1MA held a joint ceremony at Klebang 2. By then Nga said the keys had been handed over across the programme. That tells us what the ministry reported in April. It leaves the question of who could collect before Raya open."
+     ],
+     [
+      "",
+      "The date to compare with the minister’s promise is the first collection slot PR1MA offered each household. A buyer could have been offered a date before Raya but chosen to collect the keys afterwards. An invitation and a signed receipt would show the difference. An April photograph cannot."
+     ]
+    ],
+    "sources": [
+     "https://www.pr1ma.my/storage/files/shares/News_Highlights/PR1MA_-_Siaran_Media_Status_Projek_PR1MA_Melaka.pdf",
+     "https://hims.kpkt.gov.my/files/14169/P45/P45-20241219-00014280/IKLAN_BROSUR_01.pdf",
+     "https://www.kpkt.gov.my/kpkt/resources/user_1/media_akhbar/2025/SM_Semua_34_Projek_Sakit_Prima_Seluruh_Negara_Berjaya_Diselesaikan%2C_Tiada_Projek_Menjelang_2026.pdf",
+     "https://www.kpkt.gov.my/kpkt/resources/user_1/media_akhbar/2026/SM_KPKT_Komited_Perkasa_kesejahteraan_Rakyat_Dan_Reformasi_Perkhidmatan_Bandarpdf.pdf",
+     "https://www.thestar.com.my/news/nation/2026/02/04/nga-makes-hari-raya-promise-to-039sick039-project-house-owners-in-bukit-katil",
+     "https://www.pr1ma.my/contents/735",
+     "https://www.edgeprop.my/content/1915756/all-34-sick-pr1ma-projects-completed-over-22000-buyers-received-homes-says-nga"
+    ],
+    "date": "2026-12-26",
+    "context": [
+     "Bukit Katil on paper",
+     [
+      "Q4 2024",
+      "PR1MA’s earlier completion target"
+     ],
+     [
+      "December 2025",
+      "Expected completion in the approved brochure"
+     ],
+     [
+      "4 February 2026",
+      "Ministry confirms certification"
+     ],
+     [
+      "2 April 2026",
+      "Joint event at Klebang 2"
+     ]
+    ],
+    "evidence": [
+     "PR1MA · Melaka site update, page 2. Block progress and the compensation allocation.",
+     "National Housing Department · Approved project brochure, page 1. Unit count and projected completion.",
+     "Housing Ministry · 23 November 2025. The two remaining projects.",
+     "Housing Ministry · 4 February 2026, page 2. Certification status.",
+     "The Star · 4 February. What the minister promised buyers.",
+     "PR1MA · 2 April. Joint key ceremony record.",
+     "Bernama via EdgeProp · Programme handover statement."
+    ]
+   },
+   {
+    "slug": "seremban-land-complaints",
+    "category": "Land dispute",
+    "title": "Seremban offered five families new homes. What happened to the other seven?",
+    "deck": "A letter from 2022 set off a new argument in July 2026. By then the district land office had drawn up proposals for the remaining homes, according to the state’s account. A decision on those proposals is harder to find.",
+    "sections": [
+     [
+      "",
+      "Five offers. Seven cases still awaiting an answer in the July account. No list showing which village each house was in. That last detail matters for anyone who saw Kampung Pasir named when an old letter began circulating again."
+     ],
+     [
+      "",
+      "The complaints concerned alleged occupation of state land across several Seremban villages. On 23 July, Pakatan Harapan communications director Fahmi Fadzil relayed Menteri Besar Aminuddin Harun’s explanation at a press conference. Fahmi said a review had identified 12 houses on state land. His account covered the villages together. It would be wrong to put all 12 in Kampung Pasir or to identify a particular home from the letter."
+     ],
+     [
+      "Where the files parted company",
+      "Fahmi said five households had received offers of affordable housing and relocation was under way. An offer tells us what the state proposed. The number of households that actually moved was not given."
+     ],
+     [
+      "",
+      "For the remaining houses, Fahmi said the district office had prepared recommendations by May for the State Executive Council. He attributed delays in administrative decisions to the June dissolution of the state assembly. Neither Bernama nor RTM recorded a final decision for the seven in their coverage of the briefing."
+     ],
+     [
+      "What to ask for in a follow-up",
+      "Seremban’s land office distinguishes a reply from a resolution. Its public FAQ says it prepares a response within three working days. The time needed to settle a technical complaint depends on the issue."
+     ],
+     [
+      "",
+      "For anyone following the seven cases, a reply saying the file has been received would add little. Ask the district office when the State Executive Council considered the May recommendations and for the reference number of its decision. Neither requires putting a neighbour’s name or photograph back into circulation."
+     ]
+    ],
+    "sources": [
+     "https://www.bernama.com/en/news.php?id=2584973",
+     "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/dakwaan-tiada-tindakan-isu-pencerobohan-tanah-kerajaan-negeri-di-seremban-tidak-benar/",
+     "https://seremban.ns.gov.my/help/soalan-lazim/"
+    ],
+    "date": "2026-12-26",
+    "photo": 1,
+    "context": [
+     "The official account on 23 July",
+     [
+      "12 houses",
+      "Across several villages in Seremban"
+     ],
+     [
+      "5 households",
+      "Affordable housing offered. Completed moves were not counted."
+     ],
+     [
+      "7 other cases",
+      "Recommendations prepared for state consideration. No final outcome in the briefing."
+     ]
+    ],
+    "evidence": [
+     "Bernama · 23 July. Housing offers and the May recommendations, as described by Fahmi Fadzil.",
+     "RTM · Malay-language coverage of the same briefing and the original letter.",
+     "Seremban District and Land Office · Questions 17 and 18 on public complaints. The indexed FAQ was available, but the office’s page did not load during our check."
+    ]
+   }
+  ],
+  "headline": "Same train to KL. An extra 27 hours a month.",
+  "description": "Pulau Sebang or Seremban? The weekday timetable due on 4 January 2027 puts a price in time on the cheaper home. Compare 20 return trips.",
+  "focus": [
+   "Housing recovery",
+   "Government response",
+   "N. Sembilan & Melaka archive"
+  ],
+  "order": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "cover": 0
+ },
+ "east-coast": {
+  "publication": "East Coast Current",
+  "label": "Coastal homes & public works",
+  "articles": [
+   {
+    "slug": "pantai-sabak",
+    "category": "Coastal erosion",
+    "title": "A land grant for a home under the sea in Pantai Sabak",
+    "deck": "Azammanan Ahmad could still show a reporter the grant for his old home. To find the neighbourhood itself, he pointed out to sea.",
+    "sections": [
+     [
+      "",
+      "From the rock embankment in Kampung Pantai Sabak, the former village head put the distance to the old residential area at nearly 500 metres. He told Sinar in June 2025 that 107 homes had been destroyed in the five years beginning in 1988. Those are his recollections of the coast where he grew up."
+     ],
+     [
+      "",
+      "Ramli Yusof counts the loss in homes of his own. The sea had taken three. On 23 November 2026, he told Bernama he was living in his fourth. The day before, water in front of the house had reached his knees."
+     ],
+     [
+      "Why the school and the mosque matter",
+      "Firefighters checking the area on 22 November had recorded water up to half a metre deep in some locations. Their list included the area around SK Sabak and the old village mosque. The Pengkalan Chepa station chief described water pooling and inadequate drainage before the evening high tide."
+     ],
+     [
+      "",
+      "That sequence matters for someone looking at a house behind the embankment. A wall facing the sea and a drain carrying water out of a lane do different jobs. Asking how far the waves came misses the question of how long water sat on the way to school."
+     ],
+     [
+      "Where the families went",
+      "Azammanan identified resettlement areas at Pulau Gajah, Baruh Masin and Kampung Tok Guru. He put the number of families still awaiting resettlement at 26 in 2024. That is a historical count. The November 2026 interviews did not establish how many were still waiting."
+     ],
+     [
+      "",
+      "Fisherman Mohd Othman Isa explained the choice facing his own household. The catch changes from day to day. A landlord would expect rent every month. Even if a move inland puts the front door out of reach of the waves, it adds a fixed bill to an income that can fall with the weather."
+     ]
+    ],
+    "sources": [
+     "https://www.sinardaily.my/article/727755/focus/national/true",
+     "https://www.bernama.com/bm/news.php?id=2637880",
+     "https://www.bernama.com/en/general/news.php?id=2638267"
+    ],
+    "date": "2026-12-26",
+    "context": [
+     "Three views of one coastline",
+     [
+      "1988 onwards",
+      "Five years in which the former village head recalls losing 107 homes."
+     ],
+     [
+      "22 November 2026",
+      "Fire crews find flooding around Sabak before the evening high tide."
+     ],
+     [
+      "23 November",
+      "Ramli Yusof recounts three previous homes lost to the sea."
+     ]
+    ],
+    "evidence": [
+     "Sinar Daily · 5 June 2025. Azammanan Ahmad’s land grant, recollections and resettlement figures.",
+     "Bernama · 22 November 2026. Fire service observations and named locations, in Malay.",
+     "Bernama · 23 November 2026. Interviews with Ramli Yusof and Mohd Othman Isa."
+    ]
+   },
+   {
+    "slug": "kelantan-ecrl-quarters",
+    "category": "Rail & land",
+    "title": "A rail line through the site of Tunjong’s planned police quarters",
+    "deck": "Kelantan’s new police headquarters already had a contractor. Then the proposed rail link to Rantau Panjang cut across the land set aside for officers’ homes.",
+    "sections": [
+     [
+      "",
+      "The Kelantan police headquarters was due to move from a building dating to 1980 to a site of more than eight hectares in Tunjong. According to Home Minister Saifuddin Nasution Ismail, the contractor had been chosen. The issue on his 17 December site visit was how much of the land the proposed rail extension would need."
+     ],
+     [
+      "Where the two projects meet",
+      "The proposed route crosses part of the ground earmarked for officers’ homes. Saifuddin said the headquarters project would proceed. The minister gave no measurement for the strip the railway would need."
+     ],
+     [
+      "",
+      "Saifuddin said he had raised the issue with Kelantan Menteri Besar Mohd Nassuruddin Daud on 12 December. The state offered to help secure nearby replacement land. The Home Ministry, rail project team and Public Works Department were to work through the adjustments. The account of the site visit gave no replacement lot number or count of homes to be moved."
+     ],
+     [
+      "What the rail budget actually buys",
+      "On 3 November the Finance Ministry described more than RM200 million for preliminary work on the proposed Kota Bharu to Rantau Panjang extension. It listed surveys, soil investigations, design, an environmental assessment, preparation of the railway scheme and site work. A separate RM30 million allocation was for a bus terminal at Kota Bharu station."
+     ],
+     [
+      "",
+      "Neither sum gives the cost of replacing the quarters. For a family planning around a shift at headquarters, the useful detail on the next drawing will be the position of the staff entrance relative to the new homes and the crossing. A nearby plot on the opposite side of the tracks can still mean a longer trip."
+     ]
+    ],
+    "sources": [
+     "https://www.mof.gov.my/portal/ms/berita/siaran-media/kerajaan-madani-perkukuh-masa-depan-kelantan-melalui-pembangunan-infrastruktur-pengangkutan",
+     "https://www.bernama.com/en/news.php?id=2649299",
+     "https://www.sinarharian.com.my/ampArticle/809080"
+    ],
+    "date": "2026-12-26",
+    "context": [
+     "The Tunjong site",
+     [
+      "Over 8 hectares",
+      "Size of the proposed police complex site. The affected strip was not quantified."
+     ],
+     [
+      "Over RM400 million",
+      "Estimated cost of the headquarters project."
+     ],
+     [
+      "17 December 2026",
+      "The Home Minister confirms the plan for the quarters needs revision."
+     ]
+    ],
+    "evidence": [
+     "Finance Ministry · 3 November. Early rail work and bus terminal allocations.",
+     "Bernama · 17 December. State cooperation and the proposed realignment.",
+     "Sinar Harian · 17 December. Site size, contractor and design status, in Malay."
+    ]
+   }
+  ],
+  "headline": "The homes beyond the seawall",
+  "description": "A former village head remembers 107 homes lost in five years. At Pantai Sabak, families are still weighing the cost of staying against the rent they would pay inland.",
+  "focus": [
+   "Coastal erosion",
+   "Rail & land",
+   "East Coast archive"
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "sabah-labuan": {
+  "publication": "Sabah & Labuan Signal",
+  "label": "Utilities & community voices",
+  "articles": [
+   {
+    "slug": "putatan-tanker-bill",
+    "category": "Residents speak out",
+    "title": "Kingfisher Putatan got a water promise. Who picked up the RM120,000 bill?",
+    "deck": "In July, the Sabah Water Department agreed to make up any shortfall by tanker. A month later, residents were disputing the cost of the tankers that came before.",
+    "sections": [
+     [
+      "",
+      "For 55 days in April and May, families at Kingfisher Putatan condominium went without their usual supply. Some bought bottled water to cook and clean. What rankled was the source of the private tanker deliveries. Residents said the water came from the same department that usually supplied their taps."
+     ],
+     [
+      "",
+      "The developer and management arranged the deliveries. By 23 July, when Sabah Media reported a meeting between residents, management and the Sabah Water Department (JANS), the complex had already run up more than RM120,000 in costs."
+     ],
+     [
+      "What JANS agreed to supply",
+      "Putatan MP Shahelmey Yahya said JANS had committed to supplying the condominium with 180,000 to 200,000 litres a day. If the pipes delivered too little, the department would send tankers to close the gap. Kota Kinabalu district engineer Douglas Gumbilai represented JANS at the talks."
+     ],
+     [
+      "",
+      "That gives residents a way to check the agreement. Over seven days the promised volume adds up to 1.26 million to 1.4 million litres. Even a week that hits the target could hide a dry Tuesday. Daily readings at the building’s inlet, paired with the volume and arrival time of each tanker, would show when the department made up a shortfall."
+     ],
+     [
+      "Why residents challenged the earlier charge",
+      "On 17 August, Malay Mail reported that residents objected to paying an extra RM7.50 per 1,000 litres after the normal RM1.30 tariff had been deducted. The surcharge alone came to nearly six times the usual water price."
+     ],
+     [
+      "",
+      "The July agreement covered future deliveries. The reports leave two questions open for management to answer from the accounts. How much of the private tanker bill was ultimately passed on to owners? Did anyone reimburse the complex?"
+     ]
+    ],
+    "sources": [
+     "https://sabahmedia.com/2026/07/23/jans-pihak-pengurusan-kondominum-kingfisher-putatan-capai-kata-sepakat-menangani-isu-air/",
+     "https://www.malaymail.com/amp/news/malaysia/2026/08/17/no-water-for-nearly-two-months-then-a-rm120000-bill-putatan-condo-dwellers-ask-why-pay-for-water-sabah-water-utility-was-already-treating/231648",
+     "https://www.dailyexpress.com.my/news/286752/refusal-to-pay-rm120k-water-bill/"
+    ],
+    "date": "2026-12-26",
+    "context": [
+     "For every 1,000 litres",
+     [
+      "RM1.30",
+      "Standard tariff in the August report"
+     ],
+     [
+      "RM7.50",
+      "Reported additional charge after the tariff deduction"
+     ],
+     [
+      "5.8 times",
+      "The extra charge compared with the standard tariff"
+     ]
+    ],
+    "evidence": [
+     "Sabah Media · 23 July. The daily supply commitment and tanker arrangements.",
+     "Malay Mail · 17 August. Residents’ account of the disruption and charges.",
+     "Daily Express · The dispute over payment for private deliveries."
+    ]
+   },
+   {
+    "slug": "sandakan-pressure",
+    "category": "Water supply",
+    "title": "Two leak notices, 69 hours apart, at the same Sandakan junction",
+    "deck": "A pair of water department notices put Bandar Rickoh on the repair schedule twice between Friday afternoon and Monday lunchtime. Across Sandakan, families on higher ground have a different measure of recovery. Can they refill their tanks?",
+    "sections": [
+     [
+      "",
+      "At 4.30pm on Friday, 30 October, the Sabah Water Department (JANS) scheduled emergency repairs at the entrance to Bandar Rickoh. At 1.30pm the following Monday, 2 November, the same junction appeared in another notice. Both described a leak in a 150mm distribution pipe."
+     ],
+     [
+      "",
+      "The start times are 69 hours apart. Neither notice gives a finish time. The public record leaves room for two very different weekends in Bandar Rickoh. Did homes get water back between the repairs? And did the second crew return to the same stretch of pipe?"
+     ],
+     [
+      "When the tank sits uphill",
+      "Six weeks later, on 15 December, Liberal Democratic Party vice-president Chong Thien Ming described a wider problem in Sandakan. Residents on higher ground reported that pressure was too weak to refill storage tanks. Chong estimated a full 400-gallon tank could last a household three to four days."
+     ],
+     [
+      "",
+      "There is no established link between those complaints and the Rickoh repairs. What the repair notices lack, though, is precisely the information an uphill household needs. When did pressure recover at the higher end of the supply area?"
+     ],
+     [
+      "The darkest bottle in the photograph",
+      "Tanjung Papat assemblyman Alex Thien Ching Qiang also called for an investigation into discoloured water. In the photograph published by Daily Express on 16 December, the first bottle held water flushed out of a filter after four days. The other two held incoming water collected before filtration."
+     ],
+     [
+      "",
+      "The filter had time to collect material. Only the incoming samples show what reached the home at collection time. When reporting discolouration to JANS Careline, residents can give the street, time and sampling point, then ask for the test result for that supply area. Colour alone cannot identify what was in the water."
+     ]
+    ],
+    "sources": [
+     "https://water.sabah.gov.my/ms/node/31080",
+     "https://water.sabah.gov.my/ms/node/31138",
+     "https://borneonews.net/2026/12/15/chong-urges-jans-to-address-sandakan-water-issues/",
+     "https://www.dailyexpress.com.my/news/293327/sandakan-s-water-crisis-persists-amid-inadequate-supply-poor-quality/",
+     "https://water.sabah.gov.my/form/incident-reporting"
+    ],
+    "date": "2026-12-26",
+    "photo": 0,
+    "evidence": [
+     "Sabah Water Department · 30 October. Emergency repairs at Bandar Rickoh.",
+     "Sabah Water Department · 2 November. The second notice for the junction.",
+     "BorneoNews · 15 December. Chong’s account of low pressure, from the indexed report. The original page was slow to respond.",
+     "Daily Express · 16 December. How the three water samples were collected.",
+     "Sabah Water Department · Incident reporting form."
+    ]
+   }
+  ],
+  "headline": "One Tawau water repair. Two start times, 10 hours apart.",
+  "description": "A repair outside Fujimart reached far beyond Jalan Sin Onn. On 26 December the online listing and the attached notice disagreed. Here’s how to check your street.",
+  "focus": [
+   "Residents speak out",
+   "Water supply",
+   "Sabah & Labuan archive"
+  ],
+  "order": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "cover": 1
+ },
+ "sarawak": {
+  "publication": "Sarawak River Post",
+  "label": "Customary land & infrastructure",
+  "articles": [
+   {
+    "slug": "saratok-appeal",
+    "category": "Court report",
+    "title": "Who drew the boundary in Saratok’s RM51.76 million land case?",
+    "deck": "The Court of Appeal agreed that the High Court could hear the dispute. That still left four appellants to show exactly where people had used the land beside Sungai Geruyu.",
+    "sections": [
+     [
+      "",
+      "The river in the Saratok case goes by two names, Sungai Geruyu and Sungai Ruyu. The real difficulty for Edward Gella Baul and his three fellow appellants was drawing a line around the 474 hectares they claimed along it, then showing who had used that ground before 1958."
+     ],
+     [
+      "",
+      "The four acted for themselves and 20 others. They sought RM51.76 million in damages for alleged trespass. On 23 October, Free Malaysia Today reported that all three appeal judges had voted to dismiss the appeal with costs. Yet on one point, the appellants had persuaded the court."
+     ],
+     [
+      "Why the company name on the title mattered",
+      "THP Saribas Sdn Bhd held the registered title. In his supporting judgment, Justice Wong Kian Kheong explained that the rule requiring a dispute of this kind to go first to the district native court applied to disputes between natives. A company held the title here. The High Court had been entitled to hear the dispute over Lot 21."
+     ],
+     [
+      "Two hands on one map",
+      "The High Court record reveals an important detail about the map. The Lands and Survey Department supplied the base. The claimants’ lawyer drew the boundary on it in his office, following their instructions. Only part of the 474 hectares lay inside Lot 21. The line showed where the claimants said their land lay. It offered no independent proof of who had occupied it before 1 January 1958."
+     ],
+     [
+      "",
+      "According to Free Malaysia Today’s account of the appeal, Justice Evrol Mariette Peters found the testimony too vague and the maps unreliable for fixing the boundaries. The claimants had failed to establish native customary rights over the disputed land. The company’s title remained protected."
+     ],
+     [
+      "",
+      "Even a clearer map would have left a second obstacle. The claimants discovered the alleged trespass in 2005 and began proceedings in 2017. Peters found the claim was out of time. The RM51.76 million was the sum the appellants sought. The court awarded them no damages."
+     ]
+    ],
+    "sources": [
+     "https://www.freemalaysiatoday.com/category/nation/2026/10/23/sarawak-natives-lose-rm51-7mil-land-claim-despite-jurisdiction-ruling",
+     "https://www.studocu.com/my/document/universiti-kebangsaan-malaysia/land-general/edward-gella-baul-ors-v-superintendent/126607273",
+     "https://ir2.chartnexus.com/thplantation/doc/ar/ar2019.pdf#page=208"
+    ],
+    "date": "2026-12-26",
+    "context": [
+     "Three dates in the judgment",
+     [
+      "1 Jan 1958",
+      "The judges considered evidence of customary use before this date"
+     ],
+     [
+      "2005",
+      "Alleged trespass discovered"
+     ],
+     [
+      "2017",
+      "Proceedings began"
+     ]
+    ],
+    "evidence": [
+     "Free Malaysia Today · 23 October 2026. The appeal decision and the judges’ reasons, as reported. We could not access the full appeal judgment.",
+     "Edward Gella Baul & Ors v Superintendent of Land and Survey & Ors · [2021] 4 CLJ 525, paragraphs 36 to 38. Copy of the earlier High Court report on Studocu.",
+     "TH Plantations · 2019 annual report, note 37. The company’s account of the 474-hectare claim before trial."
+    ]
+   },
+   {
+    "slug": "sadong-bridge",
+    "category": "Land acquisition",
+    "title": "Seven parcels, 29 recipients and 37 cheques for Serian’s new bridge",
+    "deck": "The Batang Sadong crossing will link Sorak Melayu and Sorak Sumpung. The state’s land survey shows how the project reached beyond those two villages.",
+    "sections": [
+     [
+      "",
+      "Sorak Dayak appears in the compensation announcement for the new Batang Sadong bridge. Look for it among the six villages the state expects to benefit most directly from the route to Serian and the name is missing. Three Koran villages appear on the route list alone."
+     ],
+     [
+      "",
+      "The two lists tell different stories. One follows the people with a claim to the land beneath the project. The other follows the journeys the bridge is meant to shorten."
+     ],
+     [
+      "Four parcels had titles",
+      "Serian Land and Survey superintendent Abdul Khalil Amit said survey work ran from 24 June to 17 July. The acquisition covered seven parcels, four with titles and three without, according to Sarawak’s Public Communication Unit (UKAS)."
+     ],
+     [
+      "",
+      "In August, 29 landowners and claimants from Sorak Sumpung, Sorak Dayak, Sorak Mawang and Sorak Melayu received 37 cheques worth RM1,423,550.90 in total. The state gave no parcel-by-parcel breakdown. A family trying to compare its payment with a neighbour’s would need the area taken from each plot and the award tied to that land. The cheque count gives no price per hectare."
+     ],
+     [
+      "A 100-metre bridge and 1.7km of road",
+      "UKAS put the bridge span at 100 metres and the new road alignment at roughly 1.7km. Alongside Sorak Melayu, Sorak Sumpung and Sorak Mawang, the state named Koran Bari, Koran Mawang and Koran Plaman as likely beneficiaries of the RM28.8 million project."
+     ],
+     [
+      "",
+      "At the July groundbreaking in Sorak Sumpung, Bukit Semuja assemblyman John Ilus recalled how floods disrupted travel to Serian and hampered relief teams going the other way. The project is due for completion on 5 May 2028. The first flood season after opening will test the full route. Can a relief vehicle reach the villages along the approach roads while the river is high?"
+     ]
+    ],
+    "sources": [
+     "https://ukas.sarawak.gov.my/web/subpage/news_view/46862",
+     "https://ukas.sarawak.gov.my/web/subpage/news_view/44568",
+     "https://www.sarawaktribune.com/landowners-receive-compensation-for-sungai-sadong-bridge-acquisition/",
+     "https://dayakdaily.com/rm28-8-mln-batang-sadong-bridge-to-transform-connectivity-rural-economy-by-2028/"
+    ],
+    "date": "2026-12-26",
+    "photo": 1,
+    "evidence": [
+     "UKAS · Survey dates, title status and compensation recipients.",
+     "UKAS · Groundbreaking and villages along the proposed route.",
+     "Sarawak Tribune · Details of the acquisition awards.",
+     "DayakDaily · Approach roads, route and expected completion."
+    ]
+   }
+  ],
+  "headline": "Six months of rent promised. What help can Kuching tenants apply for?",
+  "description": "A family of nine was offered a flat and six months of rent. A separate change to Sarawak’s income test could help other tenants who narrowly missed out.",
+  "focus": [
+   "Court report",
+   "Land acquisition",
+   "Sarawak archive"
+  ],
+  "order": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "cover": 0
+ }
 }

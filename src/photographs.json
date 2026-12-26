@@ -119,6 +119,14 @@
    "source": "https://commons.wikimedia.org/wiki/File:Jalan_Raja_Muda_Musa,_Kampong_Bharu_(220813).jpg",
    "license": "CC BY-SA 4.0",
    "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "dispatch": {
+   "author": "*angys*",
+   "source": "https://commons.wikimedia.org/wiki/File:Nadiputra_Autonomous_Electric_Bus_P113_(JVU_5069)_at_MRT_Putrajaya_Sentral_(261007)_04.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "caption": "A P113 trial bus at Putrajaya Sentral, October 2026. The P108 also serves this interchange.",
+   "file": "view-dispatch.webp"
   }
  },
  "selangor": {
@@ -241,6 +249,14 @@
    "source": "https://commons.wikimedia.org/wiki/File:Shaftsburry_Square_Cyberjaya.jpg",
    "license": "CC BY-SA 4.0",
    "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "dispatch": {
+   "author": "*angys*",
+   "source": "https://commons.wikimedia.org/wiki/File:Shah_Alam_KTM_Station_outview_(240707)_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "caption": "Shah Alam KTM station, July 2024",
+   "file": "view-dispatch.webp"
   }
  },
  "johor": {
@@ -363,6 +379,14 @@
    "source": "https://commons.wikimedia.org/wiki/File:Jalan_Petrie,_Muar_20221222_093514.jpg",
    "license": "CC0",
    "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "dispatch": {
+   "author": "Chongkian",
+   "source": "https://commons.wikimedia.org/wiki/File:Kulai_Bus_Terminal.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "caption": "Kulai bus terminal, Johor, June 2016. Archive view",
+   "file": "view-dispatch.webp"
   }
  },
  "negeri-sembilan-melaka": {
@@ -471,12 +495,12 @@
    "link": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "rent-or-buy-comparison": {
-   "file": "view-rent-or-buy-comparison.webp",
-   "caption": "The riverfront in Melaka",
-   "author": "Engin Akyurt - Pixabay",
-   "source": "https://commons.wikimedia.org/wiki/File:Melaka_(Malacca)_River.jpg",
-   "license": "CC0",
-   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+   "author": "Chongkian",
+   "source": "https://commons.wikimedia.org/wiki/File:Klebang.JPG",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "caption": "Klebang, Melaka, July 2015. This archive street view predates the handovers",
+   "file": "view-rent-or-buy-comparison.webp"
   },
   "new": {
    "file": "view-new.webp",
@@ -485,6 +509,14 @@
    "source": "https://commons.wikimedia.org/wiki/File:Jasin_Town.JPG",
    "license": "CC BY-SA 4.0",
    "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "dispatch": {
+   "author": "*angys*",
+   "source": "https://commons.wikimedia.org/wiki/File:Seremban_Railway_Station_(220709).jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "caption": "Seremban railway station, July 2022",
+   "file": "view-dispatch.webp"
   }
  },
  "penang": {
@@ -607,6 +639,14 @@
    "source": "https://commons.wikimedia.org/wiki/File:Covered_walkway_exit_at_ferry_terminal_in_Butterworth,_Penang_-_53767770998.jpg",
    "license": "CC BY-SA 2.0",
    "link": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "dispatch": {
+   "author": "HundenvonPenang",
+   "source": "https://commons.wikimedia.org/wiki/File:Butterworth,_Seberang_Perai,_Penang_2024.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "caption": "Butterworth and its waterfront, January 2024",
+   "file": "view-dispatch.webp"
   }
  },
  "kedah-perlis": {
@@ -729,6 +769,22 @@
    "source": "https://commons.wikimedia.org/wiki/File:Langkawi_Malaysia_Fishermens-dwelling-at-Pantai-Pasir-Hitam-02.jpg",
    "license": "CC BY-SA 3.0",
    "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "dispatch": {
+   "author": "*angys*",
+   "source": "https://commons.wikimedia.org/wiki/File:Kulim_Hi-Tech_(220816).jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "caption": "The approach to Kulim Hi-Tech Park, August 2022",
+   "file": "view-dispatch.webp"
+  },
+  "extra": {
+   "file": "view-extra.webp",
+   "caption": "Central Kangar, Perlis, 2019",
+   "author": "Chongkian",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Kangar_%282019%29.jpg"
   }
  },
  "perak": {
@@ -851,6 +907,14 @@
    "source": "https://commons.wikimedia.org/wiki/File:Downtown_Ipoh,_Perak,_Malaysia.jpg",
    "license": "CC0",
    "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "dispatch": {
+   "author": "Fairuskhafiz",
+   "source": "https://commons.wikimedia.org/wiki/File:City_Hall_Building_by_Fairus_Khafiz.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "caption": "Ipoh Town Hall, April 2014. A civic landmark in the state capital",
+   "file": "view-dispatch.webp"
   }
  },
  "east-coast": {
@@ -973,6 +1037,14 @@
    "source": "https://commons.wikimedia.org/wiki/File:Kuantan_-_view_from_Menara_188_at_blue_hour_-_May_2024.jpg",
    "license": "CC BY-SA 4.0",
    "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "dispatch": {
+   "author": "Slleong",
+   "source": "https://commons.wikimedia.org/wiki/File:Kuantan_River_2.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "caption": "The Kuantan River beside Kuantan 188, July 2022. A view of the river in ordinary conditions",
+   "file": "view-dispatch.webp"
   }
  },
  "sabah-labuan": {
@@ -1089,12 +1161,28 @@
    "link": "https://creativecommons.org/licenses/by/2.0/"
   },
   "new": {
-   "file": "view-new.webp",
-   "caption": "Buhavan Square in Donggongon, Penampang district, Sabah, 2012",
-   "author": "CEphoto, Uwe Aranas",
-   "source": "https://commons.wikimedia.org/wiki/File:Penampang_Sabah_TownView-03.jpg",
-   "license": "CC BY-SA 3.0",
-   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+   "author": "Wiki Farazi",
+   "source": "https://commons.wikimedia.org/wiki/File:Jalan_Penampang,_Kota_Kinabalu_20260503_135309.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "caption": "Jalan Penampang, Kota Kinabalu, May 2026",
+   "file": "view-new.webp"
+  },
+  "dispatch": {
+   "author": "Afzan.azam.98",
+   "source": "https://commons.wikimedia.org/wiki/File:Tawau_Signboard_2025.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "caption": "Tawau, Sabah, December 2025. The town sign near the waterfront",
+   "file": "view-dispatch.webp"
+  },
+  "extra": {
+   "author": "Wiki Farazi",
+   "source": "https://commons.wikimedia.org/wiki/File:KK_Times_Square,_Kota_Kinabalu_20260504_115417.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "caption": "KK Times Square, Kota Kinabalu, May 2026",
+   "file": "view-extra.webp"
   }
  },
  "sarawak": {
@@ -1131,12 +1219,12 @@
    "link": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "local-markets": {
-   "file": "view-local-markets.webp",
-   "caption": "Kuching skyline, Sarawak, 2012",
-   "author": "chipmunk_1",
-   "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_Kuching.jpg",
-   "license": "CC BY-SA 2.0",
-   "link": "https://creativecommons.org/licenses/by-sa/2.0/"
+   "author": "Medelam",
+   "source": "https://commons.wikimedia.org/wiki/File:Riverbank_Suites_in_Kuching_(2024).jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "caption": "Riverbank Suites in Kuching, July 2024. A city view for the district comparison.",
+   "file": "view-dispatch.webp"
   },
   "commercial": {
    "file": "view-commercial.webp",
@@ -1163,12 +1251,12 @@
    "link": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "development-land": {
-   "file": "view-development-land.webp",
-   "caption": "Bintulu panorama, Sarawak, 2022",
-   "author": "Universiti Malaysia Sarawak Malaysia from Kuching, Malaysia",
-   "source": "https://commons.wikimedia.org/wiki/File:Panorama_view_of_Bintulu,_Sarawak,_Malaysia.jpg",
-   "license": "CC BY 2.0",
-   "link": "https://creativecommons.org/licenses/by/2.0/"
+   "file": "view-local-markets.webp",
+   "caption": "Kuching skyline, Sarawak, 2012",
+   "author": "chipmunk_1",
+   "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_Kuching.jpg",
+   "license": "CC BY-SA 2.0",
+   "link": "https://creativecommons.org/licenses/by-sa/2.0/"
   },
   "housing-stock": {
    "file": "view-housing-stock.webp",
@@ -1195,12 +1283,12 @@
    "link": "https://creativecommons.org/licenses/by-sa/2.0/"
   },
   "daily-life-home-search-sarawak": {
-   "file": "view-daily-life-home-search-sarawak.webp",
-   "caption": "A shopfront at Third Mile Maong Bazaar, Kuching, 2025",
-   "author": "Esther Siaw",
-   "source": "https://commons.wikimedia.org/wiki/File:H_%26_L_Supermarket_Third_Mile_Maong_Bazaar_old_counterpart_2025.jpg",
-   "license": "CC BY 4.0",
-   "link": "https://creativecommons.org/licenses/by/4.0/"
+   "author": "Thomas Quine",
+   "source": "https://commons.wikimedia.org/wiki/File:Kuching_housing_panorama_(26494524310).jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/",
+   "caption": "Kuching housing, September 2015. Archive panorama by Thomas Quine. The family and the offered flat are not pictured",
+   "file": "view-daily-life-home-search-sarawak.webp"
   },
   "verify-utilities-sarawak": {
    "file": "view-verify-utilities-sarawak.webp",
@@ -1217,6 +1305,14 @@
    "source": "https://commons.wikimedia.org/wiki/File:Bintulu_-_Downtown.JPG",
    "license": "CC BY-SA 3.0",
    "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "dispatch": {
+   "file": "view-development-land.webp",
+   "caption": "Bintulu panorama, Sarawak, 2022",
+   "author": "Universiti Malaysia Sarawak Malaysia from Kuching, Malaysia",
+   "source": "https://commons.wikimedia.org/wiki/File:Panorama_view_of_Bintulu,_Sarawak,_Malaysia.jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/"
   }
  }
 }
