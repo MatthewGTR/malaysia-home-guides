@@ -5,8 +5,9 @@ root=pathlib.Path(__file__).resolve().parents[1]
 src=root/'src'; out=root
 regions=json.loads((src/'regions.json').read_text())
 from html import escape as e
-from regional_designs import home, article, editions, path, SPONSOR, head as region_head, header as region_header, footer as region_footer
-from market import MARKET, page
+from regional_designs import editions, path, SPONSOR
+from market import MARKET
+from editions import front,inside
 editions(regions)
 def write(p,s):
     p.parent.mkdir(parents=True,exist_ok=True); p.write_text(s,encoding='utf-8')
@@ -27,12 +28,12 @@ def directory():
 def build():
     out.mkdir(exist_ok=True); write(out/'.nojekyll',''); write(out/'index.html',directory()); (out/'assets').mkdir(exist_ok=True); shutil.copy(src/'site.css',out/'assets/site.css')
     for r in regions:
-        d=out/r['slug']; (d/'assets').mkdir(parents=True,exist_ok=True); write(d/'assets/site.css',(src/'regional-base.css').read_text()+'\n'+(src/'themes'/f'{r["slug"]}.css').read_text()+'\n'+(src/'market.css').read_text()); write(d/'index.html',home(r))
+        d=out/r['slug']; (d/'assets').mkdir(parents=True,exist_ok=True); write(d/'assets/site.css',(src/'regional-base.css').read_text()+'\n'+(src/'themes'/f'{r["slug"]}.css').read_text()+'\n'+(src/'market.css').read_text()+'\n'+(src/'editions.css').read_text()); write(d/'index.html',front(r))
         for item in MARKET[r['slug']]:
-            write(d/'market'/(item['slug']+'.html'),page(r,item,region_head,region_header,region_footer))
+            write(d/'market'/(item['slug']+'.html'),inside(r,item))
         image=src/'images'/f'{r["slug"]}.jpg'
         if not image.is_file(): raise RuntimeError(f'Missing image: {image}')
         shutil.copy(image,d/'assets/hero.jpg')
-        for a in r['articles']+r['archive']: write(d/path(a),article(r,a))
+        for a in r['articles']+r['archive']: write(d/path(a),inside(r,a))
     print(f'Generated {len(regions)} independent regional homepages, {sum(len(r["articles"]) for r in regions)} stories, 100 market articles, 20 archived guides and a directory.')
 if __name__=='__main__': build()

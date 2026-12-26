@@ -61,4 +61,17 @@ try:
         with urllib.request.urlopen(url) as resp: assert resp.status==200 and b'<h1>' in resp.read()
 finally:
     server.shutdown();server.server_close()
-print(f'PASS: {count} served HTML files; {links} valid local links/assets; {images} images with alt text; 20 distinct article titles.')
+
+market=json.loads((root/'src/market.json').read_text())
+assert len(market)==10 and all(len(group)==10 for group in market.values())
+stories=sum(market.values(),[])
+for field in ('title','deck'):
+    assert len({a[field].casefold().strip() for a in stories})==100,field
+paragraphs=[p.casefold().strip() for a in stories for h,p in a['sections']]
+assert len(paragraphs)==len(set(paragraphs))
+for region in market:
+    items=list((root/region).glob('*/*.html'))
+    assert len(items)==14
+    assert len({p.read_text().split('class="spread ')[1].split('"')[0] for p in items})==14
+charts=sum(p.read_text().count('<figure class="plot">') for p in root.glob('*/market/*.html'))
+print(f'PASS: {count} served pages, {links} local links/assets, 100 unique market stories, {charts} article charts.')

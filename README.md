@@ -32,3 +32,5 @@ Maintain genuinely distinct local content. Verify factual, regulatory and financ
 The local photo pairs live in each regional assets folder as town-1.jpg and town-2.jpg. Retain the photographer, Wikimedia Commons file link and individual photo licence in src/photos.json. Display crops use CSS.
 
 Market articles and chart data are in src/market.json. Source workbooks are linked per story. Q3 2026 figures are preliminary. Update reporting periods, bylines, publication dates, numbers and analysis together.
+
+Regional layouts and story selection live in scripts/editions.py and src/editions.css. Run python3 scripts/build.py followed by python3 scripts/validate.py to check links, the 14 article layouts per region and duplicate market copy.
