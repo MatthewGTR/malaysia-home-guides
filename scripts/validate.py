@@ -5,7 +5,16 @@ from urllib.parse import urlparse, unquote
 import json, threading, urllib.request
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from functools import partial
-ROOT=Path(__file__).resolve().parents[1]
+import tempfile, shutil
+from build import build,regions as publications
+from standalone import export
+from check_isolation import run as isolation
+REPO=Path(__file__).resolve().parents[1]
+workspace=tempfile.TemporaryDirectory()
+ROOT=Path(workspace.name)/'local'
+build(ROOT,local=True)
+shutil.copytree(REPO/'src',ROOT/'src',ignore=shutil.ignore_patterns('images'))
+
 class Parse(HTMLParser):
     def __init__(self):
         super().__init__(); self.tags=[]; self.ids=set()
@@ -158,3 +167,26 @@ for region,group in photos.items():
     home=(ROOT/region/'index.html').read_text()
     assert home.count('<img ')==12 and '<svg class="print"' not in home
 print('PASS: 150 distinct licensed photographs, local copies, alt text, source links and article credits.')
+
+hosts=json.loads((REPO/'src/origins.json').read_text())
+directory=(REPO/'index.html').read_text()
+from urllib.parse import urljoin
+assert len(set(hosts.values()))==10
+for edition in publications:
+    key=edition['slug']
+    origin=hosts[key]
+    dest=Path(workspace.name)/key
+    export(key,origin,dest)
+    isolation(dest,origin)
+    assert f'href="{origin}/"' in directory
+    assert json.dumps(origin) in directory
+    for page in dest.rglob('*.html'):
+        rel=page.relative_to(dest)
+        url=urljoin(origin,'/' if rel.name=='index.html' else str(rel))
+        old=(REPO/key/rel).read_text()
+        assert f'<link rel="canonical" href="{url}">' in old
+        assert f'content="0;url={url}"' in old and f'href="{url}"' in old
+        assert 'location.replace(' in old and 'location.hash' in old
+        assert '<article ' not in old and 'github.io' not in old
+print('PASS: 160 legacy URLs forward to the correct independent pages.')
+workspace.cleanup()

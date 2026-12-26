@@ -4,11 +4,12 @@ from regional_designs import path,PHOTOS
 from market import MARKET
 import json, re
 
-def directory_body(regions):
+def directory_body(regions,hosts):
     cards,credits,index=[],[],[]
     for r in regions:
         name=r['name']
         slug=r['slug']
+        origin=hosts.get(slug,slug)
         photo=PHOTOS[slug][(r['articles']+r['archive'])[r['order'][0]]['slug']]
         x=photo
         title=x['caption']
@@ -21,8 +22,8 @@ def directory_body(regions):
             # Casefold and group the terms for compact, client-side keyword search.
             idx=' '.join(sorted(set(re.findall(r"[a-z0-9]+",text.replace(',','').lower()))))
             records.append([item['title'],item['category'],url,idx])
-        index.append(dict(slug=slug,publication=r['publication'],name=name,records=records))
-        cards.append(f'<a class="regioncard" data-region="{e(name+" "+r["areas"],quote=True)}" href="{slug}/"><img src="{slug}/assets/{x["file"]}" alt="{e(title)}" fetchpriority="low"><div class="regioncontent"><span class="category">{e(r["publication"])}</span><h2>{e(name)}</h2><p>{e(r["headline"])}</p><span class="readmore">Explore this edition →</span></div></a>')
+        index.append(dict(slug=slug,origin=origin,publication=r['publication'],name=name,records=records))
+        cards.append(f'<a class="regioncard" data-region="{e(name+" "+r["areas"],quote=True)}" href="{e(origin)}/"><img src="{slug}/assets/{x["file"]}" alt="{e(title)}" fetchpriority="low"><div class="regioncontent"><span class="category">{e(r["publication"])}</span><h2>{e(name)}</h2><p>{e(r["headline"])}</p><span class="readmore">Explore this edition →</span></div></a>')
     data=json.dumps(index,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
     return f'''<header class="topbar"><nav class="nav shell" aria-label="Main navigation"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">M</span><span><span class="brand-title">MALAYSIA PROPERTY PRESS</span><span class="brand-sub">10 regional publications</span></span></a><div class="nav-links"><a href="#regions">Find a story</a></div></nav></header>
     <main class="shell"><section class="directoryhero"><span class="label">Local property news</span><h1>What’s happening on your street?</h1>
@@ -53,7 +54,7 @@ SEARCH='''<script>
           const h=normal(title),text=h+' '+body;
           if(q==='data stories'?!url.startsWith('insights/'):!match(normal(books[i].name+" "+books[i].publication)+' '+text))return;
           const score=(h.includes(q)?12:0)+(match(h)?4:0)+(match(text)?2:0)+(url.startsWith('market/')?0:1);
-          hits.push({score,title,category,href:books[i].slug+'/'+url,pub:books[i].publication});
+          hits.push({score,title,category,href:books[i].origin+'/'+url,pub:books[i].publication});
           regionMatch=true;
         });
       }

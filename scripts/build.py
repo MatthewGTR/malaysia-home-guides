@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 from finder import directory_body
+from standalone import external_page, forward
 """Generate one portable static site per region, plus a regional directory."""
 import json, html, shutil, pathlib, re
 root=pathlib.Path(__file__).resolve().parents[1]
@@ -23,14 +24,35 @@ def minutes(a): return max(2, round(sum(len((h+' '+p).split()) for h,p in a['sec
 def card(a,href,featured=False):
     cls='guidecard featured' if featured else 'guidecard'
     return f'''<a class="{cls}" href="{link(href)}"><div><span class="category">{e(a['category'])}</span><h3>{e(a['title'])}</h3><p>{e(a['deck'])}</p></div><div class="cardfoot"><span class="meta">{minutes(a)} min read · Editorial guide</span><span class="readmore">Read guide →</span></div></a>'''
-def directory():
-    return head('Malaysia Property Press | Regional news','Local housing, land and development stories across Malaysia.','assets/site.css')+'<body>'+directory_body(regions)+footer('Regional network','./','#regions','#publisher')+'</body></html>'
-def build():
-    out.mkdir(exist_ok=True); write(out/'.nojekyll',''); write(out/'index.html',directory()); (out/'assets').mkdir(exist_ok=True); shutil.copy(src/'site.css',out/'assets/site.css')
+def directory(hosts):
+    return head('Malaysia Property Press | Regional news','Local housing, land and development stories across Malaysia.','assets/site.css')+'<body>'+directory_body(regions,hosts)+footer('Regional network','./','#regions','#publisher')+'</body></html>'
+def articles(r):
+    yield 'index.html',front(r)
+    for a in MARKET[r['slug']]:
+        yield 'market/'+a['slug']+'.html',inside(r,a)
+    for a in r['articles']+r['archive']+[r['insight']]:
+        yield path(a),inside(r,a)
+
+def build(out=root,local=False):
+    hosts=json.loads((src/'origins.json').read_text())
+    assert set(hosts)==set(r['slug'] for r in regions) and len(set(hosts.values()))==10
+    out.mkdir(exist_ok=True)
+    write(out/'.nojekyll','')
+    write(out/'index.html',directory({} if local else hosts))
+    (out/'assets').mkdir(exist_ok=True)
+    shutil.copy(src/'site.css',out/'assets/site.css')
     for r in regions:
-        d=out/r['slug']; (d/'assets').mkdir(parents=True,exist_ok=True); write(d/'assets/site.css',(src/'editions.css').read_text()); write(d/'index.html',front(r))
-        for item in MARKET[r['slug']]:
-            write(d/'market'/(item['slug']+'.html'),inside(r,item))
-        for a in r['articles']+r['archive']+[r['insight']]: write(d/path(a),inside(r,a))
-    print(f'Generated {len(regions)} independent regional homepages, {sum(len(r["articles"]) for r in regions)} stories, 100 market articles, 20 neighbourhood features, 10 official data analyses and a searchable directory.')
+        key=r['slug']
+        d=out/key
+        (d/'assets').mkdir(parents=True,exist_ok=True)
+        if local:
+            for pic in (root/key/'assets').glob('view-*.webp'):
+                shutil.copyfile(pic,d/'assets'/pic.name)
+        write(d/'assets/site.css',(src/'editions.css').read_text())
+        for rel,markup in articles(r):
+            if not local:
+                markup=forward(external_page(markup,key,hosts[key],rel))
+            write(d/rel,markup)
+    if not local:
+        print('Built the GitHub directory and 160 forwards to the ten standalone sites.')
 if __name__=='__main__': build()
