@@ -1,3 +1,4 @@
+from districts import district_view
 from html import escape as e
 from regional_designs import NEWS,PHOTOS,head,SPONSOR,sources,path
 from urllib.parse import unquote
@@ -32,7 +33,7 @@ def front(r):
     x,y,news,local,market,style,order=config(r)
     code=list(NEWS).index(r['slug'])
     a,b=r['articles'];l=[MARKET[r['slug']][j] for j in order];lead=l[0]
-    photo=1 if style in ('port','tide','signal') else 0
+    photo=1 if style=='signal' else 0
     url='news/'+a['slug']+'.html'
     main=f'''<main class="frame"><section class="opening" id="guides"><div class="splash"><span class="rubric">{e(a['category'])}</span><h1><a href="{url}">{e(r['headline'])}</a></h1><p>{e(r['description'])}</p><a class="go" href="{url}">Read story <span>↗</span></a></div>{picture(r,photo)}</section>
     <section class="duo"><div class="other">{picture(r,1-photo)}{line(b,'news/',False)}</div><div class="pick">{line(lead)}{bars(lead,style in ('port','record'))}<a class="more" href="market/{lead['slug']}.html">Explore the figures →</a></div></section>
@@ -108,5 +109,5 @@ def inside(r,a):
         source='<details><summary>Sources and reporting notes</summary>'+source+'</details>'
     more=nextreads(allitems,i,code)
     body=[('<h2>'+e(h)+'</h2>' if h else '')+'<p>'+e(p)+'</p>' for h,p in a['sections']]
-    main=f'''<main class="frame sheet"><article class="spread s{slot} {"feature" if i>=10 else "analysis"}"><div class="headline"><a class="back" href="../">{e(r["publication"])}  /</a> <span class="rubric">{e(a['category'])} · {e(period)}</span><h1>{e(a['title'])}</h1></div><div class="stand"><p>{e(a['deck'])}</p><time datetime="2026-12-26">26 December 2026</time></div><div class="visual"><div class="charts">{visual}</div></div><div class="reading"><div class="copy first">{body[0]}</div><div class="copy rest">{compare(a)}{''.join(body[1:])}</div>{source}</div><aside class="continue"><h2>Read next</h2>{more}<a class="return" href="../#{'market' if i<10 else 'guides'}">← {e(r['publication'])}</a></aside></article></main>'''
+    main=f'''<main class="frame sheet"><article class="spread s{slot} {"feature" if i>=10 else "analysis"}"><div class="headline"><a class="back" href="../">{e(r["publication"])}  /</a> <span class="rubric">{e(a['category'])} · {e(period)}</span><h1>{e(a['title'])}</h1></div><div class="stand"><p>{e(a['deck'])}</p><time datetime="2026-12-26">26 December 2026</time></div><div class="visual"><div class="charts">{visual}</div></div><div class="reading"><div class="copy first">{body[0]}</div><div class="copy rest">{compare(a)}{''.join(body[1:])}{district_view(a)}</div>{source}</div><aside class="continue"><h2>Read next</h2>{more}<a class="return" href="../#{'market' if i<10 else 'guides'}">← {e(r['publication'])}</a></aside></article></main>'''
     return shell(r,'../',a['title']+' | '+r['publication'],a['deck'],main,'inside')

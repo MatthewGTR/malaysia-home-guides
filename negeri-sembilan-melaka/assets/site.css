@@ -71,3 +71,21 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-unde
 .issue .sheet .reading .copy{min-width:0}.issue .reading .rest>p:last-child{margin-bottom:0}
 .context dt{font-size:18px}.context dd{font-size:15px}
 }
+.reading .sources ul{margin:10px 0 18px;padding:0;list-style:none}
+.reading .sources li+li{border-top:1px solid var(--line)}
+.reading .sources li{padding:8px 0}.reading .sources li a{margin:0;line-height:1.5;color:var(--accent);overflow-wrap:anywhere}
+.reading .sources li a:after{content:" ↗"}
+.issue .sheet .reading .sources p{font:14px/1.55 var(--sans);color:var(--muted);margin:0}
+.issue .lookup{margin:28px 0;padding:clamp(16px,2vw,25px);border-top:4px solid var(--accent);background:var(--wash);border-radius:0 0 min(16px,var(--round)) min(16px,var(--round));font:15px/1.4 var(--sans);text-align:left;min-width:0}
+.issue .copy .lookup h2{margin:8px 0 16px;font:750 clamp(22px,2.1vw,30px)/1.12 var(--display);text-wrap:pretty}
+.choosers:not([hidden]){display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr))}
+.lookup label{min-width:0;font-size:13px;font-weight:650}
+.lookup select{display:block;width:100%;min-width:0;min-height:44px;background:var(--paper);border:1px solid var(--line);padding:8px;border-radius:8px;color:var(--ink);font:16px var(--sans);text-overflow:ellipsis;margin-top:4px}
+.lookup select:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.lookup table{border-collapse:collapse;width:100%;text-align:right;margin:17px 0 8px;font-variant-numeric:tabular-nums;table-layout:fixed;font-size:14px}
+.lookup caption{text-align:left;font-weight:700;margin-bottom:8px;line-height:1.45;overflow-wrap:anywhere}
+.lookup th,.lookup td{padding:7px 1px;border-bottom:1px solid var(--line);line-height:1.25;overflow-wrap:anywhere}
+.lookup th:first-child{text-align:left;width:32%}.lookup th:last-child{width:39%}
+.lookup thead th{font-size:13px;vertical-align:bottom}.lookup tbody th{font-weight:400}.lookup tbody tr:last-child>*{font-weight:750;color:var(--accent)}
+.lookup .differences{display:flex;gap:8px;justify-content:space-between;margin:16px 0;font-size:13px}.lookup strong{display:block;font-size:clamp(17px,1.6vw,22px);letter-spacing:-.03em}
+.lookup small{display:block;font-size:13px;line-height:1.5}

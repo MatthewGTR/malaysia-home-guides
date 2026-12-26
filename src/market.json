@@ -193,6 +193,10 @@
         [
           "",
           "That matters when a seller hears that KL condo sales are up by a quarter. For a building outside the centre, the citywide growth rate tells a much bigger story than most of the surrounding market."
+        ],
+        [
+          "Setapak gained while Batu slipped",
+          "Even the modest gain outside the centre was uneven. Setapak added 117 condo and apartment transfers. Mukim Petaling finished on exactly 370 in both years and Batu lost 46. Someone selling in Batu could have read about a KL condo boom during a quarter when their own area recorded fewer deals."
         ]
       ]
     },
@@ -239,6 +243,10 @@
         [
           "",
           "For anyone comparing a terrace in Batu with another part of KL, there is a closer match than the runner-up in spending. Mukim Kuala Lumpur logged 192 terrace transactions, and Mukim Petaling had 189. Those streets offer a much broader sample than the centre’s 16."
+        ],
+        [
+          "Batu’s lead gets wider at ground level",
+          "Remove condo and apartment transfers from both totals and Batu leads by 484 to 173. Even that count still includes flats and vacant land. The closer you get to a specific house type, the less useful the original 137-sale margin becomes."
         ]
       ]
     },
@@ -601,7 +609,7 @@
     {
       "slug": "housing-types",
       "title": "Selangor’s quiet winner was the single-storey terrace",
-      "deck": "Taller terraces dominated the sales chart. Their single-storey neighbours accounted for most of the growth in terrace sales.",
+      "deck": "Taller terraces dominated sales. Single-storey sales rose by 264 while taller terraces lost 35.",
       "category": "Housing mix",
       "period": "Q3 2026 · Preliminary",
       "metric": "Residential transfers by type · Top 5",
@@ -641,6 +649,10 @@
         [
           "",
           "For someone specifically looking for a house without stairs, combining all terraces in one search would bury that difference. In Petaling fewer than one in six terrace sales involved a single-storey home. In Kuala Langat it was more than three in five."
+        ],
+        [
+          "The district that appeared to stand still",
+          "Hulu Selangor registered exactly 806 residential transactions in each of the two quarters a year apart. Inside that unchanged total, single-storey terraces gained 75 sales and taller terraces lost 50. A household looking for a home on one floor would have had 211 recent single-storey sales to investigate, up from 136."
         ]
       ]
     },
@@ -687,6 +699,10 @@
         [
           "",
           "One striking difference in the properties behind the totals is the detached category. Gombak recorded 159 such transactions against Klang’s 39. On a ranking of all sales Petaling still wins comfortably, but it takes the district breakdown to see what sits behind those totals."
+        ],
+        [
+          "Where the gap opened",
+          "Look just at terraces with two or three storeys. Klang went from 740 to 947 transfers while Gombak went from 690 to 523. That one category accounts for 374 of the 649 extra sales separating the districts. In condos and apartments, Gombak still led by 134."
         ]
       ]
     },
@@ -1113,6 +1129,10 @@
         [
           "",
           "That second calculation spans two official classifications. It still leaves out ordinary and low-cost flats. For someone choosing between an apartment and a terrace in JB, the most useful starting point is knowing which table contains the buildings on their shortlist."
+        ],
+        [
+          "The picture outside JB",
+          "Only 25 of Johor’s 585 residential condo and apartment sales were outside Johor Bahru district. In Kulai the count was two. An owner there looking for a comparable sale could start by checking the classification of the building. A search covering the whole state will mostly bring back addresses in JB."
         ]
       ]
     },
@@ -1159,6 +1179,10 @@
         [
           "",
           "Kulai’s increase was far more concentrated in built homes. Two- and three-storey terraces alone rose from 286 to 520 transfers. That single category explains 234 of the district’s 244 additional deals."
+        ],
+        [
+          "The view from Pontian",
+          "In Pontian, single-storey terrace sales held at 41. The count for taller terraces fell from 264 to 112. That one decline exceeded the loss of 119 sales across all residential property in the district. An owner of a single-storey terrace would have little reason to use the district decline as a measure of sales activity on their street."
         ]
       ]
     },
@@ -1610,12 +1634,16 @@
         [
           "",
           "For someone comparing a terrace sale with recent evidence, there is a large difference between having 359 transactions in a district and having 23 each in Timur Laut and Barat Daya. The island search may have to reach further back in time to find a close match."
+        ],
+        [
+          "What changed over a full year?",
+          "In Seberang Perai Utara, single-storey terraces gained 105 sales against Q3 2025 while taller terraces lost 95. Taken together, the two categories added just ten. The striking change over the year was which kind of terrace traded more often."
         ]
       ]
     },
     {
       "slug": "local-markets",
-      "title": "Timur Laut topped Penang’s table. The mainland won the quarter",
+      "title": "Timur Laut led Penang in sales. The mainland pulled ahead over three months",
       "deck": "Penang’s busiest district was on the island, but Seberang Perai accounted for 403 more residential transactions than the island’s two districts combined.",
       "category": "Local markets",
       "period": "Q3 2026 · Preliminary",
@@ -1656,6 +1684,10 @@
         [
           "",
           "The mainland’s lead also depends on what people are buying. Restrict the tally to condos and apartments and the island takes 500 of the state’s 675 transfers. The answer changes again for anyone whose search starts with a particular kind of front door."
+        ],
+        [
+          "A smaller mainland lead than a year ago",
+          "All five districts recorded fewer transfers than in Q3 2025. On the mainland the count fell from 2,548 to 2,237, while the island went from 2,066 to 1,834. The mainland’s lead widened over three months and narrowed over twelve. Both are true because the starting points differ."
         ]
       ],
       "comparison": {
@@ -2085,12 +2117,16 @@
         [
           "",
           "Kuala Muda alone accounted for 514 of Kedah’s 786 taller terrace transfers. Whether a particular development released a batch of homes or more existing owners sold up is a question for the individual sale records. A shift this concentrated deserves a closer look before anyone declares a statewide change in taste."
+        ],
+        [
+          "A second look at Kuala Muda",
+          "Against the same quarter in 2025, taller terraces were up by 251 sales and single-storey homes by 40. So the fall in single-storey activity looks different with a longer run of figures. It was the unusually busy April to June period, with 747 sales, that set such a high bar."
         ]
       ]
     },
     {
       "slug": "local-markets",
-      "title": "Kulim gained 410 residential deals. Almost half the increase was bare land",
+      "title": "Kulim gained 410 deals in three months. Nearly half the increase was bare land",
       "deck": "Kedah’s second-busiest district passed 1,000 transfers, with one vacant plot for roughly every five entries.",
       "category": "Local markets",
       "period": "Q3 2026 · Preliminary",
@@ -2131,6 +2167,10 @@
         [
           "",
           "The contrast with first-placed Kuala Muda is striking. Of its 1,552 residential transactions, just 30 were vacant plots. Leaving plots out takes the gap between the two districts from 530 transfers to 704. For businesses selling kitchens or arranging house moves, those two versions of the league table imply quite different prospects."
+        ],
+        [
+          "A different answer for a Kulim homeowner",
+          "Change the comparison to the same quarter a year ago. Kulim’s total still rose, by 210. Single-storey terrace transfers fell from 311 to 257. That leaves 54 fewer sales to compare for the owner of a single-storey house, even in a quarter when the district passed 1,000 deals."
         ]
       ]
     },
@@ -2565,6 +2605,10 @@
         [
           "",
           "For a household looking for a home without internal stairs, Kinta offers the greater number of recent sales to study. Manjung offers a higher concentration. Those are different advantages when you are trying to narrow down a search."
+        ],
+        [
+          "A third district worth checking",
+          "Kerian recorded 105 single-storey terraces against 44 taller ones. A year earlier the corresponding figures were 66 and 34. The district added 53 residential transactions overall, and those two categories together supplied 49 of them."
         ]
       ],
       "comparison": {
@@ -2636,6 +2680,10 @@
         [
           "",
           "By the latest quarter Larut Matang ranked third in Perak, behind Kinta and Manjung. That fall from second place might sound ominous for a homeowner preparing to sell. But the extraordinary feature of the comparison was how much empty land had changed hands a year earlier."
+        ],
+        [
+          "A mirror image in Kinta",
+          "Kinta gained 322 residential transactions. Of those, 193 came from the rise in vacant plot transfers. Remove plots in both districts and Kinta still grew, by 129 deals, while Larut Matang gained 43. The apparent contrast between a rising market and a collapsing one disappears."
         ]
       ]
     },
@@ -3021,6 +3069,10 @@
         [
           "A different comparison for apartment hunters",
           "The geography changes again for someone who wants a condo or apartment. Of 185 transfers in that category, 165 were in Melaka Tengah, 20 in Alor Gajah and none in Jasin. The figures count completed transactions in the quarter. They cannot tell us how many people wanted a particular layout and failed to find one. They do tell a buyer where there is a deeper pool of recent sales to compare."
+        ],
+        [
+          "Jasin’s lead has narrowed",
+          "A year earlier, Jasin recorded 834 taller terraces and 457 single-storey homes. The gap was then 377 sales, almost four times the latest margin. A homeowner comparing the two layouts should know that the gap closed because the taller category lost sales faster. Both counts fell."
         ]
       ]
     },
@@ -3063,6 +3115,10 @@
         [
           "The district that nearly doubled its apartment count",
           "Seremban’s apparent stability also masks a change. Its condo and apartment tally jumped from 82 to 179, more than doubling even as the district total edged down. A seller using the district’s overall growth rate would miss that change completely. The next useful comparison is how many of those apartments were in the same building or price range as the one being sold."
+        ],
+        [
+          "The change beyond Port Dickson",
+          "Rembau’s single-storey terrace count fell from 156 to 79. In Jempol it climbed from 81 to 105. The two districts switched places in a year, a change that disappears when every Negeri Sembilan terrace is lumped into one figure."
         ]
       ]
     },
@@ -3532,6 +3588,10 @@
         [
           "",
           "The gap between detached homes and all terraces had stood at 120 a year earlier. It narrowed even as detached sales rose. The surge on one floor was enough to bring the two much closer together."
+        ],
+        [
+          "The jump in Pasir Puteh",
+          "Pasir Puteh went from 19 to 60 single-storey terrace transfers. Those 41 additional sales accounted for a third of the statewide gain. In Machang the count fell from 25 to 12 even as the district added 87 residential deals overall. Vacant plots alone added 90 there."
         ]
       ]
     },
@@ -3578,6 +3638,10 @@
         [
           "",
           "Switch the search to a condo or apartment and the map changes again. Kuala Terengganu accounted for 21 of the state’s 22 transfers in that category. Kemaman had the remaining one."
+        ],
+        [
+          "Why Kemaman looks quieter than it was for terraces",
+          "Kemaman lost 43 residential transactions overall in a year. Condo and apartment transfers alone dropped by 48, from 49 to one. Single-storey terraces climbed from 114 to 160. For a household looking for one of those terraces, the pool of recent sales actually grew."
         ]
       ]
     },
@@ -3979,6 +4043,10 @@
         [
           "",
           "That result might surprise someone shopping for a home in Kota Kinabalu. Their local market genuinely ran in the opposite direction."
+        ],
+        [
+          "From zero sales to nine",
+          "Tawau recorded no condo or apartment transfers in Q3 2025. The latest nine provide some evidence for a comparison, but a percentage growth rate from zero is undefined. Even a single sale in a very different building could change the picture in such a small group."
         ]
       ]
     },
@@ -4025,6 +4093,10 @@
         [
           "",
           "Those gains were widespread across the table. The grouping leaves open how much of the increase reached each individual town, especially around Sandakan."
+        ],
+        [
+          "One sale apart, different houses underneath",
+          "The Penampang and Putatan group gained 14 detached house transactions. The group that includes Sandakan recorded exactly 14 in each year. For a detached house seller, the nearly identical growth in total sales hides a large difference in how many comparable transactions might be available."
         ]
       ]
     },
@@ -4401,7 +4473,7 @@
     },
     {
       "slug": "housing-types",
-      "title": "Sibu went upstairs. Miri stayed on one floor",
+      "title": "In Sibu, taller terraces outsold single-storey homes nearly four to one",
       "deck": "The two leading terrace categories accounted for 1,262 Sarawak sales. Which one came first depended heavily on the division.",
       "category": "Housing mix",
       "period": "Q3 2026 · Preliminary",
@@ -4442,6 +4514,10 @@
         [
           "",
           "A family planning to sell a single-storey terrace in Miri can therefore see a different market from the one described by the state ranking. Even in Miri, sales only show what buyers and sellers actually traded. How many of each type were on offer remains an open question."
+        ],
+        [
+          "Miri’s margin is shrinking",
+          "Miri’s single-storey lead fell from 66 to 34 in a year. Both types gained sales. Taller terraces added 48 against 16 for single-storey homes. In Sibu the lead widened for the opposite reason. Both categories lost sales, with single-storey homes losing four more than taller ones."
         ]
       ]
     },
@@ -4488,6 +4564,10 @@
         [
           "",
           "So two people scanning the same property register could come away with quite different impressions of how much of Sarawak’s housing market revolves around Kuching. The type of home they are looking for goes a long way towards explaining why."
+        ],
+        [
+          "How a share grows when sales fall",
+          "Kuching recorded three fewer condo and apartment transfers than a year earlier, slipping from 182 to 179. Outside Kuching, the count fell from 55 to 47. That was enough to lift Kuching’s share from 77% to 79%. A larger share of the market came with fewer transactions."
         ]
       ],
       "comparison": {

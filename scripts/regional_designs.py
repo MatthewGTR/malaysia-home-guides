@@ -18,8 +18,9 @@ def path(a):
     return ('news/' if 'sources' in a else 'guides/')+a['slug']+'.html'
 def sources(a):
     if 'sources' not in a:return ''
-    links=''.join(f'<li><a href="{e(url)}">{e(urlparse(url).hostname.removeprefix("www."))}</a></li>' for url in a['sources'])
-    return f'<section class="sources"><ul>{links}</ul><p>Based on published reporting. The date above is our publication date. Events are described as reported at the time.</p></section>'
+    assert len(a['sources'])==len(a['evidence'])
+    links=''.join(f'<li><a href="{e(url)}">{e(label)}</a></li>' for url,label in zip(a['sources'],a['evidence']))
+    return f'<section class="sources"><ul>{links}</ul><p>We reviewed published records and local coverage. Residents’ accounts come from the outlets credited here. The date above is the publication date of our analysis.</p></section>'
 
 
 DESIGNS = {

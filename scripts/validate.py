@@ -94,3 +94,22 @@ for page,soup in cache.items():
     assert all((page.parent/u).resolve()!=page and (page.parent/u).resolve().is_relative_to(page.parent.parent) for u in suggestions)
     if page.parent.name!='guides':assert '<details><summary>Sources and reporting notes</summary>' in raw
 print(f'PASS: {len(all_stories)} distinct stories, {len(copy)} unique paragraphs, two local recommendations per story.')
+
+# A region can use different state tables for its housing and district articles.
+districts=json.loads((root/'src/districts.json').read_text())
+for item in districts.values():
+    counts=item['values']
+    assert len(counts)==14 and len(item['areas'])==len(set(item['areas']))
+    assert all(len(row)==len(item['areas']) for row in counts)
+    for area in zip(*counts):
+        assert all(len(series)==3 and all(isinstance(n,int) and n>=0 for n in series) for series in area)
+        assert list(map(sum,zip(*area[1:])))==area[0],(item['place'],area)
+for region,items in market.items():
+    for a in items:
+        if a['slug'] in ('housing-types','local-markets'):
+            assert a['links'][0] in districts
+            raw=(root/region/'market'/(a['slug']+'.html')).read_text()
+            assert raw.count('class="lookup"')==1 and raw.count('<select ')==2
+    for item in news[region]['articles']:
+        assert len(item['evidence'])==len(item['sources']) and all(item['evidence'])
+print('PASS: source notes and district totals reconciled across',sum(len(d['areas']) for d in districts.values()),'reporting areas.')
