@@ -18,8 +18,8 @@ def path(a):
     return ('news/' if 'sources' in a else 'guides/')+a['slug']+'.html'
 def sources(a):
     if 'sources' not in a:return ''
-    links=''.join(f'<li><a href="{e(url)}">{e(urlparse(url).hostname.removeprefix("www."))} · Read the report ↗</a></li>' for url in a['sources'])
-    return f'<section class="sources"><h2>Sources</h2><ul>{links}</ul><p>Based on published reporting. The date above is our publication date. Events are described as reported at the time.</p></section>'
+    links=''.join(f'<li><a href="{e(url)}">{e(urlparse(url).hostname.removeprefix("www."))}</a></li>' for url in a['sources'])
+    return f'<section class="sources"><ul>{links}</ul><p>Based on published reporting. The date above is our publication date. Events are described as reported at the time.</p></section>'
 
 
 DESIGNS = {

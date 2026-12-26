@@ -3,7 +3,7 @@
     {
       "slug": "house-prices",
       "title": "Kuala Lumpur clears RM830,000",
-      "deck": "The capital gained RM9,426 in a year. Go back one more September and the gain was RM5,455.",
+      "deck": "The capital gained RM9,426 in a year. Go back another year and the gain was RM5,455.",
       "category": "House prices",
       "period": "Q3 2026 · Preliminary",
       "metric": "Kuala Lumpur · All-house price, RM",
@@ -180,7 +180,7 @@
     {
       "slug": "commercial",
       "title": "KL commercial deals fell while the money grew",
-      "deck": "Start with last September and the capital looks quieter. Start with June and it looks like a recovery.",
+      "deck": "Start with Q3 2025 and the capital looks quieter. Start with Q2 and it looks like a recovery.",
       "category": "Commercial property",
       "period": "Q3 2026 · Preliminary",
       "metric": "Commercial transactions",
@@ -206,8 +206,8 @@
       ],
       "sections": [
         [
-          "The June turning point",
-          "The quarterly count climbed by 115 while value rose by about RM813 million. September’s RM3.39 billion even exceeded the previous September’s result, despite 182 fewer contracts. The figures leave the identity of the biggest buyers open."
+          "The Q2 turning point",
+          "The quarterly count climbed by 115 while value rose by about RM813 million. Q3’s RM3.39 billion even exceeded the previous Q3’s result, despite 182 fewer contracts. The figures leave the identity of the biggest buyers open."
         ],
         [
           "",
@@ -245,7 +245,7 @@
       "sections": [
         [
           "What one deal was worth",
-          "The arithmetic mean fell from about RM6.51 million to RM2.82 million. June’s 31 deals had already averaged roughly RM2.87 million. The latest quarter looks much closer to June on that measure than the year-on-year swing suggests."
+          "The arithmetic mean fell from about RM6.51 million to RM2.82 million. Q2’s 31 deals had already averaged roughly RM2.87 million. The latest quarter looks much closer to Q2 on that measure than the year-on-year swing suggests."
         ],
         [
           "",
@@ -294,7 +294,7 @@
     {
       "slug": "development-land",
       "title": "KL development land changed hands just once more than a year ago",
-      "deck": "June’s 48 land deals carried more money than September’s 62. How did the smaller group end up ahead?",
+      "deck": "Q2’s 48 land deals carried more money than Q3’s 62. How did the smaller group end up ahead?",
       "category": "Development land",
       "period": "Q3 2026 · Preliminary",
       "metric": "Development land transactions",
@@ -321,7 +321,7 @@
       "sections": [
         [
           "A very expensive middle quarter",
-          "At about RM17.9 million per transfer, the June average was close to double September’s RM9 million. Comparing September with the same quarter a year earlier tells a milder story. The number rose from 61 to 62 while value increased about 20%."
+          "At about RM17.9 million per transfer, the Q2 average was close to double Q3’s RM9 million. Comparing Q3 with the same quarter a year earlier tells a milder story. The number rose from 61 to 62 while value increased about 20%."
         ],
         [
           "",
@@ -404,7 +404,7 @@
     },
     {
       "slug": "below-300k",
-      "title": "Selangor’s lower price band bounced back after June",
+      "title": "Selangor’s lower price band bounced back after Q2",
       "deck": "An extra 887 transfers below the threshold in a single quarter sound dramatic. The annual comparison comes down to 68.",
       "category": "RM300k threshold",
       "period": "Q3 2026 · Preliminary",
@@ -428,7 +428,7 @@
       "sections": [
         [
           "The denominator changed too",
-          "In June, 3,967 of 11,719 deals met the ceiling. By September that was 4,854 of 14,875. The rebound in total activity was strong enough to push the lower band’s share down from 33.9% to 32.6% even as its count rose."
+          "In Q2, 3,967 of 11,719 deals met the ceiling. By Q3 that was 4,854 of 14,875. The rebound in total activity was strong enough to push the lower band’s share down from 33.9% to 32.6% even as its count rose."
         ],
         [
           "",
@@ -548,7 +548,7 @@
     {
       "slug": "commercial",
       "title": "Selangor’s commercial slowdown was steeper in ringgit",
-      "deck": "Selangor’s shop and office market recorded 318 more contracts than in June. The combined bill still fell.",
+      "deck": "Selangor’s shop and office market recorded 318 more contracts than in Q2. The combined bill still fell.",
       "category": "Commercial property",
       "period": "Q3 2026 · Preliminary",
       "metric": "Commercial transactions",
@@ -586,7 +586,7 @@
     {
       "slug": "industrial",
       "title": "Selangor factories and industrial land drew almost RM4 billion",
-      "deck": "Almost as much money moved through Selangor industrial property as last September, with far fewer signatures.",
+      "deck": "Almost as much money moved through Selangor industrial property as in Q3 2025, with far fewer signatures.",
       "category": "Industrial property",
       "period": "Q3 2026 · Preliminary",
       "metric": "Industrial transactions",
@@ -612,8 +612,8 @@
       ],
       "sections": [
         [
-          "The June comparison is revealing",
-          "The average deal was about RM5.40 million in June and RM5.35 million in September. The larger shift happened against last year’s roughly RM4.53 million. Reading only the annual change could make a recent period of relative stability look like a sudden jump."
+          "The Q2 comparison is revealing",
+          "The average deal was about RM5.40 million in Q2 and RM5.35 million in Q3. The larger shift happened against last year’s roughly RM4.53 million. Reading only the annual change could make a recent period of relative stability look like a sudden jump."
         ],
         [
           "",
@@ -624,7 +624,7 @@
     {
       "slug": "agricultural",
       "title": "Selangor’s agricultural market lost 61 transfers",
-      "deck": "More than RM205 million separated June and September in Selangor’s agricultural market.",
+      "deck": "More than RM205 million separated Q2 and Q3 in Selangor’s agricultural market.",
       "category": "Agricultural land",
       "period": "Q3 2026 · Preliminary",
       "metric": "Agricultural transactions",
@@ -651,7 +651,7 @@
       "sections": [
         [
           "The direction depends on the measure",
-          "From June to September the number rose from 855 to 1,049, yet the average transfer fell from around RM660,000 to RM342,000. A parcel-by-parcel breakdown could tell us whether smaller plots, different districts or different land uses explain the swing."
+          "From Q2 to Q3 the number rose from 855 to 1,049, yet the average transfer fell from around RM660,000 to RM342,000. A parcel-by-parcel breakdown could tell us whether smaller plots, different districts or different land uses explain the swing."
         ],
         [
           "",
@@ -689,7 +689,7 @@
       "sections": [
         [
           "The price of an average transfer",
-          "Spread the money across the contracts and last September comes to roughly RM2.73 million per deal. The latest figure is about RM904,000. A land registry could record a large site as one sale or several smaller titles, with very different results for that calculation."
+          "Spread the money across the contracts and Q3 2025 comes to roughly RM2.73 million per deal. The latest figure is about RM904,000. A land registry could record a large site as one sale or several smaller titles, with very different results for that calculation."
         ],
         [
           "",
@@ -762,11 +762,11 @@
       "sections": [
         [
           "How quickly the gap closed",
-          "The distance was RM53,355 in 2024 and RM27,469 in 2025. In the latest September quarter it had narrowed again. A straight line through those three observations would miss the slowdown in the second year, so the series gives no firm date for crossing the mark."
+          "The distance was RM53,355 in 2024 and RM27,469 in 2025. In the latest third quarter it had narrowed again. A straight line through those three observations would miss the slowdown in the second year, so the series gives no firm date for crossing the mark."
         ],
         [
           "",
-          "The gap to RM500,000 narrowed to RM12,035. The annual increase was smaller than the one recorded between the two earlier September quarters."
+          "The gap to RM500,000 narrowed to RM12,035. The annual increase was smaller than the one recorded between the two earlier third quarters."
         ]
       ]
     },
@@ -800,7 +800,7 @@
         ],
         [
           "A change in the mix",
-          "The lower bands represented 33.6% of all residential activity last September and 38.1% this September. A family browsing completed homes should take care with that figure. Johor also counted 1,236 vacant residential plots across all price bands."
+          "The lower bands represented 33.6% of all residential activity in Q3 2025 and 38.1% in Q3 2026. A family browsing completed homes should take care with that figure. Johor also counted 1,236 vacant residential plots across all price bands."
         ]
       ]
     },
@@ -915,7 +915,7 @@
     {
       "slug": "commercial",
       "title": "Johor commercial transactions jumped by 545. Why did value fall?",
-      "deck": "Johor signed 485 more commercial deals than in June. Only about RM114 million separated the two quarters.",
+      "deck": "Johor signed 485 more commercial deals than in Q2. Only about RM114 million separated the two quarters.",
       "category": "Commercial property",
       "period": "Q3 2026 · Preliminary",
       "metric": "Commercial transactions",
@@ -942,7 +942,7 @@
       "sections": [
         [
           "What the extra activity bought",
-          "Across the full market, average value fell from roughly RM1.41 million per deal in June to RM1.20 million in September. That helps explain why a busy sales office might experience the quarter differently from an owner selling a large commercial building."
+          "Across the full market, average value fell from roughly RM1.41 million per deal in Q2 to RM1.20 million in Q3. That helps explain why a busy sales office might experience the quarter differently from an owner selling a large commercial building."
         ],
         [
           "",
@@ -984,7 +984,7 @@
         ],
         [
           "",
-          "Only five transactions separate the two September quarters. The much larger gap in ringgit shows how easily a count alone can hide a change in the mix of factories and land."
+          "Only five transactions separate the two third quarters. The much larger gap in ringgit shows how easily a count alone can hide a change in the mix of factories and land."
         ]
       ]
     },
@@ -1055,8 +1055,8 @@
       ],
       "sections": [
         [
-          "The June peak changes the story",
-          "Viewed from last September, total value actually increased by about RM171 million. Both comparisons are true. June involved 678 transactions, almost identical to the earlier September’s 676, making the value of those particular sites the interesting part."
+          "The Q2 peak changes the story",
+          "Viewed from Q3 2025, total value actually increased by about RM171 million. Both comparisons are true. Q2 involved 678 transactions, almost identical to the earlier Q3’s 676, making the value of those particular sites the interesting part."
         ],
         [
           "",
@@ -1105,7 +1105,7 @@
     {
       "slug": "house-prices",
       "title": "Penang edges past the national house price by RM4,122",
-      "deck": "Penang crossed the national benchmark between the last two September readings.",
+      "deck": "Penang crossed the national benchmark between the last two Q3 readings.",
       "category": "House prices",
       "period": "Q3 2026 · Preliminary",
       "metric": "Penang · All-house price, RM",
@@ -1140,7 +1140,7 @@
     {
       "slug": "below-300k",
       "title": "Fewer Penang deals fit a RM300,000 ceiling",
-      "deck": "Penang’s lower price bands regained 102 transfers after June. They still fell well short of last September.",
+      "deck": "Penang’s lower price bands regained 102 transfers after Q2. They still fell well short of Q3 2025.",
       "category": "RM300k threshold",
       "period": "Q3 2026 · Preliminary",
       "metric": "Residential transactions up to RM300,000",
@@ -1282,7 +1282,7 @@
     {
       "slug": "commercial",
       "title": "Penang commercial activity slipped to 520 transfers",
-      "deck": "Commercial sales in Penang slipped in both comparisons. The money took a detour through a much stronger June.",
+      "deck": "Commercial sales in Penang slipped in both comparisons. The money took a detour through a much stronger second quarter.",
       "category": "Commercial property",
       "period": "Q3 2026 · Preliminary",
       "metric": "Commercial transactions",
@@ -1308,8 +1308,8 @@
       ],
       "sections": [
         [
-          "A lower average after June",
-          "Around RM1.03 million changed hands per deal in June, against roughly RM872,000 in September. Both figures mix different kinds of commercial property. A shop owner on Magazine Road would learn more from a handful of transfers on the same block."
+          "A lower average after Q2",
+          "Around RM1.03 million changed hands per deal in Q2, against roughly RM872,000 in Q3. Both figures mix different kinds of commercial property. A shop owner on Magazine Road would learn more from a handful of transfers on the same block."
         ],
         [
           "",
@@ -1347,7 +1347,7 @@
       "sections": [
         [
           "Three fewer sales, a bigger total",
-          "Compared with June, industrial volume slipped from 160 to 157. Value climbed about RM217 million. A small number of high-priced factory sites could have a disproportionate effect on this result, even if ordinary workshops saw little change."
+          "Compared with Q2, industrial volume slipped from 160 to 157. Value climbed about RM217 million. A small number of high-priced factory sites could have a disproportionate effect on this result, even if ordinary workshops saw little change."
         ],
         [
           "",
@@ -1396,7 +1396,7 @@
     {
       "slug": "development-land",
       "title": "Penang development land still drew RM650 million",
-      "deck": "Buyers spent almost RM100 million more on development land than in June, across 56 fewer transfers.",
+      "deck": "Buyers spent almost RM100 million more on development land than in Q2, across 56 fewer transfers.",
       "category": "Development land",
       "period": "Q3 2026 · Preliminary",
       "metric": "Development land transactions",
@@ -1423,7 +1423,7 @@
       "sections": [
         [
           "The case for two comparisons",
-          "Each September deal averaged roughly RM2.14 million, close to the previous September’s RM2.18 million. June’s average was just RM1.53 million. The annual drop in total value looks much less dramatic when spread over the number of contracts."
+          "Each Q3 deal averaged roughly RM2.14 million, close to the previous Q3’s RM2.18 million. Q2’s average was just RM1.53 million. The annual drop in total value looks much less dramatic when spread over the number of contracts."
         ],
         [
           "",
@@ -1528,8 +1528,8 @@
       ],
       "sections": [
         [
-          "A steady climb through June",
-          "The three observations show 2,145, 2,287 and 2,422 transactions. That final reading was 135 above June’s, close to the increase across the much longer interval preceding it. The lower bands include residential plots as well as buildings."
+          "A steady climb through Q2",
+          "The three observations show 2,145, 2,287 and 2,422 transactions. That final reading was 135 above Q2’s, close to the increase across the much longer interval preceding it. The lower bands include residential plots as well as buildings."
         ],
         [
           "",
@@ -1648,7 +1648,7 @@
     {
       "slug": "commercial",
       "title": "Kedah commercial activity grows faster in ringgit than in deals",
-      "deck": "Kedah went from 283 commercial deals in June to 418 in September. Turnover broke through RM280 million.",
+      "deck": "Kedah went from 283 commercial deals in Q2 to 418 in Q3. Turnover broke through RM280 million.",
       "category": "Commercial property",
       "period": "Q3 2026 · Preliminary",
       "metric": "Commercial transactions",
@@ -1675,7 +1675,7 @@
       "sections": [
         [
           "The quarter when both measures rose",
-          "June’s RM176.96 million already exceeded the previous September’s value despite fewer contracts. September then added another RM106 million. The price of the typical individual shop remains harder to pin down because offices and other premises share the total."
+          "Q2’s RM176.96 million already exceeded the previous Q3’s value despite fewer contracts. Q3 then added another RM106 million. The price of the typical individual shop remains harder to pin down because offices and other premises share the total."
         ],
         [
           "",
@@ -1686,7 +1686,7 @@
     {
       "slug": "industrial",
       "title": "Kedah recorded 23 more industrial transfers",
-      "deck": "Four additional industrial transfers after June came with a RM22.74 million fall in value.",
+      "deck": "Four additional industrial transfers after Q2 came with a RM22.74 million fall in value.",
       "category": "Industrial property",
       "period": "Q3 2026 · Preliminary",
       "metric": "Industrial transactions",
@@ -1713,7 +1713,7 @@
       "sections": [
         [
           "Why the annual story sounds different",
-          "The comparison with September 2025 starts at just RM104.01 million. By that measure the state gained more than RM40 million. A decision about expanding an industrial estate needs a longer view than either of these two changes alone."
+          "The comparison with Q3 2025 starts at just RM104.01 million. By that measure the state gained more than RM40 million. A decision about expanding an industrial estate needs a longer view than either of these two changes alone."
         ],
         [
           "",
@@ -1724,7 +1724,7 @@
     {
       "slug": "agricultural",
       "title": "In Perlis, agricultural transfers more than doubled the residential count",
-      "deck": "In Perlis the agricultural count edged down from June, yet the money kept climbing.",
+      "deck": "In Perlis the agricultural count edged down from Q2, yet the money kept climbing.",
       "category": "Agricultural land",
       "period": "Q3 2026 · Preliminary",
       "metric": "Agricultural transactions",
@@ -1751,7 +1751,7 @@
       "sections": [
         [
           "A narrow four-deal difference",
-          "June and September were only four contracts apart. September’s total was RM5.22 million higher. At roughly RM95,400 per transfer the latest average would still tell a farmer very little without the land area and access to water."
+          "Q2 and Q3 were only four contracts apart. Q3’s total was RM5.22 million higher. At roughly RM95,400 per transfer the latest average would still tell a farmer very little without the land area and access to water."
         ],
         [
           "",
@@ -1789,11 +1789,11 @@
       "sections": [
         [
           "What the annual total hides",
-          "Kedah recovered 122 development land transactions after June. Combined value slipped another RM24 million during that recovery. Splitting larger sites into smaller titles is one possible explanation worth checking against the individual records."
+          "Kedah recovered 122 development land transactions after Q2. Combined value slipped another RM24 million during that recovery. Splitting larger sites into smaller titles is one possible explanation worth checking against the individual records."
         ],
         [
           "",
-          "With more than a thousand deals in each September quarter, the count was remarkably stable. Their combined price tells a different story about the parcels exchanged."
+          "With more than a thousand deals in each third quarter, the count was remarkably stable. Their combined price tells a different story about the parcels exchanged."
         ]
       ]
     },
@@ -1838,7 +1838,7 @@
     {
       "slug": "house-prices",
       "title": "Perak’s benchmark gives back part of its earlier gain",
-      "deck": "Perak’s three September readings draw a shallow hill, peaking at RM289,167.",
+      "deck": "Perak’s three Q3 readings draw a shallow hill, peaking at RM289,167.",
       "category": "House prices",
       "period": "Q3 2026 · Preliminary",
       "metric": "Perak · All-house price, RM",
@@ -2015,7 +2015,7 @@
     {
       "slug": "commercial",
       "title": "Perak commercial deals crossed the thousand mark",
-      "deck": "Perak’s commercial market added more transactions between June and September than it did between the first two observations.",
+      "deck": "Perak’s commercial market added more transactions between Q2 and Q3 than it did between the first two observations.",
       "category": "Commercial property",
       "period": "Q3 2026 · Preliminary",
       "metric": "Commercial transactions",
@@ -2042,7 +2042,7 @@
       "sections": [
         [
           "Where the pace changed",
-          "From 708 to 745, the first increase was 37. The next was 283. By September the average deal stood near RM532,000, very close to June’s RM536,000. Most of the latest rise in total value came alongside the extra contracts."
+          "From 708 to 745, the first increase was 37. The next was 283. By Q3 the average deal stood near RM532,000, very close to Q2’s RM536,000. Most of the latest rise in total value came alongside the extra contracts."
         ],
         [
           "",
@@ -2079,8 +2079,8 @@
       ],
       "sections": [
         [
-          "June’s unusually valuable deals",
-          "Only 148 industrial transfers in June accounted for RM350.17 million. September brought 66 extra contracts but around RM125 million less. A count of new factory openings would require separate evidence about which sites actually began operating."
+          "Q2’s unusually valuable deals",
+          "Only 148 industrial transfers in Q2 accounted for RM350.17 million. Q3 brought 66 extra contracts but around RM125 million less. A count of new factory openings would require separate evidence about which sites actually began operating."
         ],
         [
           "",
@@ -2118,7 +2118,7 @@
       "sections": [
         [
           "The long route to RM573.70 million",
-          "The latest tally was 543 contracts ahead of June. Total value gained about RM38 million, a much slower rise. It is possible to see more survey work and title transfers without seeing the same pace of growth in the money exchanged."
+          "The latest tally was 543 contracts ahead of Q2. Total value gained about RM38 million, a much slower rise. It is possible to see more survey work and title transfers without seeing the same pace of growth in the money exchanged."
         ],
         [
           "",
@@ -2263,11 +2263,11 @@
       "sections": [
         [
           "The share that moved anyway",
-          "Melaka’s total fell from 3,139 in June to 3,021 in September. With the numerator frozen, the lower bands rose from 53.2% to 55.3% of activity. The extra share came entirely from a smaller count above the threshold."
+          "Melaka’s total fell from 3,139 in Q2 to 3,021 in Q3. With the numerator frozen, the lower bands rose from 53.2% to 55.3% of activity. The extra share came entirely from a smaller count above the threshold."
         ],
         [
           "",
-          "The June and September quarters each recorded 1,671 transfers up to RM300,000. The more striking comparison is with the 2,555 recorded a year earlier."
+          "The second and third quarters each recorded 1,671 transfers up to RM300,000. The more striking comparison is with the 2,555 recorded a year earlier."
         ]
       ]
     },
@@ -2382,7 +2382,7 @@
     {
       "slug": "commercial",
       "title": "Melaka commercial property gained 101 deals",
-      "deck": "Only three commercial transactions separated June and September in Melaka. They carried totals RM111 million apart.",
+      "deck": "Only three commercial transactions separated Q2 and Q3 in Melaka. They carried totals RM111 million apart.",
       "category": "Commercial property",
       "period": "Q3 2026 · Preliminary",
       "metric": "Commercial transactions",
@@ -2408,7 +2408,7 @@
       ],
       "sections": [
         [
-          "What changed after June?",
+          "What changed after Q2?",
           "Average value rose from about RM604,000 to RM806,000. The nearly flat count makes the change in deal size especially visible. A mix of hotels, shops and offices could produce very different outcomes on individual streets."
         ],
         [
@@ -2420,7 +2420,7 @@
     {
       "slug": "industrial",
       "title": "Negeri Sembilan’s industrial value fell by more than half",
-      "deck": "In Negeri Sembilan the two September quarters looked almost identical until the values were added up.",
+      "deck": "In Negeri Sembilan the two third quarters looked almost identical until the values were added up.",
       "category": "Industrial property",
       "period": "Q3 2026 · Preliminary",
       "metric": "Industrial transactions",
@@ -2447,7 +2447,7 @@
       "sections": [
         [
           "A peak in the middle",
-          "June’s 190 transfers were the highest of the three observations. Their combined RM515 million fell well short of the RM861 million recorded across just 126 deals the previous September. Larger sales had a disproportionate influence on the earlier total."
+          "Q2’s 190 transfers were the highest of the three observations. Their combined RM515 million fell well short of the RM861 million recorded across just 126 deals the previous Q3. Larger sales had a disproportionate influence on the earlier total."
         ],
         [
           "",
@@ -2458,7 +2458,7 @@
     {
       "slug": "agricultural",
       "title": "Negeri Sembilan farm property approached RM442 million",
-      "deck": "Nearly RM204 million was added to the value of agricultural transfers in Negeri Sembilan between June and September.",
+      "deck": "Nearly RM204 million was added to the value of agricultural transfers in Negeri Sembilan between Q2 and Q3.",
       "category": "Agricultural land",
       "period": "Q3 2026 · Preliminary",
       "metric": "Agricultural transactions",
@@ -2485,7 +2485,7 @@
       "sections": [
         [
           "More land or larger cheques?",
-          "September’s average transfer was around RM412,000, up from RM274,000 in June. The number also recovered from 866 to 1,072. Buyers interested in productive farmland would still need the acreage and crop details before comparing two plots."
+          "Q3’s average transfer was around RM412,000, up from RM274,000 in Q2. The number also recovered from 866 to 1,072. Buyers interested in productive farmland would still need the acreage and crop details before comparing two plots."
         ],
         [
           "",
@@ -2523,7 +2523,7 @@
       "sections": [
         [
           "An unexpectedly steady average",
-          "The average was about RM201,000 last September and RM202,000 this September. With the typical arithmetic result so close, the loss of 161 contracts accounts for much of the fall in aggregate value."
+          "The average was about RM201,000 in Q3 2025 and RM202,000 in Q3 2026. With the typical arithmetic result so close, the loss of 161 contracts accounts for much of the fall in aggregate value."
         ],
         [
           "",
@@ -2596,7 +2596,7 @@
       "sections": [
         [
           "A RM7,079 reversal",
-          "Pahang led by RM6,438 in September 2025. One year later Kelantan was RM641 ahead. Following Pahang alone misses half the story. Its benchmark dipped RM2,184 just as Kelantan gained RM4,895."
+          "Pahang led by RM6,438 in Q3 2025. One year later Kelantan was RM641 ahead. Following Pahang alone misses half the story. Its benchmark dipped RM2,184 just as Kelantan gained RM4,895."
         ],
         [
           "",
@@ -2749,7 +2749,7 @@
     {
       "slug": "commercial",
       "title": "Pahang added one commercial transaction. Value fell by a sixth",
-      "deck": "The annual count in Pahang moved from 300 to 301. The path between them ran through a much quieter June.",
+      "deck": "The annual count in Pahang moved from 300 to 301. The path between them ran through a much quieter second quarter.",
       "category": "Commercial property",
       "period": "Q3 2026 · Preliminary",
       "metric": "Commercial transactions",
@@ -2776,7 +2776,7 @@
       "sections": [
         [
           "How much came back?",
-          "After dipping to RM182.66 million in June, commercial turnover recovered about RM38 million. It still finished roughly RM42 million below the earlier September reading. The transaction count recovered more fully than the money did."
+          "After dipping to RM182.66 million in Q2, commercial turnover recovered about RM38 million. It still finished roughly RM42 million below the earlier Q3 reading. The transaction count recovered more fully than the money did."
         ],
         [
           "",
@@ -2814,7 +2814,7 @@
       "sections": [
         [
           "The five-contract puzzle",
-          "The June tally was just five deals short of September’s, yet June carried more than twice the value. For a business pricing industrial space, the transaction mix matters more here than the difference between 74 and 79 signatures."
+          "The Q2 tally was just five deals short of Q3’s, yet Q2 carried more than twice the value. For a business pricing industrial space, the transaction mix matters more here than the difference between 74 and 79 signatures."
         ],
         [
           "",
@@ -2863,7 +2863,7 @@
     {
       "slug": "development-land",
       "title": "Kelantan crossed 1,000 development land deals",
-      "deck": "Kelantan’s development land count fell from June’s peak but stayed above a thousand.",
+      "deck": "Kelantan’s development land count fell from Q2’s peak but stayed above a thousand.",
       "category": "Development land",
       "period": "Q3 2026 · Preliminary",
       "metric": "Development land transactions",
@@ -2890,7 +2890,7 @@
       "sections": [
         [
           "Half a million apart",
-          "June and September were separated by 62 contracts and just RM530,000 in total value. Against a base above RM100 million, that is a small movement. It left more money attached to each September transaction on average."
+          "Q2 and Q3 were separated by 62 contracts and just RM530,000 in total value. Against a base above RM100 million, that is a small movement. It left more money attached to each Q3 transaction on average."
         ],
         [
           "",
@@ -2974,7 +2974,7 @@
     {
       "slug": "below-300k",
       "title": "Labuan’s lower price band went from 349 transfers to 41",
-      "deck": "A 349-deal quarter makes Labuan’s latest tally look tiny. June’s 39 puts it in a different light.",
+      "deck": "A 349-deal quarter makes Labuan’s latest tally look tiny. Q2’s 39 puts it in a different light.",
       "category": "RM300k threshold",
       "period": "Q3 2026 · Preliminary",
       "metric": "Residential transactions up to RM300,000",
@@ -3116,7 +3116,7 @@
     {
       "slug": "commercial",
       "title": "Sabah commercial property drew more than RM413 million",
-      "deck": "Sabah more than doubled its June commercial turnover in three months.",
+      "deck": "Sabah more than doubled its Q2 commercial turnover in three months.",
       "category": "Commercial property",
       "period": "Q3 2026 · Preliminary",
       "metric": "Commercial transactions",
@@ -3154,7 +3154,7 @@
     {
       "slug": "industrial",
       "title": "Sabah’s industrial market fell below 100 deals",
-      "deck": "Sabah’s industrial market recorded 16 fewer transfers after June, yet the average deal stayed near RM1.63 million.",
+      "deck": "Sabah’s industrial market recorded 16 fewer transfers after Q2, yet the average deal stayed near RM1.63 million.",
       "category": "Industrial property",
       "period": "Q3 2026 · Preliminary",
       "metric": "Industrial transactions",
@@ -3181,7 +3181,7 @@
       "sections": [
         [
           "An unusually close pair",
-          "June’s total divided by 97 gives about RM1.625 million. September’s divided by 81 gives roughly RM1.634 million. The quarterly difference in the averages was under 1%, much smaller than the movement in total turnover."
+          "Q2’s total divided by 97 gives about RM1.625 million. Q3’s divided by 81 gives roughly RM1.634 million. The quarterly difference in the averages was under 1%, much smaller than the movement in total turnover."
         ],
         [
           "",
@@ -3218,8 +3218,8 @@
       ],
       "sections": [
         [
-          "A sudden change after June",
-          "The count had already reached 867 by June. What changed most over the next quarter was the money, which rose from RM183.46 million to RM403.08 million. The larger rise in turnover arrived after much of the increase in activity."
+          "A sudden change after Q2",
+          "The count had already reached 867 by Q2. What changed most over the next quarter was the money, which rose from RM183.46 million to RM403.08 million. The larger rise in turnover arrived after much of the increase in activity."
         ],
         [
           "",
@@ -3257,7 +3257,7 @@
       "sections": [
         [
           "The average fell below RM350,000",
-          "The year-earlier average was about RM865,000. By June it was still above RM830,000. September’s RM344,000 stands apart. To explain the break, the most useful next detail would be how many small titles were registered together."
+          "The year-earlier average was about RM865,000. By Q2 it was still above RM830,000. Q3’s RM344,000 stands apart. To explain the break, the most useful next detail would be how many small titles were registered together."
         ],
         [
           "",
@@ -3306,7 +3306,7 @@
     {
       "slug": "house-prices",
       "title": "Sarawak’s house price moves within RM11,000 of RM600,000",
-      "deck": "Sarawak’s benchmark has increased by RM40,896 across two September comparisons.",
+      "deck": "Sarawak’s benchmark has increased by RM40,896 across two Q3 comparisons.",
       "category": "House prices",
       "period": "Q3 2026 · Preliminary",
       "metric": "Sarawak · All-house price, RM",
@@ -3364,11 +3364,11 @@
       "sections": [
         [
           "A majority changes hands",
-          "Last September 1,513 transactions fell inside the lower group and 1,454 outside. This year the balance was 1,343 against 1,476. The upper group gained 22 transactions despite a decline in total activity."
+          "In Q3 2025, 1,513 transactions fell inside the lower group and 1,454 outside. This year the balance was 1,343 against 1,476. The upper group gained 22 transactions despite a decline in total activity."
         ],
         [
           "",
-          "The lower group lost 170 transactions over the year, including a decline of 33 from the June observation. A supply question remains. How many lower-priced properties were actually offered during each period? The transfer register captures only those that changed hands."
+          "The lower group lost 170 transactions over the year, including a decline of 33 from the Q2 observation. A supply question remains. How many lower-priced properties were actually offered during each period? The transfer register captures only those that changed hands."
         ]
       ]
     },
@@ -3483,7 +3483,7 @@
     {
       "slug": "commercial",
       "title": "Sarawak recorded 40 more commercial deals with little change in value",
-      "deck": "Sarawak’s commercial turnover ended just RM1.58 million above last September’s after a dip in June.",
+      "deck": "Sarawak’s commercial turnover ended just RM1.58 million above Q3 2025’s after a dip in Q2.",
       "category": "Commercial property",
       "period": "Q3 2026 · Preliminary",
       "metric": "Commercial transactions",
@@ -3510,7 +3510,7 @@
       "sections": [
         [
           "The contracts behind the recovery",
-          "The June quarter logged almost the same number of transfers as the earlier September, four fewer in all. The money fell by about RM50 million before rising again. By the latest September, volume had gone past both earlier readings."
+          "The second quarter logged almost the same number of transfers as the earlier Q3, four fewer in all. The money fell by about RM50 million before rising again. By the latest Q3, volume had gone past both earlier readings."
         ],
         [
           "",
@@ -3521,7 +3521,7 @@
     {
       "slug": "industrial",
       "title": "Sarawak industrial transfers dropped by 25",
-      "deck": "Three extra industrial deals after June came with nearly RM169 million less in transaction value.",
+      "deck": "Three extra industrial deals after Q2 came with nearly RM169 million less in transaction value.",
       "category": "Industrial property",
       "period": "Q3 2026 · Preliminary",
       "metric": "Industrial transactions",
@@ -3548,7 +3548,7 @@
       "sections": [
         [
           "The outlying quarter",
-          "At about RM1.71 million per transfer, June stood well above both September readings. The latest result averaged under RM700,000. A factory owner comparing the two periods would want to separate large complexes from smaller units before drawing a conclusion."
+          "At about RM1.71 million per transfer, Q2 stood well above both Q3 readings. The latest result averaged under RM700,000. A factory owner comparing the two periods would want to separate large complexes from smaller units before drawing a conclusion."
         ],
         [
           "",
@@ -3585,7 +3585,7 @@
       ],
       "sections": [
         [
-          "A sharper fall after June",
+          "A sharper fall after Q2",
           "In just one quarter the number of transfers fell by 253 and the total by about RM144 million. The average deal moved from roughly RM184,000 to RM133,000. Plot size would help explain how much of that change reflects the land itself."
         ],
         [
@@ -3624,7 +3624,7 @@
       "sections": [
         [
           "The cost of spreading the same sum",
-          "Last September’s RM552.54 million covered 672 transfers. This September’s slightly higher figure covered 781. That brought the average down from roughly RM822,000 to RM710,000 across Sarawak’s development land market."
+          "Q3 2025’s RM552.54 million covered 672 transfers. Q3 2026’s slightly higher figure covered 781. That brought the average down from roughly RM822,000 to RM710,000 across Sarawak’s development land market."
         ],
         [
           "",

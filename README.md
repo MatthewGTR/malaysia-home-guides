@@ -19,7 +19,7 @@ Each site is served from one directory (e.g. `/kuala-lumpur/` or `/johor/`). The
 
 - `src/regions.json` contains the original regional information and archived guides.
 - `src/site.css` styles the regional directory only.
-- `src/regional-base.css` contains common accessible layout primitives; `src/themes/<region-slug>.css` contains the individual region-specific visual identity.
+- The regional layout rules, palettes and responsive styles are in `src/editions.css`. Chart rendering lives in `scripts/market.py` and editorial illustrations in `scripts/art.py`.
 - `scripts/regional_designs.py` defines the separate homepage structures and editorial mastheads. Each region retains a portable, independent copy of its stylesheet.
 - `src/images/<region-slug>.jpg` is an AI-generated editorial illustration; none depicts a real available property.
 - `python3 scripts/build.py` regenerates the portable regional output at the repository root. Commit updated source and generated output together.
