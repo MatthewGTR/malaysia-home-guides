@@ -1,0 +1,1222 @@
+{
+ "kuala-lumpur": {
+  "house-prices": {
+   "file": "view-house-prices.webp",
+   "caption": "Kampung Baru and the KLCC skyline, Kuala Lumpur",
+   "author": "naim fadil",
+   "source": "https://commons.wikimedia.org/wiki/File:Cloudy_Morning_-_Kampung_Baru_VS_KLCC_-_Sunrise.jpg",
+   "license": "CC BY-SA 2.0",
+   "link": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "below-300k": {
+   "file": "view-below-300k.webp",
+   "caption": "Taman Miharja apartments beside the rail line, Kuala Lumpur",
+   "author": "Wiki Farazi",
+   "source": "https://commons.wikimedia.org/wiki/File:Taman_Miharja_Apartment_20241130_144810.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "million-ringgit": {
+   "file": "view-million-ringgit.webp",
+   "caption": "Mont Kiara skyline, Kuala Lumpur",
+   "author": "Azreey",
+   "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Mont_Kiara,_Kuala_Lumpur.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "housing-types": {
+   "file": "view-housing-types.webp",
+   "caption": "Apartment blocks in Bukit Jalil",
+   "author": "angys*",
+   "source": "https://commons.wikimedia.org/wiki/File:Casa_Green_%26_The_Z_Residence_Bukit_Jalil_(231110).jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "local-markets": {
+   "file": "view-local-markets.webp",
+   "caption": "Taman Batu Permai, Kuala Lumpur",
+   "author": "Wiki Farazi",
+   "source": "https://commons.wikimedia.org/wiki/File:Taman_Batu_Permai,_Kuala_Lumpur_20230529_133237.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "commercial": {
+   "file": "view-commercial.webp",
+   "caption": "The EQ building at sunset, Kuala Lumpur",
+   "author": "Sundae1970",
+   "source": "https://commons.wikimedia.org/wiki/File:EQ_FACADE_SUNSET.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "industrial": {
+   "file": "view-industrial.webp",
+   "caption": "Jalan Metro Perdana Barat 2, Kepong",
+   "author": "Derkommander0916",
+   "source": "https://commons.wikimedia.org/wiki/File:Taman_Usahawan_Kepong_04_Jan_2015_(1).JPG",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "putrajaya-sales": {
+   "file": "view-putrajaya-sales.webp",
+   "caption": "Putrajaya Lake",
+   "author": "Azreey",
+   "source": "https://commons.wikimedia.org/wiki/File:Putrajaya_Lake_February_2026.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "development-land": {
+   "file": "view-development-land.webp",
+   "caption": "Construction on Jalan Kuda Emas, Bukit Jalil",
+   "author": "Wiki Farazi",
+   "source": "https://commons.wikimedia.org/wiki/File:Serviced_apartment_construction_on_Jalan_Kuda_Emas,_Kuala_Lumpur_20240525_152254.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "housing-stock": {
+   "file": "view-housing-stock.webp",
+   "caption": "Aerial view of Putrajaya",
+   "author": "Marufish",
+   "source": "https://commons.wikimedia.org/wiki/File:Putrajaya_aerial_view.jpg",
+   "license": "CC BY-SA 2.0",
+   "link": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "maluri-dumpsite": {
+   "file": "view-maluri-dumpsite.webp",
+   "caption": "Jalan Mahkota in Taman Maluri",
+   "author": "*angys*",
+   "source": "https://commons.wikimedia.org/wiki/File:Jalan_Mahkota,_Taman_Maluri_(230215).jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "hicks-flats-video": {
+   "file": "view-hicks-flats-video.webp",
+   "caption": "Bukit Bintang junction, Kuala Lumpur",
+   "author": "Renek78",
+   "source": "https://commons.wikimedia.org/wiki/File:Bukit_Bintang_junction_in_2024_1.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "first-home-search-kuala-lumpur": {
+   "file": "view-first-home-search-kuala-lumpur.webp",
+   "caption": "Semantan MRT station over the highway",
+   "author": "Slleong",
+   "source": "https://commons.wikimedia.org/wiki/File:SBK_Line_Semantan_Overall_View_2.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "apartment-or-landed-home": {
+   "file": "view-apartment-or-landed-home.webp",
+   "caption": "Puncak Desa apartments, Kepong",
+   "author": "Wiki Farazi",
+   "source": "https://commons.wikimedia.org/wiki/File:Puncak_Desa_Apartment,_Kepong_20240101_104402.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "new": {
+   "file": "view-new.webp",
+   "caption": "Jalan Raja Muda Musa in Kampung Baru, Kuala Lumpur",
+   "author": "*angys*",
+   "source": "https://commons.wikimedia.org/wiki/File:Jalan_Raja_Muda_Musa,_Kampong_Bharu_(220813).jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ },
+ "selangor": {
+  "house-prices": {
+   "file": "view-house-prices.webp",
+   "caption": "Petaling Jaya at sunrise, seen from Section 17",
+   "author": "Slleong",
+   "source": "https://commons.wikimedia.org/wiki/File:Section_17_PJ_4.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "below-300k": {
+   "file": "view-below-300k.webp",
+   "caption": "Apartment blocks along the LRT corridor in Selangor",
+   "author": "PulauKakatua19",
+   "source": "https://commons.wikimedia.org/wiki/File:Apartment_complexes_along_the_lrt3_line_jul_17_26.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "million-ringgit": {
+   "file": "view-million-ringgit.webp",
+   "caption": "Shah Alam at night",
+   "author": "PulauKakatua19",
+   "source": "https://commons.wikimedia.org/wiki/File:Sultan_Salahuddin_Abdul_Aziz_Shah_Mosque_and_Alinea_Suites.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "housing-types": {
+   "file": "view-housing-types.webp",
+   "caption": "A neighbourhood street in Taman Indah 2, Sekinchan",
+   "author": "*angys*",
+   "source": "https://commons.wikimedia.org/wiki/File:Taman_Indah_2,_Sekinchan_(230319)_02.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "local-markets": {
+   "file": "view-local-markets.webp",
+   "caption": "Taman Pengkalan Batu, Klang",
+   "author": "*angys*",
+   "source": "https://commons.wikimedia.org/wiki/File:Taman_Pengkalan_Batu_Klang_(211027).jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "commercial": {
+   "file": "view-commercial.webp",
+   "caption": "1 Utama shopping centre, Bandar Utama",
+   "author": "1UtamaShoppingCentre",
+   "source": "https://commons.wikimedia.org/wiki/File:1_Utama_Shopping_Centre.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "industrial": {
+   "file": "view-industrial.webp",
+   "caption": "Taman Perindustrian Berjaya, Shah Alam",
+   "author": "Wiki Farazi",
+   "source": "https://commons.wikimedia.org/wiki/File:Taman_Perindustrian_Berjaya_01.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "agricultural": {
+   "file": "view-agricultural.webp",
+   "caption": "Rice fields at Sekinchan",
+   "author": "Tehaayo",
+   "source": "https://commons.wikimedia.org/wiki/File:Fauze,_F._(2024)._Sawah_Padi_Sekinchan,_Selangor,_Malaysia.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "development-land": {
+   "file": "view-development-land.webp",
+   "caption": "Sand barges on the Langat River",
+   "author": "Khairil Yusof",
+   "source": "https://commons.wikimedia.org/wiki/File:Sand_Barges_on_Kuala_Langat_River.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "housing-stock": {
+   "file": "view-housing-stock.webp",
+   "caption": "Kota Damansara from above",
+   "author": "Wiki Farazi",
+   "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Kota_Damansara_from_Emporis_Kota_Damansara_20230226_175334.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "shah-alam-u5": {
+   "file": "view-shah-alam-u5.webp",
+   "caption": "Subang Bestari, Shah Alam",
+   "author": "Chongkian",
+   "source": "https://commons.wikimedia.org/wiki/File:Subang_Bestari.JPG",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "klang-floods": {
+   "file": "view-klang-floods.webp",
+   "caption": "Flooding in Klang in December 2021",
+   "author": "AiMediaMY",
+   "source": "https://commons.wikimedia.org/wiki/File:December_2021_Malaysian_floods_in_Klang.jpg",
+   "license": "CC BY 3.0",
+   "link": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "compare-neighbourhoods-selangor": {
+   "file": "view-compare-neighbourhoods-selangor.webp",
+   "caption": "Jalan SS 2/75, Petaling Jaya",
+   "author": "Wiki Farazi",
+   "source": "https://commons.wikimedia.org/wiki/File:Jalan_SS_2-75,_Seksyen_SS_2_Petaling_Jaya_20240303_111538.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "weekday-route-checklist": {
+   "file": "view-weekday-route-checklist.webp",
+   "caption": "Taman Bahagia LRT platform, Petaling Jaya",
+   "author": "*angys*",
+   "source": "https://commons.wikimedia.org/wiki/File:Taman_Bahagia_LRT_Station_platform_(220708).jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "new": {
+   "file": "view-new.webp",
+   "caption": "Shaftsbury Square in Cyberjaya, Sepang district",
+   "author": "Vimobe",
+   "source": "https://commons.wikimedia.org/wiki/File:Shaftsburry_Square_Cyberjaya.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ },
+ "johor": {
+  "house-prices": {
+   "file": "view-house-prices.webp",
+   "caption": "Johor Bahru skyline",
+   "author": "cattan2011",
+   "source": "https://commons.wikimedia.org/wiki/File:Johor_Bahru,_Malaysia_-_49676323172.jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "below-300k": {
+   "file": "view-below-300k.webp",
+   "caption": "Jalan Mersing, Kluang",
+   "author": "Dominic Nelson",
+   "source": "https://commons.wikimedia.org/wiki/File:Kluang_-_buildings_on_Jalan_Mersing_May_2024.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "million-ringgit": {
+   "file": "view-million-ringgit.webp",
+   "caption": "Johor Bahru and the Causeway at night during the pandemic",
+   "author": "Lionel Lim",
+   "source": "https://commons.wikimedia.org/wiki/File:Johor_Bahru_skyline_at_night.jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "housing-types": {
+   "file": "view-housing-types.webp",
+   "caption": "Princess Cove on the Johor Bahru waterfront",
+   "author": "R&F Malaysia",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E5%8A%9B%E5%85%AC%E4%B8%BB%E6%B9%BE_R%26F_Princess_Cove_(cropped).jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "local-markets": {
+   "file": "view-local-markets.webp",
+   "caption": "Jalan Jaafar, Kota Tinggi",
+   "author": "Wee Hong",
+   "source": "https://commons.wikimedia.org/wiki/File:Jalan_Jaafar,_Kota_Tinggi.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "commercial": {
+   "file": "view-commercial.webp",
+   "caption": "KSL City, Johor Bahru",
+   "author": "Chongkian",
+   "source": "https://commons.wikimedia.org/wiki/File:KSL_City.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "industrial": {
+   "file": "view-industrial.webp",
+   "caption": "Tiong Nam Industrial Area in Tebrau",
+   "author": "Chongkian",
+   "source": "https://commons.wikimedia.org/wiki/File:Tiong_Nam_Industrial_Area.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "agricultural": {
+   "file": "view-agricultural.webp",
+   "caption": "FELDA Inas, Kulai district",
+   "author": "Wiki Farazi",
+   "source": "https://commons.wikimedia.org/wiki/File:FELDA_Inas,_Johor_20250401_100659.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "development-land": {
+   "file": "view-development-land.webp",
+   "caption": "Indahpura, Kulai",
+   "author": "Chongkian",
+   "source": "https://commons.wikimedia.org/wiki/File:Indahpura.JPG",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "housing-stock": {
+   "file": "view-housing-stock.webp",
+   "caption": "Shops beside the Mengkibol River, Kluang",
+   "author": "Dominic Nelson",
+   "source": "https://commons.wikimedia.org/wiki/File:Kluang_-_Mengkibol_River_from_Jalan_Sultanah_bridge_May_2024.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "kulai-permata-impian": {
+   "file": "view-kulai-permata-impian.webp",
+   "caption": "Bandar Putra, Kulai",
+   "author": "Chongkian",
+   "source": "https://commons.wikimedia.org/wiki/File:Bandar_Putra_Kulai.JPG",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "simpang-renggam-certificates": {
+   "file": "view-simpang-renggam-certificates.webp",
+   "caption": "Layang-Layang railway station, Johor",
+   "author": "Wee Hong",
+   "source": "https://commons.wikimedia.org/wiki/File:Layang-Layang_railway_station.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "choosing-a-home-johor": {
+   "file": "view-choosing-a-home-johor.webp",
+   "caption": "Inside JB Sentral, Johor Bahru",
+   "author": "ZKang123",
+   "source": "https://commons.wikimedia.org/wiki/File:JB_Sentral_Railway_Station_20220731_141557.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "prepare-johor-property-viewing": {
+   "file": "view-prepare-johor-property-viewing.webp",
+   "caption": "Senai town, Johor",
+   "author": "Cejan",
+   "source": "https://commons.wikimedia.org/wiki/File:Senai_Town.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "new": {
+   "file": "view-new.webp",
+   "caption": "Jalan Petrie in central Muar",
+   "author": "Wiki Farazi",
+   "source": "https://commons.wikimedia.org/wiki/File:Jalan_Petrie,_Muar_20221222_093514.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+ },
+ "negeri-sembilan-melaka": {
+  "house-prices": {
+   "file": "view-house-prices.webp",
+   "caption": "Melaka and the river seen from above",
+   "author": "Atlasmotor",
+   "source": "https://commons.wikimedia.org/wiki/File:Melaka_View.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "below-300k": {
+   "file": "view-below-300k.webp",
+   "caption": "Alor Gajah town, Melaka",
+   "author": "Chongkian",
+   "source": "https://commons.wikimedia.org/wiki/File:Alor_Gajah_Town.JPG",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "million-ringgit": {
+   "file": "view-million-ringgit.webp",
+   "caption": "Port Dickson’s shoreline from the air",
+   "author": "Anthony Ivanoff",
+   "source": "https://commons.wikimedia.org/wiki/File:Lexis_Hibiscus_Port_Dickson.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "housing-types": {
+   "file": "view-housing-types.webp",
+   "caption": "A traditional house in Melaka",
+   "author": "Chongkian",
+   "source": "https://commons.wikimedia.org/wiki/File:Melaka_House.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "local-markets": {
+   "file": "view-local-markets.webp",
+   "caption": "Port Dickson waterfront, Negeri Sembilan",
+   "author": "*angys*",
+   "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_PD_Waterfront_from_Regina_Mall_(220709)_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "commercial": {
+   "file": "view-commercial.webp",
+   "caption": "Jonker Street, Melaka",
+   "author": "CEphoto, Uwe Aranas",
+   "source": "https://commons.wikimedia.org/wiki/File:Melaka_Malaysia_Geographer-Cafe-at-Jonker-Walk-01.jpg",
+   "license": "CC BY-SA 3.0",
+   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "industrial": {
+   "file": "view-industrial.webp",
+   "caption": "Refinery on the Port Dickson coast",
+   "author": "Adznee Abas from Kuala Lumpur",
+   "source": "https://commons.wikimedia.org/wiki/File:Oil_Refinery_in_Port_Dickson_(49753123742).jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "agricultural": {
+   "file": "view-agricultural.webp",
+   "caption": "Oil palms in the Sendayan division of Ladang Salak",
+   "author": "*angys*",
+   "source": "https://commons.wikimedia.org/wiki/File:Sime_Darby_Plantations_Ladang_Salak_Divisyen_Sendayan_(220709).jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "development-land": {
+   "file": "view-development-land.webp",
+   "caption": "Jalan Syed Abdul Aziz, Melaka",
+   "author": "Chongkian",
+   "source": "https://commons.wikimedia.org/wiki/File:Syed_Abdullah_Aziz_Street.JPG",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "housing-stock": {
+   "file": "view-housing-stock.webp",
+   "caption": "Terrace homes in Bandar Sri Sendayan",
+   "author": "AyyanD",
+   "source": "https://commons.wikimedia.org/wiki/File:Terraced_house,_Bandar_Sri_Sendayan,_Seremban.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "bukit-katil-keys": {
+   "file": "view-bukit-katil-keys.webp",
+   "caption": "A street in Bukit Katil, Melaka",
+   "author": "Chongkian",
+   "source": "https://commons.wikimedia.org/wiki/File:Bukit_Katil.JPG",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "seremban-land-complaints": {
+   "file": "view-seremban-land-complaints.webp",
+   "caption": "Traffic on Jalan Tuanku Antah, Seremban",
+   "author": "AyyanD",
+   "source": "https://commons.wikimedia.org/wiki/File:Jalan_Tuanku_Antah,_Seremban_City,_Seremban.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "neighbourhood-fit-negeri-sembilan-melaka": {
+   "file": "view-neighbourhood-fit-negeri-sembilan-melaka.webp",
+   "caption": "A traditional kampung house in Rantau, Seremban district",
+   "author": "AyyanD",
+   "source": "https://commons.wikimedia.org/wiki/File:Traditional_Negri_kampung_house.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "rent-or-buy-comparison": {
+   "file": "view-rent-or-buy-comparison.webp",
+   "caption": "The riverfront in Melaka",
+   "author": "Engin Akyurt - Pixabay",
+   "source": "https://commons.wikimedia.org/wiki/File:Melaka_(Malacca)_River.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "new": {
+   "file": "view-new.webp",
+   "caption": "Jasin town, Melaka",
+   "author": "Chongkian",
+   "source": "https://commons.wikimedia.org/wiki/File:Jasin_Town.JPG",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ },
+ "penang": {
+  "house-prices": {
+   "file": "view-house-prices.webp",
+   "caption": "A row of heritage houses in George Town, Penang",
+   "author": "McKay Savage from London, UK",
+   "source": "https://commons.wikimedia.org/wiki/File:Malaysia_-_081_-_Penang_-_beutiful_row_houses_in_Georgetown_(3922223225).jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "below-300k": {
+   "file": "view-below-300k.webp",
+   "caption": "Macallum Street Ghaut flats in George Town",
+   "author": "HundenvonPenang",
+   "source": "https://commons.wikimedia.org/wiki/File:Maccalum_Street_Flats,_George_Town,_Penang_(2024).jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "million-ringgit": {
+   "file": "view-million-ringgit.webp",
+   "caption": "The Light Waterfront on the eastern shore of Penang Island",
+   "author": "HundenvonPenang",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Light_Waterfront_in_George_Town,_Penang_Dec2024.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "housing-types": {
+   "file": "view-housing-types.webp",
+   "caption": "Taman Teratai from Jalan Ong Yi How, Seberang Perai Utara",
+   "author": "Wiki Farazi",
+   "source": "https://commons.wikimedia.org/wiki/File:Taman_Teratai,_Daerah_Seberang_Perai_Utara_20230421_081325.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "local-markets": {
+   "file": "view-local-markets.webp",
+   "caption": "The port and skyline of Butterworth at dusk",
+   "author": "HundenvonPenang",
+   "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Butterworth_in_Seberang_Perai_2025.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "commercial": {
+   "file": "view-commercial.webp",
+   "caption": "India House and the adjoining street in George Town",
+   "author": "Deepak-nsk",
+   "source": "https://commons.wikimedia.org/wiki/File:Street_with_India_House_in_the_evening,_George_Town,_Penang.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "industrial": {
+   "file": "view-industrial.webp",
+   "caption": "Perai Free Industrial Zone from above",
+   "author": "HundenvonPenang",
+   "source": "https://commons.wikimedia.org/wiki/File:Perai_Industrial_Zone,_Seberang_Perai,_Penang.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "agricultural": {
+   "file": "view-agricultural.webp",
+   "caption": "Paddy field at Bumbung Lima, Kepala Batas",
+   "author": "LEE 003",
+   "source": "https://commons.wikimedia.org/wiki/File:Bumbung_Lima_Paddy_Field.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "development-land": {
+   "file": "view-development-land.webp",
+   "caption": "Construction on Andaman Island seen from Gurney Drive in 2024",
+   "author": "HundenvonPenang",
+   "source": "https://commons.wikimedia.org/wiki/File:Construction_at_Andaman_Island_in_George_Town,_Penang_2024.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "housing-stock": {
+   "file": "view-housing-stock.webp",
+   "caption": "Bayan Lepas after dark, Penang Island",
+   "author": "HundenvonPenang",
+   "source": "https://commons.wikimedia.org/wiki/File:Skyline_at_Bayan_Lepas_in_George_Town_November_2024-111.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "gelugor-lot-642": {
+   "file": "view-gelugor-lot-642.webp",
+   "caption": "Gelugor and the coast of Penang Island",
+   "author": "HundenvonPenang",
+   "source": "https://commons.wikimedia.org/wiki/File:Gelugor,_George_Town_2023.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "kampung-manis": {
+   "file": "view-kampung-manis.webp",
+   "caption": "Bagan Dalam and Perai at the mouth of Sungai Perai",
+   "author": "Cmglee",
+   "source": "https://commons.wikimedia.org/wiki/File:Cmglee_Penang_Perai_River_estuary_aerial.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "island-mainland-home-search": {
+   "file": "view-island-mainland-home-search.webp",
+   "caption": "The ferry terminal on the Butterworth waterfront",
+   "author": "Vnonymous",
+   "source": "https://commons.wikimedia.org/wiki/File:Butterworth_Ferry_Terminal,_Penang.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "neighbourhood-walk-penang": {
+   "file": "view-neighbourhood-walk-penang.webp",
+   "caption": "A corner shop at Lebuh Gereja and Lebuh King, George Town",
+   "author": "CEphoto, Uwe Aranas",
+   "source": "https://commons.wikimedia.org/wiki/File:Penang_Malaysia_Mini-market-corner-Lebuh-Gereja-and-Lebuh-King-01.jpg",
+   "license": "CC BY-SA 3.0",
+   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "new": {
+   "file": "view-new.webp",
+   "caption": "Passengers on the covered walkway at Butterworth ferry terminal",
+   "author": "philip.mallis",
+   "source": "https://commons.wikimedia.org/wiki/File:Covered_walkway_exit_at_ferry_terminal_in_Butterworth,_Penang_-_53767770998.jpg",
+   "license": "CC BY-SA 2.0",
+   "link": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ },
+ "kedah-perlis": {
+  "house-prices": {
+   "file": "view-house-prices.webp",
+   "caption": "Central Kangar, Perlis",
+   "author": "Irwan Shah Bin Abdullah / https://ms.ehalal.io/",
+   "source": "https://commons.wikimedia.org/wiki/File:Kangar_capital_of_perlis.jpg",
+   "license": "CC BY 3.0",
+   "link": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "below-300k": {
+   "file": "view-below-300k.webp",
+   "caption": "Pekan Lama seen from Sungai Petani railway station",
+   "author": "*angys*",
+   "source": "https://commons.wikimedia.org/wiki/File:Pekan_Lama_from_Sungai_Petani_Railway_Station_(221001).jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "million-ringgit": {
+   "file": "view-million-ringgit.webp",
+   "caption": "G Residence in Alor Setar",
+   "author": "Sedorana2345",
+   "source": "https://commons.wikimedia.org/wiki/File:AlorSetar20240207.jpg",
+   "license": "CC BY 4.0",
+   "link": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "housing-types": {
+   "file": "view-housing-types.webp",
+   "caption": "The Jalan Pengkalan junction in Sungai Petani, Kuala Muda",
+   "author": "*angys*",
+   "source": "https://commons.wikimedia.org/wiki/File:Jalan_Pengkalan_intersection,_Sungai_Petani_(221001).jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "local-markets": {
+   "file": "view-local-markets.webp",
+   "caption": "Shophouses along Jalan Tunku Putra, Kulim",
+   "author": "*angys*",
+   "source": "https://commons.wikimedia.org/wiki/File:Jalan_Tunku_Putra,_Kulim_(250309)_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "commercial": {
+   "file": "view-commercial.webp",
+   "caption": "Amanjaya Mall in Sungai Petani after dark",
+   "author": "jtx1000 dotnet",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanjaya_Mall_-_panoramio.jpg",
+   "license": "CC BY 3.0",
+   "link": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "industrial": {
+   "file": "view-industrial.webp",
+   "caption": "The entrance sign at Kawasan Perindustrian Kulim",
+   "author": "*angys*",
+   "source": "https://commons.wikimedia.org/wiki/File:Kawasan_Perindustrian_Kulim_(220702).jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "agricultural": {
+   "file": "view-agricultural.webp",
+   "caption": "Paddy field in Kangar, Perlis",
+   "author": "Derek T's Photos",
+   "source": "https://commons.wikimedia.org/wiki/File:Padi_Field_in_Kangar,_Perlis_(5834859142).jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "development-land": {
+   "file": "view-development-land.webp",
+   "caption": "A house under construction along Jalan Kilang Tebu, Kuala Kedah",
+   "author": "Marufish from Alor Setar, Malaysia",
+   "source": "https://commons.wikimedia.org/wiki/File:Building_new_kampung_house_(16022179313).jpg",
+   "license": "CC BY-SA 2.0",
+   "link": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "housing-stock": {
+   "file": "view-housing-stock.webp",
+   "caption": "Flowering shrubs beside a building in Kuala Perlis",
+   "author": "Sharon Hahn Darlin",
+   "source": "https://commons.wikimedia.org/wiki/File:Kuala_Perlis,_Perlis_state,_Malaysia_22_March_2025.jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "bukit-malut": {
+   "file": "view-bukit-malut.webp",
+   "caption": "Fishing boats moored in Langkawi",
+   "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+   "source": "https://commons.wikimedia.org/wiki/File:Fishing_boats._Langkawi._(16454197132).jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "kangar-kedah-floods": {
+   "file": "view-kangar-kedah-floods.webp",
+   "caption": "The Perlis River in Kangar",
+   "author": "Chongkian",
+   "source": "https://commons.wikimedia.org/wiki/File:Perlis_River.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "town-or-outskirts-home-search": {
+   "file": "view-town-or-outskirts-home-search.webp",
+   "caption": "A view across central Kangar",
+   "author": "WanYipieee",
+   "source": "https://commons.wikimedia.org/wiki/File:PekanKangar.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "utility-checks-before-viewing": {
+   "file": "view-utility-checks-before-viewing.webp",
+   "caption": "An oyster farm on Sungai Merbok, Kedah",
+   "author": "Khairil Yusof",
+   "source": "https://commons.wikimedia.org/wiki/File:Oyster_Farm_on_Sungai_Merbok,_Sungai_Petani,_Kedah.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "new": {
+   "file": "view-new.webp",
+   "caption": "A fisherman’s dwelling at Pantai Pasir Hitam, Langkawi",
+   "author": "CEphoto, Uwe Aranas",
+   "source": "https://commons.wikimedia.org/wiki/File:Langkawi_Malaysia_Fishermens-dwelling-at-Pantai-Pasir-Hitam-02.jpg",
+   "license": "CC BY-SA 3.0",
+   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ },
+ "perak": {
+  "house-prices": {
+   "file": "view-house-prices.webp",
+   "caption": "Ipoh from above, Kinta district",
+   "author": "Chongkian",
+   "source": "https://commons.wikimedia.org/wiki/File:Ipoh_(2022).jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "below-300k": {
+   "file": "view-below-300k.webp",
+   "caption": "Shophouses on Federal Route 1 in Temoh, Perak",
+   "author": "Slleong",
+   "source": "https://commons.wikimedia.org/wiki/File:Temoh_9.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "million-ringgit": {
+   "file": "view-million-ringgit.webp",
+   "caption": "Central Ipoh and its skyline in 2024",
+   "author": "HundenvonPenang",
+   "source": "https://commons.wikimedia.org/wiki/File:Ipoh_skyline_24-2.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "housing-types": {
+   "file": "view-housing-types.webp",
+   "caption": "Jalan Samudera 2 in Taman Samudera, Perak",
+   "author": "Wiki Farazi",
+   "source": "https://commons.wikimedia.org/wiki/File:Jalan_Samudera_2,_Taman_Samudera_20231221_141550.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "local-markets": {
+   "file": "view-local-markets.webp",
+   "caption": "Kota Road in Taiping after dark",
+   "author": "Gohweiyang",
+   "source": "https://commons.wikimedia.org/wiki/File:TaipingKotaRoad.jpg",
+   "license": "CC BY-SA 3.0",
+   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "commercial": {
+   "file": "view-commercial.webp",
+   "caption": "The entrance to Ipoh Parade",
+   "author": "Chongkian",
+   "source": "https://commons.wikimedia.org/wiki/File:Ipoh_Parade.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "industrial": {
+   "file": "view-industrial.webp",
+   "caption": "The approach to Kamunting’s industrial estate",
+   "author": "Wiki Farazi",
+   "source": "https://commons.wikimedia.org/wiki/File:Jalan_Kawasan_Perindustrian_Kamunting_1.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "agricultural": {
+   "file": "view-agricultural.webp",
+   "caption": "Paddy fields at Sungai Kerawai, Hilir Perak",
+   "author": "Slleong",
+   "source": "https://commons.wikimedia.org/wiki/File:Sungai_Kerawai_9.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "development-land": {
+   "file": "view-development-land.webp",
+   "caption": "Buildings beneath the hills of Taiping",
+   "author": "philip.mallis",
+   "source": "https://commons.wikimedia.org/wiki/File:20240502_Buildings_in_Taiping_with_mountains_in_background,_Malaysia.jpg",
+   "license": "CC BY-SA 2.0",
+   "link": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "housing-stock": {
+   "file": "view-housing-stock.webp",
+   "caption": "The Ipoh skyline at dusk",
+   "author": "Phalinn Ooi",
+   "source": "https://commons.wikimedia.org/wiki/File:Ipoh_skyline.jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "sungai-siput-memo": {
+   "file": "view-sungai-siput-memo.webp",
+   "caption": "The rooftops of Sungai Siput, Perak",
+   "author": "Sezhian6911",
+   "source": "https://commons.wikimedia.org/wiki/File:Sg-siput-town-view.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "manjoi-land-leases": {
+   "file": "view-manjoi-land-leases.webp",
+   "caption": "Ipoh and the surrounding hills",
+   "author": "Su Siock Ching",
+   "source": "https://commons.wikimedia.org/wiki/File:Ipoh,_The_Capital_City_of_the_Malaysian_State_of_Perak.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "compare-homes-perak": {
+   "file": "view-compare-homes-perak.webp",
+   "caption": "Cars parked along Jalan Yau Tet Shin, Ipoh",
+   "author": "Slleong",
+   "source": "https://commons.wikimedia.org/wiki/File:Jalan_Yau_Tet_Shin_4.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "maintenance-checklist-perak": {
+   "file": "view-maintenance-checklist-perak.webp",
+   "caption": "Roadside trees on Jalan Kawasan Perindustrian Kamunting",
+   "author": "Wiki Farazi",
+   "source": "https://commons.wikimedia.org/wiki/File:Jalan_Kawasan_Perindustrian_Kamunting_6.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "new": {
+   "file": "view-new.webp",
+   "caption": "Morning light over central Ipoh",
+   "author": "Dennis Sylvester Hurd",
+   "source": "https://commons.wikimedia.org/wiki/File:Downtown_Ipoh,_Perak,_Malaysia.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+ },
+ "east-coast": {
+  "house-prices": {
+   "file": "view-house-prices.webp",
+   "caption": "Kuantan’s riverfront skyline, Pahang, August 2025",
+   "author": "PenangLion",
+   "source": "https://commons.wikimedia.org/wiki/File:Kuantan_skyline,_August_2025.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "below-300k": {
+   "file": "view-below-300k.webp",
+   "caption": "Kuala Terengganu seen from Bukit Panorama",
+   "author": "Fikku_fiq (talk) (Uploads)",
+   "source": "https://commons.wikimedia.org/wiki/File:Kuala_Terengganu_viewed_from_Bukit_Panorama.jpg",
+   "license": "CC BY-SA 3.0",
+   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "million-ringgit": {
+   "file": "view-million-ringgit.webp",
+   "caption": "Kuantan from East Coast Mall, Pahang, 2013",
+   "author": "Mayourity",
+   "source": "https://commons.wikimedia.org/wiki/File:Kuantan_Skyline.jpg",
+   "license": "CC BY-SA 3.0",
+   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "housing-types": {
+   "file": "view-housing-types.webp",
+   "caption": "Street frontage at Khalifa Suite, Kelantan, 2023",
+   "author": "Lim Natee",
+   "source": "https://commons.wikimedia.org/wiki/File:Khalifa_Suite_Kelantan.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "local-markets": {
+   "file": "view-local-markets.webp",
+   "caption": "Marang rooftops from the town lookout, Terengganu, 2024",
+   "author": "Wiki Farazi",
+   "source": "https://commons.wikimedia.org/wiki/File:View_of_Marang_town_from_the_lookout_point_at_Marang_20240228_075137.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "commercial": {
+   "file": "view-commercial.webp",
+   "caption": "Shops at Kompleks Makmur, Kuantan, May 2024",
+   "author": "Dominic Nelson",
+   "source": "https://commons.wikimedia.org/wiki/File:Kuantan_-_Kompleks_Makmur_-_May_2024.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "industrial": {
+   "file": "view-industrial.webp",
+   "caption": "Container berth at Kuantan Port, Pahang, 2006",
+   "author": "Only Truth at English Wikipedia",
+   "source": "https://commons.wikimedia.org/wiki/File:Kuantan_Port_Container_Berth.JPG",
+   "license": "CC BY-SA 3.0",
+   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "agricultural": {
+   "file": "view-agricultural.webp",
+   "caption": "Farms in the Lojing Highlands, Gua Musang, Kelantan, 2023",
+   "author": "Slleong",
+   "source": "https://commons.wikimedia.org/wiki/File:Lojing_4.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "development-land": {
+   "file": "view-development-land.webp",
+   "caption": "A boat on the Kelantan River, 2011",
+   "author": "Marufish from Alor Setar, Malaysia",
+   "source": "https://commons.wikimedia.org/wiki/File:Sungai_Kelantan_(6062736349).jpg",
+   "license": "CC BY-SA 2.0",
+   "link": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "housing-stock": {
+   "file": "view-housing-stock.webp",
+   "caption": "Neighbourhoods in Kuala Terengganu, 2006",
+   "author": "Aaron from Washington, DC, United States",
+   "source": "https://commons.wikimedia.org/wiki/File:View_on_part_of_Kuala_Terengganu.jpg",
+   "license": "CC BY-SA 2.0",
+   "link": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "pantai-sabak": {
+   "file": "view-pantai-sabak.webp",
+   "caption": "A stretch of the Kota Bharu coast, Kelantan, October 2023",
+   "author": "Lim Natee",
+   "source": "https://commons.wikimedia.org/wiki/File:Pantai_di_Kota_Bharu,_Kelantan.4.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "kelantan-ecrl-quarters": {
+   "file": "view-kelantan-ecrl-quarters.webp",
+   "caption": "Elsewhere on the ECRL route, KotaSAS station in Kuantan, December 2026",
+   "author": "Lanternskies",
+   "source": "https://commons.wikimedia.org/wiki/File:ECRL_Station_Kotasas_20261205.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "environmental-due-diligence": {
+   "file": "view-environmental-due-diligence.webp",
+   "caption": "Jalan Besar in Rantau Panjang, Kelantan, January 2025",
+   "author": "Slleong",
+   "source": "https://commons.wikimedia.org/wiki/File:Rantau_Panjang_2.jpg",
+   "license": "CC0",
+   "link": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "access-and-services-east-coast": {
+   "file": "view-access-and-services-east-coast.webp",
+   "caption": "Jalan Pelindung 2 near Teluk Cempedak, Kuantan, May 2024",
+   "author": "Dominic Nelson",
+   "source": "https://commons.wikimedia.org/wiki/File:Kuantan_-_Jalan_Pelindung_2_-_May_2024.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "new": {
+   "file": "view-new.webp",
+   "caption": "Kuantan at dusk from Menara Kuantan 188, May 2024",
+   "author": "Dominic Nelson",
+   "source": "https://commons.wikimedia.org/wiki/File:Kuantan_-_view_from_Menara_188_at_blue_hour_-_May_2024.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ },
+ "sabah-labuan": {
+  "house-prices": {
+   "file": "view-house-prices.webp",
+   "caption": "Rooftops in central Kota Kinabalu, May 2024",
+   "author": "Ralff Nestor Nacor",
+   "source": "https://commons.wikimedia.org/wiki/File:Downtown_Kota_Kinabalu_view,_Malaysia,_May_2024.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "below-300k": {
+   "file": "view-below-300k.webp",
+   "caption": "Labuan Financial Park, 2009",
+   "author": "JKT-c",
+   "source": "https://commons.wikimedia.org/wiki/File:Labuan_Financial_Park_-_01.JPG",
+   "license": "CC BY 3.0",
+   "link": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "million-ringgit": {
+   "file": "view-million-ringgit.webp",
+   "caption": "Kota Kinabalu after dark, October 2025",
+   "author": "Toffee Dude",
+   "source": "https://commons.wikimedia.org/wiki/File:Night_view_of_Kota_Kinabalu_from_the_Jesselton_Twin_Towers,_October_2025.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "housing-types": {
+   "file": "view-housing-types.webp",
+   "caption": "1Sulaman Platinum Tower seen from Jalan Tuaran, Sabah, 2025",
+   "author": "Toffee Dude",
+   "source": "https://commons.wikimedia.org/wiki/File:1Sulaman_Platinum_Tower_from_Jalan_Tuaran_-_2025.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "local-markets": {
+   "file": "view-local-markets.webp",
+   "caption": "Sandakan’s old town seen from Harbour Mall, 2013",
+   "author": "CEphoto, Uwe Aranas",
+   "source": "https://commons.wikimedia.org/wiki/File:Sandakan_Sabah_View-from-Harbour-Mall-01.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "commercial": {
+   "file": "view-commercial.webp",
+   "caption": "Inside a shopping centre in Kota Kinabalu, May 2024",
+   "author": "Aliceinthealice",
+   "source": "https://commons.wikimedia.org/wiki/File:Shopping_Mall_in_Kato_Kinabalu.jpg",
+   "license": "CC BY 4.0",
+   "link": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "industrial": {
+   "file": "view-industrial.webp",
+   "caption": "South entrance to Kota Kinabalu Industrial Park, Sabah, 2012",
+   "author": "CEphoto, Uwe Aranas",
+   "source": "https://commons.wikimedia.org/wiki/File:KotaKinabalu_Sabah_Kota-Kinabalu-Industrial-Park-01.jpg",
+   "license": "CC BY-SA 3.0",
+   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "agricultural": {
+   "file": "view-agricultural.webp",
+   "caption": "Oil palms at Kampung Liningkung, Telupid, Sabah, 2013",
+   "author": "CEphoto, Uwe Aranas",
+   "source": "https://commons.wikimedia.org/wiki/File:Telupid_Sabah_Oilpalm-Plantation-along-Buis-Kiabau-Road-01.jpg",
+   "license": "CC BY-SA 3.0",
+   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "development-land": {
+   "file": "view-development-land.webp",
+   "caption": "Tawau town centre from the LA Hotel, Sabah, 2012",
+   "author": "CEphoto, Uwe Aranas",
+   "source": "https://commons.wikimedia.org/wiki/File:Tawau_Sabah_TownViewFromLA-_Hotel-01.jpg",
+   "license": "CC BY-SA 3.0",
+   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "housing-stock": {
+   "file": "view-housing-stock.webp",
+   "caption": "A view across downtown Labuan, 2008",
+   "author": "Jason Thien",
+   "source": "https://commons.wikimedia.org/wiki/File:View_Of_Downtown_Labuan.jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "putatan-tanker-bill": {
+   "file": "view-putatan-tanker-bill.webp",
+   "caption": "Kampung Lok Kawi in Putatan district, Sabah, 2011",
+   "author": "CEphoto, Uwe Aranas",
+   "source": "https://commons.wikimedia.org/wiki/File:Putatan_AerialView_KapungLokKawi.jpg",
+   "license": "CC BY-SA 3.0",
+   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "sandakan-pressure": {
+   "file": "view-sandakan-pressure.webp",
+   "caption": "Jaycee Clock Tower in Sandakan, July 2024",
+   "author": "Dominic Nelson",
+   "source": "https://commons.wikimedia.org/wiki/File:Sandakan_-_Jaycee_Clock_Tower_-_Jul_2024.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "choosing-location-sabah-labuan": {
+   "file": "view-choosing-location-sabah-labuan.webp",
+   "caption": "A ferry off Labuan, 2010",
+   "author": "Lofor",
+   "source": "https://commons.wikimedia.org/wiki/File:Labuan_Ferry-Malaysia.JPG",
+   "license": "CC BY-SA 3.0",
+   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "property-viewing-sabah-labuan": {
+   "file": "view-property-viewing-sabah-labuan.webp",
+   "caption": "Papar and its river from the air, Sabah, 2010",
+   "author": "thienzieyung",
+   "source": "https://commons.wikimedia.org/wiki/File:Aerial_View_Of_Papar_Town,_Sabah.jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "new": {
+   "file": "view-new.webp",
+   "caption": "Buhavan Square in Donggongon, Penampang district, Sabah, 2012",
+   "author": "CEphoto, Uwe Aranas",
+   "source": "https://commons.wikimedia.org/wiki/File:Penampang_Sabah_TownView-03.jpg",
+   "license": "CC BY-SA 3.0",
+   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ },
+ "sarawak": {
+  "house-prices": {
+   "file": "view-house-prices.webp",
+   "caption": "Kuching waterfront at sunset, Sarawak, 2014",
+   "author": "Dustin Iskandar from Kuching, Malaysia",
+   "source": "https://commons.wikimedia.org/wiki/File:Kuching_Waterfront_-_Flickr_-_Dustin_Iskandar.jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "below-300k": {
+   "file": "view-below-300k.webp",
+   "caption": "Jalan Pedada near the Sibu Gateway, Sarawak, 2009",
+   "author": "Napiez (talk)",
+   "source": "https://commons.wikimedia.org/wiki/File:Sibu_town_centre_along_Jalan_Pedada,_near_the_Sibu_gateway.jpg",
+   "license": "CC BY-SA 3.0",
+   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "million-ringgit": {
+   "file": "view-million-ringgit.webp",
+   "caption": "Sarawak State Legislative Assembly seen from Darul Hana Bridge, Kuching, 2018",
+   "author": "Fabio Achilli from Milano, Italy",
+   "source": "https://commons.wikimedia.org/wiki/File:New_Sarawak_State_Legislative_Assembly_Building_from_Darul_Hana_Bridge,_Kuching,_Sarawak.jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "housing-types": {
+   "file": "view-housing-types.webp",
+   "caption": "Homes near Lanang Bridge in Sibu at dusk, 2018",
+   "author": "Cerevisae",
+   "source": "https://commons.wikimedia.org/wiki/File:Houses_near_the_Lanang_bridge_at_night.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "local-markets": {
+   "file": "view-local-markets.webp",
+   "caption": "Kuching skyline, Sarawak, 2012",
+   "author": "chipmunk_1",
+   "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_Kuching.jpg",
+   "license": "CC BY-SA 2.0",
+   "link": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "commercial": {
+   "file": "view-commercial.webp",
+   "caption": "Kuching’s commercial centre, Sarawak, 2009",
+   "author": "Peter Gronemann",
+   "source": "https://commons.wikimedia.org/wiki/File:Kuching,_Commercial_Centre.jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "industrial": {
+   "file": "view-industrial.webp",
+   "caption": "Marine loading arms at Bintulu LNG port, 2012",
+   "author": "Ahmad Afif Isa from Kuala Lumpur, Malaysia.",
+   "source": "https://commons.wikimedia.org/wiki/File:Bintulu_LNG_port.jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "agricultural": {
+   "file": "view-agricultural.webp",
+   "caption": "Pepper growing in Serian district, Sarawak, 2017",
+   "author": "Nick Allen",
+   "source": "https://commons.wikimedia.org/wiki/File:Sarawak_pepper_plants.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "development-land": {
+   "file": "view-development-land.webp",
+   "caption": "Bintulu panorama, Sarawak, 2022",
+   "author": "Universiti Malaysia Sarawak Malaysia from Kuching, Malaysia",
+   "source": "https://commons.wikimedia.org/wiki/File:Panorama_view_of_Bintulu,_Sarawak,_Malaysia.jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "housing-stock": {
+   "file": "view-housing-stock.webp",
+   "caption": "Longhouses at Bawang Assan, Sibu, Sarawak, 2009",
+   "author": "Rajang Tourism (ang Tourism (http://rajangtourism.blogspot.com/2009/04/sibu-longhouse-experience.html))",
+   "source": "https://commons.wikimedia.org/wiki/File:Bawang_Assan_longhouses,_Sibu.JPG",
+   "license": "CC BY-SA 3.0",
+   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "saratok-appeal": {
+   "file": "view-saratok-appeal.webp",
+   "caption": "Oil palm plantations in Sarawak seen from the air, 2005",
+   "author": "Ben Sutherland from Catford, London, United Kingdom",
+   "source": "https://commons.wikimedia.org/wiki/File:Oil_palm_plantations_in_Sarawak.jpg",
+   "license": "CC BY 2.0",
+   "link": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "sadong-bridge": {
+   "file": "view-sadong-bridge.webp",
+   "caption": "Serian farmers’ market, Sarawak, 2016",
+   "author": "Alvin Kho from Boston, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Serian_Farmers_Market_-_Sarawak,_Malaysia.jpg",
+   "license": "CC BY-SA 2.0",
+   "link": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "daily-life-home-search-sarawak": {
+   "file": "view-daily-life-home-search-sarawak.webp",
+   "caption": "A shopfront at Third Mile Maong Bazaar, Kuching, 2025",
+   "author": "Esther Siaw",
+   "source": "https://commons.wikimedia.org/wiki/File:H_%26_L_Supermarket_Third_Mile_Maong_Bazaar_old_counterpart_2025.jpg",
+   "license": "CC BY 4.0",
+   "link": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "verify-utilities-sarawak": {
+   "file": "view-verify-utilities-sarawak.webp",
+   "caption": "Miri city centre, Sarawak, August 2024",
+   "author": "Pangalau",
+   "source": "https://commons.wikimedia.org/wiki/File:Miri_City_Centre_10_August_2024_03.jpg",
+   "license": "CC BY-SA 4.0",
+   "link": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "new": {
+   "file": "view-new.webp",
+   "caption": "A street in central Bintulu, Sarawak, 2011",
+   "author": "Azreey",
+   "source": "https://commons.wikimedia.org/wiki/File:Bintulu_-_Downtown.JPG",
+   "license": "CC BY-SA 3.0",
+   "link": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ }
+}

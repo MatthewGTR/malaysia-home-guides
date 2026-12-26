@@ -31,9 +31,6 @@ def build():
         d=out/r['slug']; (d/'assets').mkdir(parents=True,exist_ok=True); write(d/'assets/site.css',(src/'editions.css').read_text()); write(d/'index.html',front(r))
         for item in MARKET[r['slug']]:
             write(d/'market'/(item['slug']+'.html'),inside(r,item))
-        image=src/'images'/f'{r["slug"]}.jpg'
-        if not image.is_file(): raise RuntimeError(f'Missing image: {image}')
-        shutil.copy(image,d/'assets/hero.jpg')
-        for a in r['articles']+r['archive']: write(d/path(a),inside(r,a))
-    print(f'Generated {len(regions)} independent regional homepages, {sum(len(r["articles"]) for r in regions)} stories, 100 market articles, 20 neighbourhood features and a searchable directory.')
+        for a in r['articles']+r['archive']+[r['insight']]: write(d/path(a),inside(r,a))
+    print(f'Generated {len(regions)} independent regional homepages, {sum(len(r["articles"]) for r in regions)} stories, 100 market articles, 20 neighbourhood features, 10 official data analyses and a searchable directory.')
 if __name__=='__main__': build()

@@ -17,3 +17,6 @@
 .regioncard img{height:clamp(160px,17vw,235px);object-fit:cover}.regioncard .regioncontent p{font:500 18px/1.25 Georgia,serif;color:var(--ink)}.regiongrid{padding-bottom:28px}
 .photolist{margin:12px 0 36px;font-size:14px;color:var(--muted)}.photolist summary{cursor:pointer;color:var(--ink);font-weight:700}.photolist li{margin-bottom:6px}.photolist a{color:var(--teal)}
 @media(max-width:650px){#matches:not([hidden]){grid-template-columns:1fr}.finder button{padding-inline:12px}.filter{display:block}.filter input{width:100%}.regioncard img{height:198px}.nav-links{display:none}}
+.quick #insight-filter{background:#114d40;color:#fff;border-color:#114d40}
+.quick #insight-filter[aria-pressed=true]{background:#ebff9e;color:#13372a}
+#regions{scroll-margin-top:16px}

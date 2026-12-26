@@ -6,7 +6,7 @@ from regional_designs import NEWS,PHOTOS,head,SPONSOR,sources,path
 from urllib.parse import unquote
 import re
 from market import MARKET,bars
-from art import printart
+from art import picture,thumbnail,credits,spotlight,graphic
 CONFIG=[
 ('KL','Street Report','City desk','KL in numbers','Capital markets','copper',[2,4,0,3,6,5,1,8,7,9]),
 ('Selangor','Neighbourhood Post','In the neighbourhood','Across Selangor','Household finances','garden',[9,1,3,4,0,2,7,5,8,6]),
@@ -26,9 +26,6 @@ def end(r,pre):
     return f'<footer class="imprint"><div class="frame"><a href="{pre}">{e(r["publication"])}</a><span>{SPONSOR}</span></div></footer>'
 def shell(r,pre,title,desc,main,sub,relative="",photo=0):
     return head(title,desc,('' if pre=='./' else pre)+'assets/site.css').replace('</head>',social(r,relative,photo,sub=='inside')+'</head>')+f'<body class="issue {config(r)[5]} {sub}">'+nav(r,pre)+main+end(r,pre)+'</body></html>'
-def picture(r,index,pre=''):
-    x=PHOTOS[r['slug']][index]
-    return f'''<figure class="place"><img src="{pre}assets/{x['file']}" alt="{e(x['caption'])}"><figcaption>{e(x['caption'])} <details><summary>Photo credit</summary><a href="{x['source']}">{e(x['author'])}</a> · <a href="{x['link']}">{x['license']}</a> · Resized</details></figcaption></figure>'''
 def line(a,pre='market/',summary=False):
     return f'''<a class="entry" href="{pre}{a['slug']}.html"><span class="rubric">{e(a['category'])}</span><h3>{e(a['title'])}</h3>{'<p>'+e(a['deck'])+'</p>' if summary else ''}</a>'''
 LOCAL=[
@@ -51,15 +48,15 @@ def front(r):
     stories=r['articles']+r['archive']
     a,b,c,d=(stories[i] for i in r['order'])
     l=[MARKET[r['slug']][j] for j in order];lead=l[0]
-    photo=r.get('cover',0)
+    photo=a['slug']
     url=path(a)
     main=f'''<main class="frame"><section class="opening" id="guides"><div class="splash"><span class="rubric">{e(a['category'])}</span><h1><a href="{url}">{e(r['headline'])}</a></h1><p>{e(r['description'])}</p><a class="go" href="{url}">Read story <span>↗</span></a></div>{picture(r,photo)}</section>
-    <section class="duo"><div class="other">{picture(r,1-photo)}{line(b,path(b).split('/')[0]+'/',False)}</div><div class="pick">{line(lead)}{bars(lead,style in ('port','record'))}<a class="more" href="market/{lead['slug']}.html">Explore the figures →</a></div></section>
+    {spotlight(r,code)}<section class="duo"><div class="other">{picture(r,b['slug'])}{line(b,path(b).split('/')[0]+'/',False)}</div><div class="pick">{line(lead)}{bars(lead,style in ('port','record'))}<a class="more" href="market/{lead['slug']}.html">Explore the figures →</a></div></section>
     {followups(r,code,c,d)}<section id="market" class="index"><h2>{e(market)}</h2><div class="stream">'''
     for j,v in enumerate(l[1:]):
-        main+=line(v,'market/',True).replace('<span class="rubric">',printart(v,code)+'<div><span class="rubric">').replace('</a>','</div></a>')
+        main+=line(v,'market/',True).replace('<span class="rubric">',thumbnail(r,v)+'<div><span class="rubric">').replace('</a>','</div></a>')
 
-    main+=f'''</div></section><section id="about" class="notes"><div><h2>About {e(r['publication'])}</h2><p>{e(r['label'])} across {e(r['name'])}. Our analysis draws on public data and local reporting. Sources are listed at the end of each reported story. Photographs show the region and are independent of the events described.</p><a href="mailto:hi@ursawarriortechnology.com">Send a correction</a></div><div><h2>Explore {e(r['name'])}</h2><a href="#local">{e(LOCAL[code])} →</a><a href="market/local-markets.html">Compare local transactions →</a><a href="market/below-300k.html#price-check">Check sales by price →</a></div></section></main>'''
+    main+=f'''</div></section><section id="about" class="notes"><div><h2>About {e(r['publication'])}</h2><p>{e(r['label'])} across {e(r['name'])}. Our analysis draws on public data and local reporting. Sources are listed at the end of each reported story. Photographs show the region and are independent of the events described.</p>{credits(r,l[1:])}<a href="mailto:hi@ursawarriortechnology.com">Send a correction</a></div><div><h2>Explore {e(r['name'])}</h2><a href="#insights">In the data →</a><a href="#local">{e(LOCAL[code])} →</a><a href="market/local-markets.html">Compare local transactions →</a><a href="market/below-300k.html#price-check">Check sales by price →</a></div></section></main>'''
     return shell(r,'./',r['publication']+' | '+r['name'],r['description'],main,'front',photo=photo)
 def compare(a):
     if not a.get('comparison'):return ''
@@ -92,6 +89,9 @@ def nextreads(items,i,region):
         if i==7 and region==0:left,right=9,2
         if i==9 and region==0:left,right=7,12
         if i==9 and region==8:left,right=1,12
+        if i in (0,9):right=14
+    elif i==14:
+        left,right=[(9,13),(1,12),(3,4),(9,12),(1,4),(4,9),(1,13),(9,4),(1,4),(3,4)][region]
     else:
         left=i^1
         right=locality[i-10]
@@ -107,11 +107,10 @@ def local_context(r,a,i,code):
         label,*events=a['context']
         items=''.join(f'<div><dt>{e(key)}</dt><dd>{e(value)}</dd></div>' for key,value in events)
         return f'<section class="context"><h2>{e(label)}</h2><dl>{items}</dl></section>'
-    return picture(r,a.get('photo',(i+code)%2),'../').replace('<figcaption>','<figcaption>Regional scene · ')
-
+    return ''
 def inside(r,a):
-    data=MARKET[r['slug']];allitems=data+r['articles']+r['archive'];i=allitems.index(a)
-    code=list(NEWS).index(r['slug']);slot=(i+code*3)%14
+    data=MARKET[r['slug']];allitems=data+r['articles']+r['archive']+[r['insight']];i=allitems.index(a)
+    code=list(NEWS).index(r['slug']);slot=14 if i==14 else (i+code*3)%14
     if i<10:
         visual=bars(a)+(bars(a,True) if a['second'] else '')
         links=''.join(f'<a href="{e(url)}">{e(workbook(url))} ↗</a>' for url in a['links'])
@@ -122,25 +121,18 @@ def inside(r,a):
         period=a['period']
 
     else:
-        visual=local_context(r,a,i,code)
+        visual=picture(r,a['slug'],'../')+(graphic(r) if i==14 else local_context(r,a,i,code))
         source=sources(a)
-        period='Local analysis' if i<12 else 'Local feature'
+        period='Official data analysis' if i==14 else 'Local analysis' if i<12 else 'Local feature'
 
     if source:
         source='<details><summary>Sources and reporting notes</summary>'+source+'</details>'
     more=nextreads(allitems,i,code)
     anchor='market' if i<10 else ('guides' if i-10 in r['order'][:2] else 'local')
-    sharephoto=a.get('photo',1 if r['slug']=='sabah-labuan' and i in (1,9,10,12) else 0)
-    if code==0 and i in (7,9):sharephoto=1
-    if code==1 and i==11:sharephoto=1
-    if code==2 and i==12:sharephoto=1
-    if code==3 and i in (11,12):sharephoto=1
-    if code==4 and i in (7,9,12):sharephoto=1
-    if code==5 and i in (11,12):sharephoto=1
-    if code==6 and i in (0,2,4,6,7,9,11,12):sharephoto=1
-    if code==7 and i in (1,4,9):sharephoto=1
-    if code==9 and i==11:sharephoto=1
+    if i==14:anchor='insights'
+    sharephoto=a['slug']
     rel=path(a) if i>=10 else "market/"+a["slug"]+".html"
     body=[('<h2>'+e(h)+'</h2>' if h else '')+'<p>'+e(p)+'</p>' for h,p in a['sections']]
+    if i<10:body.insert(1,picture(r,a['slug'],'../'))
     main=f'''<main class="frame sheet"><article class="spread s{slot} {"feature" if i>=10 else "analysis"}"><div class="headline"><a class="back" href="../">{e(r["publication"])}  /</a> <span class="rubric">{e(a['category'])} · {e(period)}</span><h1>{e(a['title'])}</h1></div><div class="stand"><p>{e(a['deck'])}</p><time datetime="2026-12-26">26 December 2026</time>{SHARE}</div><div class="visual"><div class="charts">{visual}</div></div><div class="reading"><div class="copy first">{body[0]}</div><div class="copy rest">{compare(a)}{''.join(body[1:])}{district_view(a)}{explorer(a)}{example(a)}</div>{source}</div><aside class="continue"><h2>Read next</h2>{more}<a class="return" href="../#{anchor}">← {e(r['publication'])}</a></aside></article></main>'''
     return shell(r,'../',a['title']+' | '+r['publication'],a['deck'],main,'inside',rel,sharephoto)

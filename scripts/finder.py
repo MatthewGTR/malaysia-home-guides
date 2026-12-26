@@ -9,28 +9,28 @@ def directory_body(regions):
     for r in regions:
         name=r['name']
         slug=r['slug']
-        photo=PHOTOS[slug][r.get('cover',0)]
+        photo=PHOTOS[slug][(r['articles']+r['archive'])[r['order'][0]]['slug']]
         x=photo
         title=x['caption']
-        credits.append(f'<li>{e(title)} · <a href="{e(x["source"])}">{e(x["author"])}</a> · <a href="{e(x["link"])}">{e(x["license"])}</a> · Resized and cropped for display</li>')
+        credits.append(f'<li>{e(title)} · <a href="{e(x["source"])}">{e(x["author"])}</a> · <a href="{e(x["link"])}">{e(x["license"])}</a> · WebP and display crops under the linked licence</li>')
         articles=r['articles']+r['archive']
         records=[]
-        for item in [articles[i] for i in r['order']]+MARKET[slug]:
+        for item in [articles[i] for i in r['order']]+[r['insight']]+MARKET[slug]:
             url=path(item) if 'sections' in item and 'sources' in item else 'market/'+item['slug']+'.html'
             text=' '.join(x for section in item['sections'] for x in section)+' '+item['deck']+' '+item['category']
             # Casefold and group the terms for compact, client-side keyword search.
             idx=' '.join(sorted(set(re.findall(r"[a-z0-9]+",text.replace(',','').lower()))))
             records.append([item['title'],item['category'],url,idx])
         index.append(dict(slug=slug,publication=r['publication'],name=name,records=records))
-        cards.append(f'<a class="regioncard" data-region="{e(name+" "+r["areas"],quote=True)}" href="{slug}/"><img src="{slug}/assets/{x["file"]}" alt="{e(title)}" loading="lazy"><div class="regioncontent"><span class="category">{e(r["publication"])}</span><h2>{e(name)}</h2><p>{e(r["headline"])}</p><span class="readmore">Explore this edition →</span></div></a>')
+        cards.append(f'<a class="regioncard" data-region="{e(name+" "+r["areas"],quote=True)}" href="{slug}/"><img src="{slug}/assets/{x["file"]}" alt="{e(title)}" fetchpriority="low"><div class="regioncontent"><span class="category">{e(r["publication"])}</span><h2>{e(name)}</h2><p>{e(r["headline"])}</p><span class="readmore">Explore this edition →</span></div></a>')
     data=json.dumps(index,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
     return f'''<header class="topbar"><nav class="nav shell" aria-label="Main navigation"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">M</span><span><span class="brand-title">MALAYSIA PROPERTY PRESS</span><span class="brand-sub">10 regional publications</span></span></a><div class="nav-links"><a href="#regions">Find a story</a></div></nav></header>
     <main class="shell"><section class="directoryhero"><span class="label">Local property news</span><h1>What’s happening on your street?</h1>
     <p>Follow the stories behind Malaysia’s homes, from the last ferry to Butterworth to the wait for keys in Klebang.</p></section>
     <section id="regions" aria-label="Search publications and stories">
     <div class="finder" hidden>
-    <div class="filter"><label for="region-search">Search all 140 stories</label><input type="search" id="region-search" placeholder="Try Kulai, parking or flood" autocomplete="off"></div>
-    <div class="quick"><button type="button">Kulai</button><button type="button">Rent</button><button type="button">Flood</button><button type="button">Water</button><button type="button">RM300,000</button><button class="reset" type="button" hidden>Clear</button></div></div>
+    <div class="filter"><label for="region-search">Search all 150 stories</label><input type="search" id="region-search" placeholder="Try Kulai, parking or flood" autocomplete="off"></div>
+    <div class="quick"><button type="button" id="insight-filter">Data stories</button><button type="button">Kulai</button><button type="button">Rent</button><button type="button">Flood</button><button type="button">Water</button><button type="button">RM300,000</button><button class="reset" type="button" hidden>Clear</button></div></div>
     <p id="result-count" class="meta" aria-live="polite">10 regional publications</p>
     <div id="matches" hidden></div><div class="regiongrid">{''.join(cards)}</div>
     <details class="photolist"><summary>Regional photo credits</summary><ul>{''.join(credits)}</ul></details></section>
@@ -51,7 +51,7 @@ SEARCH='''<script>
       if(q){
         books[i].records.forEach(([title,category,url,body])=>{
           const h=normal(title),text=h+' '+body;
-          if(!match(normal(books[i].name+" "+books[i].publication)+' '+text))return;
+          if(q==='data stories'?!url.startsWith('insights/'):!match(normal(books[i].name+" "+books[i].publication)+' '+text))return;
           const score=(h.includes(q)?12:0)+(match(h)?4:0)+(match(text)?2:0)+(url.startsWith('market/')?0:1);
           hits.push({score,title,category,href:books[i].slug+'/'+url,pub:books[i].publication});
           regionMatch=true;
@@ -75,8 +75,27 @@ SEARCH='''<script>
     }
  }
  document.querySelector('.finder').hidden=false;
- input.oninput=()=>{limit=8;show()};
- document.querySelectorAll('.quick button').forEach(btn=>btn.onclick=()=>{input.value=btn===reset?'':btn.textContent;input.focus();limit=8;show()});
- show();
+ function change(){
+   const selected=normal(input.value)==='data stories';
+   limit=selected?10:8;
+   document.querySelector('#insight-filter').setAttribute('aria-pressed',String(selected));
+   if(selected || location.hash==='#insights'){
+     try{history.replaceState(null,'',location.pathname+location.search+(selected?'#insights':''))}catch(e){}
+   }
+   show();
+ }
+ input.oninput=change;
+ document.querySelectorAll('.quick button').forEach(btn=>btn.onclick=()=>{input.value=btn===reset?'':btn.textContent;input.focus();change()});
+ function restore(){
+   if(location.hash==='#insights'){
+     input.value='Data stories';
+     change();
+     document.querySelector('#regions').scrollIntoView({block:'start',behavior:'instant'});
+   }else if(normal(input.value)==='data stories'){
+     input.value='';change();
+   }else{show()}
+ }
+ window.addEventListener('hashchange',restore);
+ restore();
 })();
 </script>'''

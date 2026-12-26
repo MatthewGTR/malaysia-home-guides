@@ -71,13 +71,16 @@ paragraphs=[p.casefold().strip() for a in stories for h,p in a['sections']]
 assert len(paragraphs)==len(set(paragraphs))
 for region in market:
     items=list((root/region).glob('*/*.html'))
-    assert len(items)==14
-    assert len({p.read_text().split('class="spread ')[1].split('"')[0] for p in items})==14
+    assert len(items)==15
+    assert len({p.read_text().split('class="spread ')[1].split('"')[0] for p in items})==15
 charts=sum(p.read_text().count('<figure class="plot">') for p in root.glob('*/market/*.html'))
 print(f'PASS: {count} served pages, {links} local links/assets, 100 unique market stories, {charts} article charts.')
 # Keep archive, local features and market analyses distinct across editions.
 all_stories = stories + [a for r in regions for a in r['articles']] + [a for r in news.values() for a in r['articles']]
-assert len(all_stories)==140
+insights=json.loads((ROOT/'src/insights.json').read_text())
+assert len(insights)==10
+all_stories+=list(insights.values())
+assert len(all_stories)==150
 for key in ['title','deck']:
     assert len({a[key].strip().casefold() for a in all_stories})==len(all_stories)
 copy=[p.casefold().strip() for a in all_stories for h,p in a['sections']]
@@ -86,7 +89,7 @@ for a in all_stories:
     if 'comparison' in a:
         assert a['comparison']['caption'] and len(set(map(len,a['comparison']['rows'])))==1
 for page,soup in cache.items():
-    if page.parent.name not in ('guides','market','news'):continue
+    if page.parent.name not in ('guides','market','news','insights'):continue
     raw=page.read_text()
     assert raw.count('<aside class="continue">')==1
     suggestions=[a['href'] for tag,a in soup.tags if tag=='a' and a.get('class')=='entry']
@@ -140,4 +143,18 @@ for market in BUDGETS.values():
         for count in range(1,11):
             w,t,p,low,high=snapshot(market,count,i)
             assert 0<=low<=high<=w<=t and high<=t-p and 0<=w-low<=p
-print('PASS: all 140 stories linked from their editions, sharing tags, local sources and 480 price comparisons checked.')
+print('PASS: all 150 stories linked from their editions, sharing tags, local sources and 480 price comparisons checked.')
+
+photos=json.loads((ROOT/'src/photographs.json').read_text())
+assert len({item['source'] for group in photos.values() for item in group.values()})==150
+for region,group in photos.items():
+    assert len(group)==15
+    for item in group.values():
+        assert all(item[key] for key in ('file','author','license','link','source','caption'))
+        assert (ROOT/region/'assets'/item['file']).read_bytes()[8:12]==b'WEBP'
+    for page in (ROOT/region).glob('*/*.html'):
+        html=page.read_text()
+        assert html.count('<img ')==1 and 'Photo credit' in html
+    home=(ROOT/region/'index.html').read_text()
+    assert home.count('<img ')==12 and '<svg class="print"' not in home
+print('PASS: 150 distinct licensed photographs, local copies, alt text, source links and article credits.')

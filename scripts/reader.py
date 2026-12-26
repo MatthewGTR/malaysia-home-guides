@@ -5,7 +5,7 @@ from regional_designs import PHOTOS
 BASE='https://matthewgtr.github.io/malaysia-home-guides/'
 def social(r,path,photo,article):
     url=BASE+r['slug']+'/'+path
-    x=PHOTOS[r['slug']][photo]
+    x=PHOTOS[r['slug']]['new' if photo==r['insight']['slug'] else photo]
     meta={'og:site_name':r['publication'],'og:locale':'en_MY','og:type':'article' if article else 'website','og:url':url,
           'og:image':BASE+r['slug']+'/assets/'+x['file'],'og:image:alt':'Regional scene · '+x['caption']+' · '+x['author']+' · '+x['license']}
     return ''.join(f'<meta property="{k}" content="{e(v,quote=True)}">' for k,v in meta.items())+'<meta name="twitter:card" content="summary_large_image">'

@@ -1,0 +1,893 @@
+{
+  "kuala-lumpur": {
+    "slug": "kl-70-plus-under-fives",
+    "category": "City life",
+    "title": "KL now has more residents aged 70 and over than children under five",
+    "deck": "In 2020, under-fives outnumbered people aged 70 and above by 51,000. A city growing older has a practical lesson for families choosing a high-rise home.",
+    "sections": [
+      [
+        "",
+        "In 1980, Kuala Lumpur had seven children under five for every resident aged 70 or older. Last year, the two groups drew level at about 101,200 each. This year, for the first time in the city’s published population series, the older group is larger."
+      ],
+      [
+        "",
+        "The Department of Statistics Malaysia puts the mid-2026 figures at roughly 102,300 people aged 70 and above and 99,400 children under five. That gap of 2,900 is small. How Kuala Lumpur got there is the more revealing part."
+      ],
+      [
+        "A bigger city with 29,700 fewer small children",
+        "Between the adjusted 2020 census and the 2026 estimate, KL grew by about 100,200 people. Yet the number of under-fives fell by 29,700. Over the same stretch, the population aged 70 and above grew by 24,200. The fall in the number of young children did slightly more to close the gap than the rise in older residents."
+      ],
+      [
+        "",
+        "A second change sits inside those figures. The number aged 80 and above went from 19,000 to 27,400, up 44% in six years. That is more than a third of the entire increase among people aged 70 and above."
+      ],
+      [
+        "",
+        "We added the four age bands starting at 70 in the federal territory. The published counts are rounded to the nearest hundred, so the apparent tie in 2025 is approximate. The figures cover KL itself. Cross the boundary into Selangor and those residents belong to a different count."
+      ],
+      [
+        "The lift test starts at the kerb",
+        "For a family viewing a high-rise with a toddler and an older parent, there is a useful detour to take before going up to the show unit. Start where a taxi can actually stop. Try to reach the lift with a pushchair without lifting a wheel or stepping into the path of a reversing car."
+      ],
+      [
+        "",
+        "Then try the return journey with the nearest lift out of the equation. Can someone using a walking frame get to the second lift on the same floor? If the answer involves a flight of stairs, the building may have two lifts on the brochure and just one that works for your family."
+      ]
+    ],
+    "sources": [
+      "https://data.gov.my/data-catalogue/population_state",
+      "https://storage.dosm.gov.my/population/population_state.csv"
+    ],
+    "evidence": [
+      "DOSM · State population series, census years, boundaries and rounding conventions.",
+      "DOSM · Annual population by age in W.P. Kuala Lumpur, both sexes and all ethnicities, 1980–2026. The 70+ total combines four age groups from 1991 onwards."
+    ],
+    "comparison": {
+      "caption": "Residents in W.P. Kuala Lumpur, rounded to the nearest hundred",
+      "rows": [
+        [
+          "Year",
+          "Under 5",
+          "Aged 70+"
+        ],
+        [
+          "1980",
+          "121,000",
+          "17,000"
+        ],
+        [
+          "2020",
+          "129,100",
+          "78,100"
+        ],
+        [
+          "2025",
+          "101,200",
+          "101,200"
+        ],
+        [
+          "2026",
+          "99,400",
+          "102,300"
+        ]
+      ]
+    },
+    "context": [
+      "KL’s population shift since 2020",
+      [
+        "+100,200",
+        "Total residents"
+      ],
+      [
+        "−29,700",
+        "Children under five"
+      ],
+      [
+        "+24,200",
+        "Residents aged 70 and above"
+      ]
+    ]
+  },
+  "selangor": {
+    "slug": "sepang-income-gap-rent",
+    "category": "Household budgets",
+    "title": "Sepang’s average household income rose RM2,233. Its median fell RM1,477",
+    "deck": "Sepang recorded Selangor’s biggest rise in average income and its only fall at the midpoint. Put the same rent against those two numbers and the story changes direction.",
+    "sections": [
+      [
+        "",
+        "Imagine a home in Sepang district at RM3,000 a month. Leave the rent untouched for two years. Has it become easier for a local household to afford?"
+      ],
+      [
+        "",
+        "Use the district’s average gross household income and the rent takes a smaller bite, down from 21.9% in 2022 to 18.9% in 2024. Use the income of the household midway up the distribution and the same bill grows from 23.8% to 27.0%."
+      ],
+      [
+        "",
+        "The rent is hypothetical. Both sets of incomes come straight from the Department of Statistics Malaysia’s district surveys. Sepang was the only one of Selangor’s nine districts where the two measures moved in opposite directions between those surveys."
+      ],
+      [
+        "How Sepang lost its lead to Ulu Langat",
+        "In 2022, Sepang led the state on both counts. Its median monthly household income was RM12,608, a lead of RM1,398 over Ulu Langat. Two years later Ulu Langat was ahead by RM273. It took a rise of just RM194 in Ulu Langat to help turn that race around. Most of the change came from Sepang’s slide to RM11,131."
+      ],
+      [
+        "",
+        "Meanwhile, Sepang’s average climbed to RM15,906. That left RM4,775 between the average and the median, more than four times the gap in 2022."
+      ],
+      [
+        "",
+        "An exceptionally large income can lift the average even if it leaves the household in the middle in exactly the same place. A separate measure of how unevenly income was distributed, the Gini coefficient, also rose in Sepang, from 0.229 to 0.332. The surveys cannot tell us which individual families gained or lost income."
+      ],
+      [
+        "What a landlord can learn from half the district",
+        "At the 2024 midpoint, that hypothetical RM3,000 rent would take about 27 sen of every ringgit of gross household income. For the half of households below that midpoint, the share would be higher still."
+      ],
+      [
+        "",
+        "That group includes homeowners. To judge the rent on a particular flat in Cyberjaya, ask what tenants have recently agreed to pay for units in the same block, with similar furnishings and parking. The district average includes the income of a family that owns its home outright. That family may never come for a viewing."
+      ]
+    ],
+    "sources": [
+      "https://www.dosm.gov.my/uploads/release-content/file_20260312155051.pdf#page=45",
+      "https://storage.dosm.gov.my/hies/hies_district.csv",
+      "https://open.dosm.gov.my/data-catalogue/hies_district"
+    ],
+    "evidence": [
+      "DOSM · Selangor household income report, Table 1.5. Mean and median gross monthly incomes by district in 2022 and 2024.",
+      "DOSM · District household survey data for all nine Selangor districts, including Sepang’s Gini coefficients.",
+      "OpenDOSM · Definitions of gross household income and income inequality, with survey limitations."
+    ],
+    "comparison": {
+      "caption": "What a fixed RM3,000 monthly rent would take in Sepang district",
+      "rows": [
+        [
+          "Gross income",
+          "2022",
+          "2024"
+        ],
+        [
+          "Mean",
+          "RM13,673",
+          "RM15,906"
+        ],
+        [
+          "Rent / mean",
+          "21.9%",
+          "18.9%"
+        ],
+        [
+          "Median",
+          "RM12,608",
+          "RM11,131"
+        ],
+        [
+          "Rent / median",
+          "23.8%",
+          "27.0%"
+        ]
+      ]
+    },
+    "context": [
+      "Sepang in the 2024 survey",
+      [
+        "RM15,906",
+        "Mean gross monthly household income"
+      ],
+      [
+        "RM11,131",
+        "Median gross monthly household income"
+      ],
+      [
+        "RM4,775",
+        "Distance between the two measures"
+      ]
+    ]
+  },
+  "johor": {
+    "slug": "muar-jb-terrace-price-gap",
+    "category": "Terrace houses",
+    "title": "Muar’s RM95,000 terrace price gap with JB shrinks to RM11,750 upmarket",
+    "deck": "At RM500,000, a buyer could match or beat the price in roughly three quarters of sampled terrace sales in Batu Pahat. In Muar that sum falls short of the midpoint.",
+    "sections": [
+      [
+        "",
+        "Draw a line at RM500,000 through Johor’s terrace house sales and it lands in three very different places. In Batu Pahat it clears the price paid in about three out of four sales. In Johor Bahru it barely clears the bottom quarter. In Muar it falls RM5,000 short of the middle."
+      ],
+      [
+        "",
+        "Those positions come from the National Property Information Centre’s residential price sample for July to September 2026. At first glance, the middle sale makes Muar look comfortably cheaper than JB. The respective medians were RM505,000 and RM600,000."
+      ],
+      [
+        "Where the RM95,000 gap goes",
+        "Line up each district’s sales from cheapest to dearest. A quarter of the way along, the gap is even wider. Muar’s lower quartile was RM382,500 against RM493,625 in JB, a difference of RM111,125."
+      ],
+      [
+        "",
+        "Now move from the middle to the point where the most expensive quarter begins. In Johor Bahru that takes another RM145,250. In Muar it takes RM228,500. That extra stretch eats up RM83,250 of the difference between the two medians."
+      ],
+      [
+        "",
+        "The result is a pair of remarkably close figures. The upper quarter began at RM733,500 in Muar and RM745,250 in JB. A RM740,000 terrace would sit on opposite sides of that threshold in the two districts."
+      ],
+      [
+        "Batu Pahat makes a better test of the budget",
+        "The upper quartile in Batu Pahat was RM485,000. That sits RM20,000 below even the middle sale in Muar. For a family with RM500,000 to spend and a reason to live in either district, the choice of town changes where their budget sits among past buyers."
+      ],
+      [
+        "",
+        "There is a catch in Muar. The sample contained 54 terraces, compared with 166 in Batu Pahat and 608 in JB. Just 13 or 14 sales make up Muar’s top quarter. The district figures mix different estates, plot sizes and building ages, and tell us little about any one street."
+      ],
+      [
+        "",
+        "If a seller wants RM740,000 in Muar, ask to see the last few transfers in that taman. Separate corner lots from intermediate units and match the land area. At that price, a comparison with the middle of the district leaves nearly a quarter of a million ringgit unexplained."
+      ]
+    ],
+    "sources": [
+      "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Harga%20Kediaman%20Sukuan/Q3%202026/3.%20Jadual%20Harga%20Kediaman%20Sukuan%20Tahunan%20Q3_2026.xlsx"
+    ],
+    "evidence": [
+      "NAPIC · Residential Prices Quarterly Update, Q3 2026. Johor Table 5.0, terraced house rows 43–53, with sample sizes and quartiles. Technical notes explain the sales covered."
+    ],
+    "comparison": {
+      "caption": "Terrace sale prices in Q3 2026. The upper quarter begins at the 75th percentile.",
+      "rows": [
+        [
+          "District",
+          "Median",
+          "75th percentile"
+        ],
+        [
+          "Batu Pahat",
+          "RM355,000",
+          "RM485,000"
+        ],
+        [
+          "Kulai",
+          "RM460,000",
+          "RM550,000"
+        ],
+        [
+          "Muar",
+          "RM505,000",
+          "RM733,500"
+        ],
+        [
+          "Johor Bahru",
+          "RM600,000",
+          "RM745,250"
+        ]
+      ]
+    },
+    "context": [
+      "How far JB prices sat above Muar’s",
+      [
+        "RM111,125",
+        "At the lower quartile"
+      ],
+      [
+        "RM95,000",
+        "At the midpoint"
+      ],
+      [
+        "RM11,750",
+        "At the upper quartile"
+      ]
+    ]
+  },
+  "penang": {
+    "slug": "penang-under-fives",
+    "category": "Ageing at home",
+    "title": "Penang’s mainland is just 2,200 behind the island in residents aged 65 and over",
+    "deck": "The island still has the older population. But more than half of Penang’s increase in residents aged 65 and above came from across the channel.",
+    "sections": [
+      [
+        "",
+        "In 2025, Seberang Perai Selatan was the one place in Penang where children under five still outnumbered people aged 65 and above. The children had a lead of about 600. The Department of Statistics Malaysia’s 2026 estimates put the older group ahead by 1,300."
+      ],
+      [
+        "",
+        "That leaves every district on the same side of a divide that ran through Penang in 2020. Back then, only Timur Laut had more people aged 65 and above than children under five. By 2023, Barat Daya, Seberang Perai Utara and Seberang Perai Tengah had joined it."
+      ],
+      [
+        "Two ways to get there",
+        "Look at what happened at opposite ends of the state. In Timur Laut, the number of children under five fell from 33,100 to 20,500 in six years. Over the same stretch, the older group grew by about 13,300. The two changes almost cancel each other out in a headcount. On the ground, they leave nearly three older residents for every young child."
+      ],
+      [
+        "",
+        "In Seberang Perai Selatan, both groups grew. The district had roughly 500 more under-fives in 2026 than in 2020, even after a dip in the final year. The older population grew roughly twelve times as much, climbing from about 8,100 to 14,400."
+      ],
+      [
+        "Where the larger increase happened",
+        "Group the districts by shore and an unexpected picture emerges. Timur Laut and Barat Daya together added about 19,800 residents aged 65 or over. The three mainland districts added 25,500. That puts 56% of the statewide increase in Seberang Perai."
+      ],
+      [
+        "",
+        "The island had about 61,400 older residents in 2020 and the mainland 53,500. In 2026 they reached 81,200 and 79,000 respectively. The gap has narrowed from 7,900 people to just 2,200."
+      ],
+      [
+        "A different question for a shoplot",
+        "Imagine choosing where to open a physiotherapy practice. On the island, older residents make up nearly 10% of the population. On the mainland the share is closer to 8%, yet the potential customer counts by age are surprisingly close. Before paying more for an island address, compare the number of homes within a short drive of each shoplot and how easily passengers can get out of a car at the door."
+      ],
+      [
+        "How we counted",
+        "We added the five age bands from 65 upwards in DOSM’s adjusted 2020 census and subsequent mid-year estimates. The figures are rounded to hundreds. They show how the age mix changed, without telling us which families moved or who shares a home."
+      ]
+    ],
+    "sources": [
+      "https://open.dosm.gov.my/data-catalogue/population_district"
+    ],
+    "evidence": [
+      "OpenDOSM · District population by age, 2020–2026. Both sexes and all ethnicities, ages 0–4 against the sum of ages 65–69 through 85+. Island totals combine Timur Laut and Barat Daya. Mainland totals combine all three Seberang Perai districts."
+    ],
+    "comparison": {
+      "caption": "Residents aged 65 and above per 100 children under five, rounded to the nearest person",
+      "rows": [
+        [
+          "District",
+          "2020",
+          "2026"
+        ],
+        [
+          "Timur Laut",
+          "143",
+          "296"
+        ],
+        [
+          "Seberang Perai Tengah",
+          "81",
+          "140"
+        ],
+        [
+          "Barat Daya",
+          "81",
+          "133"
+        ],
+        [
+          "Seberang Perai Utara",
+          "86",
+          "125"
+        ],
+        [
+          "Seberang Perai Selatan",
+          "64",
+          "110"
+        ]
+      ]
+    },
+    "context": [
+      "Growth in residents aged 65 and over, 2020 to 2026",
+      [
+        "+19,800",
+        "Penang Island"
+      ],
+      [
+        "+25,500",
+        "Seberang Perai"
+      ],
+      [
+        "56%",
+        "Mainland share of the statewide increase"
+      ]
+    ]
+  },
+  "kedah-perlis": {
+    "slug": "langkawi-kulim-incomes",
+    "category": "Household budgets",
+    "title": "Where did Langkawi’s RM752 income lead over Kulim go?",
+    "deck": "In just two survey rounds, Kulim edged ahead on household income. On spending, the gap between the two districts widened in Langkawi’s direction.",
+    "sections": [
+      [
+        "",
+        "In 2022, Langkawi had the highest median household income of Kedah’s 12 districts. Its RM752 monthly lead over Kulim added up to RM9,024 over a full year. In the 2024 survey the advantage switched sides, working out to RM1,836 a year in Kulim’s favour."
+      ],
+      [
+        "",
+        "Most of the turnaround happened on the mainland. Kulim’s median gross monthly household income rose by RM738 to RM5,236. Langkawi’s fell by RM167 to RM5,083. Together those movements produced a RM905 swing in the monthly gap."
+      ],
+      [
+        "An extra RM33 becomes RM302",
+        "In the first survey, the average Langkawi household spent RM3,680 a month, just RM33 more than the Kulim average. In the next, spending on the island reached RM4,356, up RM676. Kulim’s average rose RM407 to RM4,054."
+      ],
+      [
+        "",
+        "So a family comparing the two places in 2024 would find higher household income in Kulim and higher spending in Langkawi. Even switching from median to average income leaves Kulim ahead, at RM6,395 against RM6,278. The district totals leave open how much of the spending gap comes from housing, how much from other purchases and how much from differences in household size."
+      ],
+      [
+        "A near tie across the state line",
+        "Take Perlis as a check on how much income alone can tell a house hunter. Its statewide median was RM4,950 in 2024. Further south, Kedah’s Kuala Muda district recorded RM4,953. Treat that RM3 difference as a virtual tie in survey estimates. Yet average household spending was RM215 higher in Perlis each month."
+      ],
+      [
+        "",
+        "There is a tempting piece of arithmetic here. Subtract Langkawi’s RM4,356 in spending from RM5,083 in income and the answer is RM727. Is that what the middle household had left for a deposit every month?"
+      ],
+      [
+        "",
+        "The income figure marks the midpoint of all households ranked by gross income. The spending figure averages purchases across the whole district. Neither tells us what the household in the middle actually spent. Multiply RM727 by twelve and the result looks like a year’s savings goal. No household in the survey had to save that sum for the figures to come out this way."
+      ]
+    ],
+    "sources": [
+      "https://open.dosm.gov.my/data-catalogue/hies_district",
+      "https://open.dosm.gov.my/data-catalogue/hies_state"
+    ],
+    "evidence": [
+      "OpenDOSM · Gross monthly household income and mean monthly expenditure in Langkawi, Kulim and Kuala Muda, 2022 and 2024. Annual equivalents use twelve times the monthly difference.",
+      "OpenDOSM · Perlis statewide median gross monthly household income and mean monthly household expenditure in 2024."
+    ],
+    "comparison": {
+      "caption": "Monthly gross household income and household spending in 2024, in ringgit",
+      "rows": [
+        [
+          "Area",
+          "Median income",
+          "Mean spending"
+        ],
+        [
+          "Langkawi",
+          "5,083",
+          "4,356"
+        ],
+        [
+          "Kulim",
+          "5,236",
+          "4,054"
+        ],
+        [
+          "Kuala Muda",
+          "4,953",
+          "3,869"
+        ],
+        [
+          "Perlis (state)",
+          "4,950",
+          "4,084"
+        ]
+      ]
+    },
+    "context": [
+      "The monthly income reversal",
+      [
+        "RM752",
+        "Langkawi’s median lead in 2022"
+      ],
+      [
+        "RM153",
+        "Kulim’s median lead in 2024"
+      ],
+      [
+        "RM905",
+        "Total swing between surveys"
+      ]
+    ]
+  },
+  "perak": {
+    "slug": "kinta-employed-households",
+    "category": "Work and housing",
+    "title": "Kinta counted 26,300 more people in work. How many needed a new home?",
+    "deck": "The district that includes Ipoh recorded Perak’s biggest employment gain between 2022 and 2024. Manjung pulled further ahead on median household income.",
+    "sections": [
+      [
+        "",
+        "Imagine two adults in Ipoh who start work on the same Monday. One moves into a rented flat. The other stays in the family home and starts helping with the mortgage. In Perak’s employment figures they look exactly alike."
+      ],
+      [
+        "",
+        "The scale of the difference matters for anyone counting on new tenants in Kinta. The district recorded 448,500 employed people in 2024, up from 422,200 two years earlier. Its increase of 26,300 was more than three times the next largest in Perak, Manjung’s 7,800."
+      ],
+      [
+        "Where the 26,300 came from",
+        "Only a small part of the increase has a matching fall in unemployment. Kinta’s unemployed count dropped by 1,900. The labour force itself, which includes everyone in work and those counted as unemployed, expanded by 24,400. Those two changes together account for the full increase."
+      ],
+      [
+        "",
+        "The annual figures cannot distinguish a newcomer to Ipoh from a long-time resident returning to paid work. They also count people who worked just one hour for pay, profit or family gain in the survey reference week. A full-time salary and the ability to carry a tenancy are separate questions."
+      ],
+      [
+        "Manjung closes the gap",
+        "In Kinta the share of people aged 15 to 64 in work rose from 69.7% to 70.6%. Manjung’s rose from 66.6% to 68.8%. That cut the distance between the two districts from 3.1 percentage points to 1.8."
+      ],
+      [
+        "",
+        "Then look at the household survey for the same two years. Manjung already had a small lead in median gross monthly household income in 2022, at RM5,135 against Kinta’s RM5,037. By 2024, Manjung’s lead had widened from RM98 to RM244."
+      ],
+      [
+        "",
+        "For an owner considering a second flat in Ipoh, the biggest missing number is how many of those working people have signed a lease of their own. A second earner could help a family keep its present home. Two new earners could share one rental. Recent signed rents and the time similar flats sat empty in the same building would tell an owner much more about a prospective tenancy."
+      ]
+    ],
+    "sources": [
+      "https://open.dosm.gov.my/data-catalogue/lfs_district",
+      "https://open.dosm.gov.my/data-catalogue/hies_district"
+    ],
+    "evidence": [
+      "OpenDOSM · Annual district labour force, employment, unemployment and employment-to-population ratios for 2022 and 2024. Counts converted from thousands of people.",
+      "OpenDOSM · Median gross monthly household income in Kinta and Manjung in the 2022 and 2024 household surveys."
+    ],
+    "comparison": {
+      "caption": "What changed in each district between 2022 and 2024",
+      "rows": [
+        [
+          "Measure",
+          "Kinta",
+          "Manjung"
+        ],
+        [
+          "People in work",
+          "+26,300",
+          "+7,800"
+        ],
+        [
+          "Employment share, ages 15–64",
+          "+0.9 pts",
+          "+2.2 pts"
+        ],
+        [
+          "Median monthly income",
+          "+RM99",
+          "+RM245"
+        ]
+      ]
+    },
+    "context": [
+      "Kinta’s labour force, 2022 to 2024",
+      [
+        "+24,400",
+        "Change in labour force size"
+      ],
+      [
+        "−1,900",
+        "Change in unemployed people"
+      ],
+      [
+        "+26,300",
+        "Change in people employed"
+      ]
+    ]
+  },
+  "negeri-sembilan-melaka": {
+    "slug": "jasin-seremban-income-gap",
+    "category": "Household incomes",
+    "title": "Seremban’s RM489 income lead over Jasin shrank to RM71",
+    "deck": "A landlord looking at district averages would still see a RM640 gap. Move to the middle household and almost all of it disappears.",
+    "sections": [
+      [
+        "",
+        "Imagine two families looking for a terrace to rent, one in Jasin and one in Seremban. Each earns the median household income for its district. In 2022, the Seremban family had RM5,868 more coming in over a year. Using the 2024 survey figures, the annual difference comes to just RM852."
+      ],
+      [
+        "The distance closed from Jasin’s side",
+        "The Department of Statistics Malaysia puts Jasin’s gross monthly household median at RM6,401 in 2024, up RM506 in two years. Seremban reached RM6,472, a rise of RM88. That works out to growth of 8.6% in Jasin and 1.4% in Seremban, before inflation."
+      ],
+      [
+        "",
+        "The gap narrowed by RM418 a month, or 85% of its original size. The RM71 left over is small enough to treat the two survey estimates as close. The published figures alone cannot tell us whether that remaining difference is statistically significant."
+      ],
+      [
+        "Melaka Tengah pulls away",
+        "Look at Melaka Tengah instead of Jasin. In 2022 its median was RM173 above Seremban’s. By 2024 the difference had grown to RM943. Anyone using a single Melaka income figure to price a rental in both districts would miss a RM1,014 monthly divide within the state."
+      ],
+      [
+        "Which household is the rent meant for?",
+        "A Seremban owner could point to average household income of RM8,395, against RM7,755 in Jasin. A few high incomes can pull an average up. The median marks the point with half of households on either side, a useful second check on a pitch aimed at the middle of the market."
+      ],
+      [
+        "",
+        "Suppose the Seremban house costs RM200 more each month. At the two district medians the extra rent alone would swallow the entire RM71 income difference and another RM129. A shorter commute might be worth that much. Ask what the move saves in fuel, tolls and childcare before accepting the premium."
+      ],
+      [
+        "",
+        "The RM200 is an example. For an actual negotiation, compare signed rents for similar terraces in the same neighbourhood. These surveys cover different households, including owners, and measure gross income before deductions. They cannot tell us what a particular tenant can afford."
+      ]
+    ],
+    "sources": [
+      "https://storage.dosm.gov.my/hies/hies_district.csv",
+      "https://open.dosm.gov.my/data-catalogue/hies_district"
+    ],
+    "evidence": [
+      "DOSM household survey data (CSV) · Seremban, Jasin and Melaka Tengah, 2022 and 2024. We subtracted district medians for each year and multiplied the monthly differences by 12 for the annual examples.",
+      "OpenDOSM · Definitions of mean and median gross monthly household income by administrative district."
+    ],
+    "comparison": {
+      "caption": "Median gross household income per month, DOSM",
+      "rows": [
+        [
+          "District",
+          "2022",
+          "2024"
+        ],
+        [
+          "Jasin",
+          "RM5,895",
+          "RM6,401"
+        ],
+        [
+          "Seremban",
+          "RM6,384",
+          "RM6,472"
+        ],
+        [
+          "Melaka Tengah",
+          "RM6,557",
+          "RM7,415"
+        ]
+      ]
+    },
+    "context": [
+      "Monthly income gains from 2022 to 2024",
+      [
+        "+RM88",
+        "Seremban"
+      ],
+      [
+        "+RM506",
+        "Jasin"
+      ],
+      [
+        "+RM858",
+        "Melaka Tengah"
+      ]
+    ]
+  },
+  "east-coast": {
+    "slug": "kuantan-age-crossover",
+    "category": "Family homes",
+    "title": "Kuantan gained 33,400 residents and lost 7,100 children under five",
+    "deck": "In 2020, Kuantan had 10,000 more small children than people aged 65 and over. By 2026 the older group was ahead. In Kuala Terengganu, children widened their lead.",
+    "sections": [
+      [
+        "",
+        "Which bedroom would you give up to get a proper bathroom downstairs? In Kuantan, that question deserves a place alongside the familiar one about how far the house is from school."
+      ],
+      [
+        "",
+        "For every 100 children under five in Kuantan district, the 2020 census recorded about 78 residents aged 65 or older. By mid-2026, the Department of Statistics Malaysia estimates there were 116. Both groups changed size even as the district grew from 548,000 residents to 581,400."
+      ],
+      [
+        "The year the lines crossed",
+        "We added up the five age bands from 65 upwards in each year of the department’s district tables. In 2024, young children still had a narrow lead in Kuantan, 40,200 to 39,000. A year later the estimates put the older group ahead by 2,500. In 2026 the gap reached 5,900."
+      ],
+      [
+        "",
+        "The change is particularly striking at the oldest end. The estimated number of people aged 85 and over rose from 2,600 in 2020 to 4,500 in 2026. That increase alone accounts for roughly a fifth of the growth in Kuantan’s entire 65-plus population."
+      ],
+      [
+        "Kuala Terengganu went the other way",
+        "In Kuala Terengganu district, the lead held by the under-fives actually widened. Their numbers rose by about 6,200 over the six years, against 3,900 for the older group. In Kota Bharu, the two groups nearly drew level. About 49,100 children under five lived there in 2026, alongside 48,000 residents aged 65 and up."
+      ],
+      [
+        "",
+        "These are administrative districts. The figures for 2020 come from the adjusted census, and later years are mid-year estimates rounded to hundreds. They count people of different ages, with no way to tell how many share a roof."
+      ],
+      [
+        "The room behind the kitchen",
+        "For a household that does expect a parent to move in, try drawing a route on the floor plan from the downstairs bedroom to the shower. Does it go through a wet kitchen, over a raised sill or up a flight of stairs? A four-bedroom terrace with the only showers upstairs can still leave a family hunting for space to put one in."
+      ]
+    ],
+    "sources": [
+      "https://open.dosm.gov.my/data-catalogue/population_district",
+      "https://storage.dosm.gov.my/population/population_district.csv"
+    ],
+    "evidence": [
+      "OpenDOSM · Population by administrative district. Census basis, age groups, units and estimation method.",
+      "DOSM · District population file, 2020–2026. Both sexes, all ethnic groups. We summed the five bands from 65–69 to 85+ and compared them with ages 0–4."
+    ],
+    "comparison": {
+      "caption": "Estimated residents in three East Coast districts, mid-2026",
+      "rows": [
+        [
+          "District",
+          "Under 5",
+          "Aged 65+"
+        ],
+        [
+          "Kuantan",
+          "37,600",
+          "43,500"
+        ],
+        [
+          "Kota Bharu",
+          "49,100",
+          "48,000"
+        ],
+        [
+          "Kuala Terengganu",
+          "26,600",
+          "21,000"
+        ]
+      ]
+    },
+    "context": [
+      "Kuantan residents aged 65+ per 100 under-fives",
+      [
+        "78",
+        "At the 2020 census"
+      ],
+      [
+        "97",
+        "In 2024, the last year below 100"
+      ],
+      [
+        "116",
+        "In the 2026 estimate"
+      ]
+    ]
+  },
+  "sabah-labuan": {
+    "slug": "putatan-household-income",
+    "category": "Household budgets",
+    "title": "Putatan takes Sabah’s top income spot at the median, RM667 ahead of KK",
+    "deck": "Putatan climbed from third to first in two years. Kota Kinabalu still leads on average household income, but a rent of RM1,500 eats up more of the middle household’s budget there.",
+    "sections": [
+      [
+        "",
+        "A household on RM6,000 a month would sit just inside the upper half of Kota Kinabalu’s income distribution. In Putatan it would fall in the lower half. Yet Kota Kinabalu’s average household income was RM1,338 higher."
+      ],
+      [
+        "",
+        "We ranked all 28 Sabah districts listed in the Department of Statistics Malaysia’s 2024 household survey twice. The same three names rose to the top each time, in precisely the opposite order."
+      ],
+      [
+        "The RM2,819 gap inside KK",
+        "Add up every household’s gross monthly income and divide by the number of households. On that measure, Kota Kinabalu led with RM8,715, followed by Penampang and Putatan. A few very high incomes can pull that average up considerably."
+      ],
+      [
+        "",
+        "Line the households up from lowest income to highest and take the middle instead. Kota Kinabalu drops to RM5,896, a gap of RM2,819 between the two measures. Putatan’s gap was just RM814. Its median of RM6,563 put it RM667 ahead of KK, with Penampang between them at RM6,090."
+      ],
+      [
+        "",
+        "There is a second clue in the survey. On the Gini scale, where a higher reading means income is more unevenly distributed, KK scored 0.426. Penampang recorded 0.348 and Putatan 0.289."
+      ],
+      [
+        "Putatan was third two years earlier",
+        "Penampang topped the 2022 median ranking. Putatan then stood at RM5,699, behind both neighbours. Its median rose RM864 between surveys while KK’s slipped RM61 and Penampang’s fell RM175. These are estimates in ringgit at the time. The surveys cannot tell us how much any individual family’s income changed."
+      ],
+      [
+        "What RM1,500 takes out of the month",
+        "Try a hypothetical RM1,500 rent against the two KK figures. It takes 17.2% of the average gross household income and 25.4% of the median. In Putatan the corresponding shares are 20.3% and 22.9%."
+      ],
+      [
+        "",
+        "That rent is an illustration. The survey covers households across the district, including homeowners, and measures income before deductions. Still, if a pitch for a KK apartment says RM1,500 comes to less than a fifth of local household income, ask which figure went into the calculation. At least half the district’s households would have to put more than a quarter towards it."
+      ]
+    ],
+    "sources": [
+      "https://open.dosm.gov.my/data-catalogue/hies_district",
+      "https://storage.dosm.gov.my/hies/hies_district.csv"
+    ],
+    "evidence": [
+      "OpenDOSM · Household income and expenditure by administrative district. Definitions of gross monthly household income, mean, median and Gini coefficient.",
+      "DOSM · District household survey file. We ranked Sabah districts in 2022 and 2024 and divided an illustrative RM1,500 rent by each 2024 income measure."
+    ],
+    "comparison": {
+      "caption": "Gross monthly household income by district, 2024",
+      "rows": [
+        [
+          "Sabah district",
+          "Mean",
+          "Median"
+        ],
+        [
+          "Kota Kinabalu",
+          "RM8,715",
+          "RM5,896"
+        ],
+        [
+          "Penampang",
+          "RM7,550",
+          "RM6,090"
+        ],
+        [
+          "Putatan",
+          "RM7,377",
+          "RM6,563"
+        ]
+      ]
+    },
+    "context": [
+      "RM1,500 as a share of median household income",
+      [
+        "25.4%",
+        "Kota Kinabalu"
+      ],
+      [
+        "24.6%",
+        "Penampang"
+      ],
+      [
+        "22.9%",
+        "Putatan"
+      ]
+    ]
+  },
+  "sarawak": {
+    "slug": "bintulu-kuching-terrace-sales",
+    "category": "New launches",
+    "title": "After 6 months, Bintulu had sold 47 terraces. Kuching had sold 1",
+    "deck": "Developers launched almost identical numbers of RM600,001 to RM700,000 terraces. Then, from month 6 to month 9, each district recorded exactly 12 more sales.",
+    "sections": [
+      [
+        "",
+        "Kuching had a four-house head start. Developers there launched 107 two- and three-storey terraces priced from RM600,001 to RM700,000 in the first quarter of 2026. In Bintulu, they launched 103."
+      ],
+      [
+        "",
+        "At the six-month mark, the National Property Information Centre recorded 47 sales from the Bintulu batch. Kuching had one."
+      ],
+      [
+        "Twelve more sales apiece",
+        "Over the next three months each district added exactly 12 sales. Kuching finally found some momentum, yet the gap stayed at 46 homes. By the nine-month count, Bintulu had sold 57.3% of its original batch and Kuching 12.1%."
+      ],
+      [
+        "",
+        "It is easy to miss that late burst in Kuching. Across all price brackets, the district recorded 21 sales within nine months from the 270 taller terraces launched that quarter. More than half of those sales came from this single RM100,000 band in the final three months alone."
+      ],
+      [
+        "How much does the choice of house matter?",
+        "Stay in Kuching, keep the same launch quarter and budget, and look at single-storey terraces. Developers offered just 12. Five sold within nine months. That is a much larger share, though with so few homes on offer a single sale moves the rate by more than eight percentage points."
+      ],
+      [
+        "",
+        "Bintulu offered another surprise. Of the 24 taller terraces launched there between RM800,001 and RM900,000, 15 sold within nine months. Even that more expensive group sold a slightly larger share than the 103 in the lower bracket."
+      ],
+      [
+        "Which units are left?",
+        "Subtract the reported sales and the original RM600,001 to RM700,000 batch leaves 94 homes in Kuching and 44 in Bintulu without a recorded sale at nine months. Those counts say nothing about which lots a buyer can reserve today. The district tables also leave out project names, land sizes and the individual prices agreed."
+      ],
+      [
+        "",
+        "For someone shown a nearly sold-out phase in Kuching, the useful follow-up is to ask for the dated lot plan for the entire release. How many of the remaining terraces have the same frontage and asking price as the one on display? The district can have 94 homes left on paper while the choice on a particular street is much narrower."
+      ]
+    ],
+    "sources": [
+      "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Inventori%20Harta%20Tanah/Laporan%20Jadual%20Status%20Harta%20Tanah/Q3%202026/Table%20New%20Launches%20Kediaman%20Q3%202026_new%20format.xlsx"
+    ],
+    "evidence": [
+      "NAPIC · Q3 2026 residential launches, Table 1.1, Sarawak worksheet. Q1 2026 launches by district, type and price. We subtracted six-month cumulative sales from nine-month sales to isolate the last three months. The latest quarter is preliminary."
+    ],
+    "comparison": {
+      "caption": "Two- and three-storey terraces at RM600,001 to RM700,000, Q1 2026 launches",
+      "rows": [
+        [
+          "Stage",
+          "Bintulu",
+          "Kuching"
+        ],
+        [
+          "Launched",
+          "103",
+          "107"
+        ],
+        [
+          "Sold by 6 months",
+          "47",
+          "1"
+        ],
+        [
+          "Sold by 9 months",
+          "59",
+          "13"
+        ],
+        [
+          "Share sold",
+          "57.3%",
+          "12.1%"
+        ]
+      ]
+    },
+    "context": [
+      "Sales in the same price band",
+      [
+        "4",
+        "Extra terraces launched in Kuching"
+      ],
+      [
+        "46",
+        "Bintulu’s sales lead at six months"
+      ],
+      [
+        "12 each",
+        "Additional sales in each district over the next three months"
+      ]
+    ]
+  }
+}
