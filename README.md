@@ -1,6 +1,6 @@
 # Malaysia Property Press
 
-A static, no-tracking editorial preview for 10 Malaysian regions. Each region is self-contained with its own homepage, guides and assets so it can be migrated independently to a custom domain. The public site uses neutral editorial branding, with publisher disclosure: Ursa Warrior Technology Sdn Bhd. It does not support listings, lead collection, account creation, payments or other business transactions.
+A static, no-tracking editorial preview for 10 Malaysian regions. Each region is self-contained with its own homepage, guides and assets so it can be migrated independently to a custom domain. The public site uses neutral editorial branding, with sponsorship disclosure: Ursa Warrior Technology Sdn Bhd. It does not support listings, lead collection, account creation, payments or other business transactions.
 
 ## Preview publishing
 
@@ -13,7 +13,7 @@ Each site is served from one directory (e.g. `/kuala-lumpur/` or `/johor/`). The
 ## Content maintenance
 
 - Edit `src/news.json` for publication names, homepage features and dated regional stories. Put the lead story first. Include source links for each article, distinguish claims from findings and check subsequent developments. Keep original slugs for previously published stories.
-- Each edition is published, operated and sponsored by Ursa Warrior Technology Sdn Bhd, registration 202501036958 (1638368-P). Preserve this disclosure on every page.
+- Each edition is sponsored by Ursa Warrior Technology Sdn Bhd, registration 202501036958 (1638368-P). Preserve this disclosure on every page.
 - After building, run `python3 scripts/validate.py` to check links, disclosures and local pages.
 
 
