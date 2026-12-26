@@ -45,7 +45,9 @@ def run(directory,origin):
                 text[p]=s
     require(home in docs,'missing homepage',home)
     translations=set(root.glob('zh/*.html'))
-    articles=set(docs)-{home}-translations
+    policy={root/(k+'.html') for k in ('privacy','cookies','terms','disclaimer','editorial','contact')}
+    require(policy<=set(docs),'missing policy',policy-set(docs))
+    articles=set(docs)-{home}-translations-policy
     require(len(translations) in (2,3),'Chinese article count',len(translations))
     for tr in translations:
         require('<html lang="zh-Hans">' in text[tr] and 'content="zh_MY"' in text[tr] and '资料来源与说明' in text[tr],'language metadata',tr)
@@ -90,6 +92,9 @@ def run(directory,origin):
         checked+=1
         return t
     for p,d in docs.items():
+        require({'consent','data-settings','storage-clear','consent-status'}<=d.ids,'privacy controls',p)
+        require(text[p].index('assets/privacy.js')<text[p].index('assets/desks.js'),'script order',p)
+        require('data-consent="decline"' in text[p] and 'data-consent="allow"' in text[p],'consent actions',p)
         incoming=set()
         photos=[]
         credits=[]
@@ -131,7 +136,7 @@ def run(directory,origin):
                     photos.append(t)
         require(canonical in ([],[metas.get('og:url')]),'inconsistent canonical',p,canonical)
         require(metas.get('og:url') in urls,'wrong social URL',p,metas.get('og:url'),urls)
-        require(metas.get('og:type')==('website' if p==home else 'article'),'wrong social type',p)
+        require(metas.get('og:type')==('website' if p==home or p in policy else 'article'),'wrong social type',p)
         require(metas.get('og:site_name') and metas.get('og:image:alt'),'missing social metadata',p)
         names.add(metas.get('og:site_name'))
         for prop in ['og:image','og:image:secure_url','twitter:image','twitter:image:src']:
@@ -140,6 +145,10 @@ def run(directory,origin):
                 require(v.startswith(base) and target(p,v) in photos,'wrong social image',p,prop,v)
         require(len(styles)>0,'no local stylesheet',p)
         require(len(photos)==len(set(photos))==len(credits)==len(licenses)==(13 if p==home else 1),'photo/credit counts',p,len(photos),len(credits),len(licenses))
+        require(policy<=incoming,'missing footer links',p)
+        if p in policy:
+            require(home in incoming and 'Photo credit' in text[p],'policy navigation or credit',p)
+            continue
         if p==home:
             require((articles|translations).issubset(incoming),'articles missing from homepage',(articles|translations)-incoming)
             home_sources.update(credits)

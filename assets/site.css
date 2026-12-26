@@ -20,3 +20,13 @@
 .quick #insight-filter{background:#114d40;color:#fff;border-color:#114d40}
 .quick #insight-filter[aria-pressed=true]{background:#ebff9e;color:#13372a}
 #regions{scroll-margin-top:16px}
+
+.directory-info{margin-block:32px 48px;max-width:1000px}
+.directory-info h2{margin:0 0 16px}
+.directory-info details{border-block-start:1px solid #9ca8a4;padding:16px 0;line-height:1.6}
+.directory-info summary{font-weight:700;cursor:pointer}
+.directory-info p,.directory-info h3,.directory-info section,.directory-info address{margin:16px 0;max-width:740px}
+.directory-info nav,.directory-info address{display:flex;gap:12px;flex-wrap:wrap}
+.directory-info a{text-decoration:underline;text-underline-offset:3px}
+.directory-info section{padding-top:24px}
+

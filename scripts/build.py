@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import policies
 from finder import directory_body
 from standalone import external_page, forward
 """Generate one portable static site per region, plus a regional directory."""
@@ -25,9 +26,11 @@ def card(a,href,featured=False):
     cls='guidecard featured' if featured else 'guidecard'
     return f'''<a class="{cls}" href="{link(href)}"><div><span class="category">{e(a['category'])}</span><h3>{e(a['title'])}</h3><p>{e(a['deck'])}</p></div><div class="cardfoot"><span class="meta">{minutes(a)} min read · Editorial guide</span><span class="readmore">Read guide →</span></div></a>'''
 def directory(hosts):
-    return head('Malaysia Property Press | Regional news','Local housing, land and development stories across Malaysia.','assets/site.css')+'<body>'+directory_body(regions,hosts)+footer('Regional network','./','#regions','#publisher')+'</body></html>'
+    return head('Malaysia Property Press | Regional news','Local housing, land and development stories across Malaysia.','assets/site.css')+'<body>'+directory_body(regions,hosts)+policies.directory_notice()+footer('Regional network','./','#regions','#publisher')+'</body></html>'
 def articles(r):
+    from editions import shell
     yield 'index.html',front(r)
+    yield from policies.render(r,shell)
     for a in MARKET[r['slug']]:
         yield 'market/'+a['slug']+'.html',inside(r,a)
     for a in r['articles']+r['archive']+[r['insight']]+r['reports']:
@@ -57,5 +60,5 @@ def build(out=root,local=False):
                 markup=forward(external_page(markup,key,hosts[key],rel))
             write(d/rel,markup)
     if not local:
-        print('Built the GitHub directory and 195 forwards to the ten standalone sites.')
+        print('Built the GitHub directory and 255 forwards to the ten standalone sites.')
 if __name__=='__main__': build()

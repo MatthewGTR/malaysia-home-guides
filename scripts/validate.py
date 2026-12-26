@@ -194,5 +194,7 @@ for edition in publications:
         assert 'location.replace(' in old and 'location.hash' in old
         assert '<article ' not in old and 'github.io' not in old
 assert len(list(root.glob('*/zh/*.html')))==23
-print('PASS: 195 legacy URLs forward to the correct independent pages.')
+assert all('id="bm"' in (root/k/'privacy.html').read_text() for k in hosts)
+assert all('data-storage-open' in (root/k/'cookies.html').read_text() for k in hosts)
+print('PASS: 255 legacy URLs forward to the correct independent pages.')
 workspace.cleanup()

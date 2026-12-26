@@ -33,6 +33,7 @@ def revision(r,a):
     body=[a,THINGS[r['slug']].get(a['slug'])]
     return hashlib.sha256(json.dumps(body,sort_keys=True,ensure_ascii=False).encode()).hexdigest()[:12]
 def extras(r,d,origin):
+    shutil.copyfile(SRC/'privacy.js',d/'assets/privacy.js')
     shutil.copyfile(SRC/'desks.js',d/'assets/desks.js')
     allitems=stories(r)
     groups=[(r['publication'],list(range(15,len(allitems)))+list(range(14,-1,-1)))]+list(places(r).items())
@@ -60,7 +61,7 @@ def follow(r,pre):
     revisions=''.join(f'<a hidden data-rev="{revision(r,a)}" href="{pre}{url(a)}">{e(a["title"])}</a>' for a in allitems)
     revisions+=''.join(f'<a hidden data-rev="{revision(r,a)}" href="{pre}{chinese(a)}">{e(a["zh"][0])}</a>' for a in allitems if 'zh' in a)
     return f'''<dialog id="library" aria-labelledby="savedTitle"><form method="dialog"><button aria-label="Close" autofocus>Close ×</button></form><h2 id="savedTitle">Your reading list</h2><div id="savedList"></div>
-    <p>Saved on this device. A badge appears here when a saved article changes. Open the story to read the latest version.</p>
+    <p><span data-storage-hint></span> A badge appears here when a saved article changes. Open the story to read the latest version.</p>
     <h3>Follow {e(r['publication'])}</h3><p>Choose the whole edition or a local feed with regional context. Copy its address into an RSS reader for new stories and revisions. No sign-up required.</p><div class="feedLinks"><a href="{pre}feed.xml">All stories</a>{links}</div>
     <input type="text" aria-label="RSS feed link" readonly><button class="copyFeed">Copy feed link</button> <a class="feedOpen" href="{pre}feed.xml">Open RSS</a><p role="status"></p><div hidden id="versions">{revisions}</div></dialog>'''
 TOOL=[
@@ -85,7 +86,7 @@ def calculator(c,r):
         inputs+=f'<label>{e(name)}<input required type="number" inputmode="decimal" min="{mn}" max="{mx}" step="{step}" value="{value}"></label>'
     return f'''<section id="tool" class="deskcalc" data-desk="{c}" hidden><div><span class="rubric">{e(label)} / Try your figures</span><h2>{e(title)}</h2><p>{e(text)}</p><a href="{path(r['reports'][0])}">Read the local story →</a></div>
     <div class="numbers"><div class="knobs">{inputs}</div><output aria-live="polite"></output>
-    <small>Editable examples only. Saved comparisons stay in this browser.</small><div class="saving"><button data-slot="A">Save A</button><button data-slot="B">Save B</button><button data-clear>Clear both</button></div>
+    <small>Editable examples only. <span data-storage-hint></span> <button data-storage-open hidden data-i18="22">Change settings</button></small><div class="saving"><button data-slot="A">Save A</button><button data-slot="B">Save B</button><button data-clear>Clear both</button></div>
     <div class="scenarios"></div><span role="status"></span></div></section>'''
 def service(c,r):
     if c==7:
@@ -123,7 +124,7 @@ def takeaway(r,a,i,c):
 def notes(r,c):
     subject=quote(r['publication'])
     note=['Compared the P108 route listings and parking charges.','Added Smart Sewa rent examples and floor areas.','Checked the J30 stop sequence from Kulai.','Compared terrace sales on both sides of the strait.','Separated proposed fishing homes from completed housing and compared terrace prices around Kulim.','Added a title code lookup using the state land office guide.','Compared the January rail schedule and labelled the archive view of Klebang.','Distinguished the two Rantau Panjang gauges by river and district.','Flagged the conflicting start times in Tawau notice 94.','Clarified what is known about six months of rent support and added the HDC application route.'][c]
-    return f'''<details id="standards"><summary>Who writes this? How to correct a story</summary><p>This is one of ten regional titles sponsored by Ursa Warrior Technology Sdn Bhd. Publication credits identify the title responsible for each analysis. AI assists with writing, calculations and translation. These articles use published records and attributed coverage. We identify reported accounts separately from our own calculations. Budget examples are hypothetical.</p><p>Send the article link and the evidence for a correction. Material changes are logged here with their date. Please omit private account details, identity numbers and precise home addresses.</p></details><details><summary>Update log · 26 December 2026</summary><p>{e(note)}</p></details><a href="mailto:hi@ursawarriortechnology.com?subject={subject}%20correction">Request a correction</a><a href="mailto:hi@ursawarriortechnology.com?subject={subject}%20local%20story">Suggest a local story or offer an interview</a>'''
+    return f'''<details id="standards"><summary>Who writes this? How to correct a story</summary><p>This is one of ten regional titles sponsored by Ursa Warrior Technology Sdn Bhd. Publication credits identify the title responsible for each analysis. AI assists with writing, calculations and translation. These articles use published records and attributed coverage. We identify reported accounts separately from our own calculations. Budget examples are hypothetical.</p><p>Send the article link and the evidence for a correction. Material changes are logged here with their date. Please omit private account details, identity numbers and precise home addresses.</p></details><details><summary>Update log · 26 December 2026</summary><p>{e(note)}</p></details><p>Before sending a message, read our <a href="privacy.html">privacy notice</a> or <a lang="ms" href="privacy.html#bm">notis privasi</a>.</p><a href="mailto:hi@ursawarriortechnology.com?subject={subject}%20correction">Request a correction</a><a href="mailto:hi@ursawarriortechnology.com?subject={subject}%20local%20story">Suggest a local story or offer an interview</a>'''
 
 def figure(a,i,c,zh):
     if i!=15 and i!=16 and not (i==12 and c==9):return ''

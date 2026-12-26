@@ -1,4 +1,4 @@
-import desks
+import desks,policies
 from reader import social, SHARE, example
 from budgets import explorer,BUDGETS
 from districts import district_view
@@ -23,10 +23,8 @@ def config(r):return CONFIG[list(NEWS).index(r['slug'])]
 def nav(r,pre):
     x,y,news,_,_,style,_order=config(r)
     return f'<header class="mast"><nav class="frame"><a class="wordmark" href="{pre}"><b>{e(x)}</b> <span>{e(y)}</span></a><div class="jump"><a href="{pre}#guides">{e(news)}</a><a href="{pre}#market">Market data</a><a href="{pre}#about">About</a><button type="button" class="openlist" hidden>Saved &amp; follow</button></div></nav></header>'
-def end(r,pre):
-    return f'<footer class="imprint"><div class="frame"><a href="{pre}">{e(r["publication"])}</a><span>{SPONSOR}</span></div></footer>'
 def shell(r,pre,title,desc,main,sub,relative="",photo=0):
-    return head(title,desc,('' if pre=='./' else pre)+'assets/site.css').replace('</head>',social(r,relative,photo,sub=='inside')+f'<link rel="alternate" type="application/rss+xml" title="Local stories" href="{pre}feed.xml"><script defer src="{pre}assets/desks.js"></script></head>')+f'<body class="issue {config(r)[5]} {sub}">'+nav(r,pre)+main+desks.follow(r,pre)+end(r,pre)+'</body></html>'
+    return head(title,desc,('' if pre=='./' else pre)+'assets/site.css').replace('</head>',social(r,relative,photo,sub=='inside')+f'<link rel="alternate" type="application/rss+xml" title="Local stories" href="{pre}feed.xml"><script defer src="{pre}assets/privacy.js"></script><script defer src="{pre}assets/desks.js"></script></head>')+f'<body class="issue {config(r)[5]} {sub}">'+nav(r,pre)+main+desks.follow(r,pre)+policies.footer(r,pre,relative.startswith('zh/'))+'</body></html>'
 def line(a,pre='market/',summary=False):
     return f'''<a class="entry" href="{pre}{a['slug']}.html"><span class="rubric">{e(a['category'])}</span><h3>{e(a['title'])}</h3>{'<p>'+e(a['deck'])+'</p>' if summary else ''}</a>'''
 LOCAL=[
@@ -71,7 +69,7 @@ def front(r):
     main+=f'<section id="market" class="index"><h2>{e(market)}</h2><div class="stream">'
     for j,v in enumerate(l[1:]):
         main+=line(v,'market/',True).replace('<span class="rubric">',thumbnail(r,v)+'<div><span class="rubric">').replace('</a>','</div></a>')
-    main+=f'''</div></section><section id="about" class="notes"><div><h2>About {e(r['publication'])}</h2><p>{e(r['label'])} across {e(r['name'])}. Source links accompany every article. Local photographs illustrate places and may predate the events described.</p>{desks.notes(r,code)}{credits(r,l[1:])}</div><div><h2>Explore {e(r['name'])}</h2><a href="#insights">In the data →</a><a href="#local">{e(LOCAL[code])} →</a><a href="market/local-markets.html">Compare local transactions →</a><a href="market/below-300k.html#price-check">Check sales by price →</a><a href="feed.xml">Follow by RSS →</a></div></section></main>'''
+    main+=f'''</div></section><section id="about" class="notes"><div><h2>About {e(r['publication'])}</h2><p>{e(r['label'])} across {e(r['name'])}. Source links accompany every article. Local photographs illustrate places and may predate the events described.</p>{desks.notes(r,code)}{credits(r,l[1:])}</div><div><h2>Explore {e(r['name'])}</h2><a href="contact.html">Contact and corrections →</a><a href="#insights">In the data →</a><a href="#local">{e(LOCAL[code])} →</a><a href="market/local-markets.html">Compare local transactions →</a><a href="market/below-300k.html#price-check">Check sales by price →</a><a href="feed.xml">Follow by RSS →</a></div></section></main>'''
     return shell(r,'./',r['publication']+' | '+r['name'],r['description'],main,'front',photo=photo)
 def compare(a):
     if not a.get('comparison'):return ''
@@ -171,7 +169,7 @@ def inside(r,a,chinese=False):
             if len(others)==1:more+=line(allitems[4],'../market/')
         else:translation=desks.translated(a)
 
-    main=f'''<main class="frame sheet"><article class="spread s{slot} {"feature" if i>=10 else "analysis"}"><div class="headline"><a class="back" href="../">{e(r["publication"])}  /</a> <span class="rubric">{e(a['category'])} · {e(period)}</span><h1>{e(title)}</h1></div><div class="stand"><p>{e(abstract)}</p><div class="by"><a href="../#standards">{e(r["publication"])} · {by}</a></div><time datetime="2026-12-26">26 December 2026</time>{language}{SHARE}<button class="bookmark" data-version="{desks.revision(r,a)}" hidden>Save story</button></div><div class="visual"><div class="charts">{visual}</div></div><div class="reading">{translation}<div id="english" class="copy first">{body[0]}</div><div class="copy rest">{compare(a)}{''.join(body[1:])}{district_view(a)}{explorer(a)}{example(a)}</div>{desks.takeaway(r,a,i,code)}{source}</div><aside class="continue"><h2>Read next</h2>{more}<a class="return" href="../#{anchor}">← {e(r['publication'])}</a></aside></article></main>'''
+    main=f'''<main class="frame sheet"><article class="spread s{slot} {"feature" if i>=10 else "analysis"}"><div class="headline"><a class="back" href="../">{e(r["publication"])}  /</a> <span class="rubric">{e(a['category'])} · {e(period)}</span><h1>{e(title)}</h1></div><div class="stand"><p>{e(abstract)}</p><div class="by"><a href="../#standards">{e(r["publication"])} · {by}</a></div><time datetime="2026-12-26">26 December 2026</time>{language}{SHARE}<button class="bookmark" data-version="{desks.revision(r,a)}" hidden>Save story</button><div class="storage-line"><small data-storage-hint></small> <button data-storage-open hidden data-i18="22">Change settings</button></div></div><div class="visual"><div class="charts">{visual}</div></div><div class="reading">{translation}<div id="english" class="copy first">{body[0]}</div><div class="copy rest">{compare(a)}{''.join(body[1:])}{district_view(a)}{explorer(a)}{example(a)}</div>{desks.takeaway(r,a,i,code)}{source}</div><aside class="continue"><h2>Read next</h2>{more}<a class="return" href="../#{anchor}">← {e(r['publication'])}</a></aside></article></main>'''
     page=shell(r,'../',title+' | '+r['publication'],abstract,main,'inside',rel,sharephoto)
     if chinese:
         page=page.replace('<html lang="en">','<html lang="zh-Hans">').replace('content="en_MY"','content="zh_MY"').replace('Read next</h2>','继续阅读</h2>').replace('Copy link</button>','复制链接</button>').replace('Share story</button>','分享文章</button>').replace('26 December 2026</time>','2026年12月26日</time>')

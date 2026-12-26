@@ -31,9 +31,7 @@ function monthly(code,v){
 (()=>{
  const $=(s,p=document)=>p.querySelector(s), all=(s,p=document)=>Array.from(p.querySelectorAll(s));
  function el(type,text){const item=document.createElement(type);item.textContent=text;return item}
- const key='edition.'+$('meta[property="og:site_name"]').content+'.';
- function read(k){try{return JSON.parse(localStorage.getItem(key+k)||'{}')||{}}catch{return {}}}
- function write(k,v){try{localStorage.setItem(key+k,JSON.stringify(v));return true}catch{return false}}
+ const {get:read,set:write,allowed}=window.ReaderPrivacy;
  const dialog=$('#library'),open=$('.openlist'),feed=$('.feedLinks'),input=$('input',dialog),notice=$('[role=status]',dialog);
  const versions=all('#versions a'),current=versions.find(a=>a.pathname.replace(/\.html$/,'')===location.pathname.replace(/\.html$/,''));
  const bookmark=$('.bookmark');
@@ -75,7 +73,7 @@ function monthly(code,v){
  for(const a of all('a',feed))a.onclick=ev=>{ev.preventDefault();choose(a)};
  $('.copyFeed').onclick=async()=>{try{await navigator.clipboard.writeText(input.value);notice.textContent='Address copied'}catch{input.select();notice.textContent='Select and copy the address above.'}};
  for(const btn of all('[data-follow]'))btn.onclick=()=>show(Number(btn.dataset.follow));
- refresh();window.addEventListener('pageshow',refresh);window.addEventListener('storage',refresh);
+ refresh();window.addEventListener('pageshow',refresh);window.addEventListener('storage',refresh);window.addEventListener('readerprivacy',refresh);
  const towns=all('[data-town]');
  if(towns.length){
    $('.towns').hidden=false;
@@ -87,6 +85,7 @@ function monthly(code,v){
      }
    }
    pick(read('town').id);
+   window.addEventListener('readerprivacy',()=>pick(read('town').id));
    for(const t of towns)t.onclick=()=>{const id=t.getAttribute('aria-pressed')==='true'?'':t.dataset.town;pick(id);write('town',{id})};
  }
  const calc=$('.deskcalc');
@@ -114,9 +113,10 @@ function monthly(code,v){
    for(const btn of all('[data-slot]',calc))btn.onclick=()=>{
      if(fields.some(x=>!x.validity.valid))return;
      const saved=read('scenarios'),id=btn.dataset.slot;saved[id]=values();
-     message.textContent=write('scenarios',saved)?'Saved '+id:'Storage unavailable.';update();
+     message.textContent=write('scenarios',saved)?(allowed()?'Saved ':'Held on this page · ')+id:'Storage unavailable.';update();
    };
    $('[data-clear]',calc).onclick=()=>{message.textContent=write('scenarios',{})?'Both comparisons cleared.':'Storage unavailable.';update()};
+   window.addEventListener('readerprivacy',()=>{message.textContent='';update()});
    calc.oninput=()=>{message.textContent='';display()};display();update();
  }
  const langLinks=all('[data-lang]');
