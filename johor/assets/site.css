@@ -49,3 +49,25 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-unde
 .spread .headline{margin-right:var(--indent)}.spread:is(.s9,.s10,.s11,.s12,.s13) .headline{margin-left:var(--indent);margin-right:0}.spread:is(.s3,.s5,.s6,.s11) .headline{margin-inline:var(--indent)}.spread:is(.s3,.s5,.s6,.s11) .headline h1{margin-inline:auto}
 @media(min-width:761px){.feature .continue{align-self:start}.spread.s13 .headline{border-left:4px solid var(--accent);padding-left:22px}.spread.s8 .headline h1{font-family:var(--serif)}.spread.s6 .stand{border-block:1px solid var(--line);padding-block:18px}.spread.s10 .stand{font-style:italic}.analysis:has(.plot+.plot):is(.s2,.s6,.s8,.s10,.s12){grid-template-columns:1fr 1.28fr;grid-template-areas:"h h" "s s" "v v" "n r"}}
 @media(max-width:760px){.spread:is(.s4,.s7,.s9,.s10) .stand{border-left:3px solid var(--accent);padding-left:14px}.spread:is(.s3,.s5,.s6,.s11) .headline{text-align:center}.spread:is(.s2,.s8,.s13) .headline{padding-bottom:16px;border-bottom:1px solid var(--line)}.spread:is(.s0,.s4,.s7,.s12) .reading{order:2}.spread .continue{order:4}.spread:is(.s1,.s5,.s9,.s13) .visual{order:3}.spread:is(.s1,.s5,.s9,.s13) .stand{font-style:italic}.issue .jump{column-gap:13px}.issue .plot{padding-inline:16px}}
+.breakdown{width:100%;border-collapse:collapse;margin:24px 0 30px;font:14px/1.35 var(--sans);text-align:right;font-variant-numeric:tabular-nums;background:var(--wash);border-radius:0 0 12px 12px;overflow:hidden}
+.breakdown caption{text-align:left;padding:14px 16px;color:white;background:var(--ink);border-radius:12px 12px 0 0;font:700 16px/1.3 var(--sans)}
+.breakdown td,.breakdown th{padding:10px 12px;border-bottom:1px solid var(--line)}
+.breakdown th:first-child{text-align:left}.breakdown td{white-space:nowrap}.breakdown thead{color:var(--accent)}
+.breakdown tbody th{font-weight:500}.breakdown tbody tr:last-child>*{border:0}
+.reading details a{display:inline-block;margin-top:8px}.evidence a{display:block}.reading .sources li{padding-block:3px}
+.issue .copy h2{margin-top:28px}.issue .copy.first>h2:first-child{margin-top:0}
+.issue .copy p{text-wrap:pretty}.issue .sheet .stand p{line-height:1.48}
+@media(max-width:960px){.breakdown{font-size:13px}.breakdown :is(td,th){padding:10px 5px}.breakdown caption{padding:12px 10px;font-size:15px}}
+@media(max-width:760px){.issue .sheet .reading p{font-size:18px;line-height:1.65}.issue .headline h1{font-size:clamp(30px,8.2vw,46px);line-height:1.08}.issue .sheet .reading{order:2}.issue .sheet .continue{order:5}.issue .sheet .visual{order:1}.issue .feature .visual img{aspect-ratio:2}.issue .stand time{margin-top:12px}.issue .sheet .spread{gap:18px}}
+.context{background:var(--wash);padding:clamp(20px,3vw,38px);border-radius:var(--round)}
+.context h2{font-size:clamp(23px,2.2vw,31px);letter-spacing:-.035em}
+.context dl{margin:16px 0 0}.context dl>div{padding:16px 0;border-top:1px solid var(--line)}
+.context dl>div:last-child{padding-bottom:0}.context dt{font:750 20px/1.3 var(--sans);color:var(--accent);letter-spacing:-.025em}
+.context dd{margin:3px 0 0;line-height:1.4}.reading .breakdown:first-child{margin-top:0}
+@media(max-width:760px){
+.issue .sheet .reading{display:contents}
+.issue .sheet .first{order:0}.issue .sheet .first p{margin:0}.issue .sheet .rest{order:2}
+.issue .sheet .rest>h2:first-child{margin-top:4px}.issue .reading details{order:3}
+.issue .sheet .reading .copy{min-width:0}.issue .reading .rest>p:last-child{margin-bottom:0}
+.context dt{font-size:18px}.context dd{font-size:15px}
+}

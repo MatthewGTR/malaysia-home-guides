@@ -1,42 +1,642 @@
 [
- {"id":"R01","slug":"kuala-lumpur","name":"Kuala Lumpur & Putrajaya","short":"Kuala Lumpur","headline":"Find a home that fits your city life.","description":"Practical guides for comparing homes, neighbourhoods and everyday travel in Kuala Lumpur and Putrajaya.","focus":["Daily travel and neighbourhood fit","Apartment and landed-home decisions","Viewing and comparison checklists"],"areas":"Kuala Lumpur, Putrajaya and surrounding urban neighbourhoods","articles":[
-  {"slug":"first-home-search-kuala-lumpur","title":"5 practical steps before starting your first home search in Kuala Lumpur","deck":"A clear checklist for a city home search, from daily travel to the questions you ask at a viewing.","category":"First home","sections":[["Start with your daily priorities","A city home needs to fit the life you actually live. Write down the number of rooms you need, your work or study locations, whether parking matters, and any access needs in your household. Separate essentials from preferences so your search has a clear starting point."],["Test your travel routine","Compare the journey you would make on an ordinary working day. Walk the route between a candidate home and transport options, check where you would park, and test travel at your normal times. Do not rely on a map distance or an advertised travel estimate alone."],["Think beyond the advertised price","Create a list of potential recurring costs, moving expenses, maintenance and renovations. Ask the relevant parties for written details and independently confirm your financing and transaction costs before making a commitment."],["Prepare for a viewing","Bring a checklist and ask about the unit condition, management arrangements, parking access and common areas. If a claim affects your decision, ask what evidence supports it."],["Compare the shortlist consistently","Use the same criteria for each home and record your impressions immediately. A beautiful finish is not a substitute for the right location, layout and realistic routine. Give yourself time to compare before deciding."]]},
-  {"slug":"apartment-or-landed-home","title":"Apartment or landed home? A practical city-living comparison","deck":"Compare your everyday needs before focusing on property type.","category":"Home search","sections":[["Think about the way you live","An apartment may suit a household prioritising a compact routine; a landed home may suit a household valuing private outdoor space or a different layout. Neither type is automatically better. Start with household composition, accessibility, parking and maintenance preferences."],["Inspect the shared and private spaces","For an apartment, ask how common areas, lifts and parking are managed. For a landed home, check access, drainage, roof condition and any repairs that may be needed. Inspect what you can safely see and seek professional help where appropriate."],["Apply one comparison method","List your non-negotiable requirements, then grade each home against the same criteria. Consider current and potential future needs rather than only the first viewing experience. Confirm all costs and arrangements directly before committing."]]}
- ]},
- {"id":"R02","slug":"selangor","name":"Selangor","short":"Selangor","headline":"A better home starts with a better neighbourhood fit.","description":"Research the places, daily routes and household priorities that matter across Selangor.","focus":["Compare real weekday routines","Assess neighbourhood access","Build a practical home shortlist"],"areas":"Petaling Jaya, Subang Jaya, Shah Alam, Klang and other Selangor communities","articles":[
-  {"slug":"compare-neighbourhoods-selangor","title":"How to compare two Selangor neighbourhoods before choosing a home","deck":"Test commute, convenience and daily needs using the same checklist.","category":"Neighbourhoods","sections":[["Choose two real alternatives","Instead of browsing dozens of homes at once, choose two neighbourhoods that might fit your routine. Consider the places you regularly visit, such as work, schools, shops and family. A shortlist should reflect your own needs rather than the popularity of an area."],["Test a weekday journey","Try the journeys you expect to make from each neighbourhood, preferably at a time you would actually travel. Compare walking, parking and transport options where relevant. Record the experience rather than assuming the fastest route is always available."],["Visit beyond the listing","Visit the immediate streets and access routes at different times if practical. Check noise, pedestrian access, nearby services and the condition of the surroundings. Do not assume every street within a neighbourhood offers the same experience."],["Use a comparison table","For both locations, record layout, journey time, essential services, costs to verify, accessibility and your household priorities. Use identical criteria. This helps separate a property that looks attractive in photographs from one that suits your life."]]},
-  {"slug":"weekday-route-checklist","title":"The weekday route checklist for Selangor home seekers","deck":"Plan a trial run before making a property decision.","category":"Practical checklist","sections":[["Map the destinations that matter","Make a list of destinations that are part of your normal day: work, school, groceries, care needs and family. Group them by how often you visit. Frequent short journeys can matter as much as an occasional long trip."],["Try the route as you would use it","Visit the area and test the route using your usual travel method. Note where transfers, parking or pedestrian crossings change the experience. Leave enough time to inspect the streets around the property without rushing."],["Plan for changing needs","Ask what would happen if your work schedule changed, a household member stopped driving, or you needed different facilities. A home does not need to solve every future scenario, but identifying trade-offs early gives you a clearer choice."]]}
- ]},
- {"id":"R03","slug":"johor","name":"Johor","short":"Johor","headline":"Make a more informed move in Johor.","description":"Buyer-friendly editorial guides for comparing homes, daily journeys and neighbourhoods across Johor.","focus":["Local journeys and household routines","Comparing locations before a viewing","Longer-term practical considerations"],"areas":"Johor Bahru, Iskandar Puteri, Kulai and other Johor communities","articles":[
-  {"slug":"choosing-a-home-johor","title":"What to compare when choosing a home in Johor","deck":"A practical framework for finding a location that suits your real routine.","category":"Home search","sections":[["Identify your daily centre of life","Write down where you expect to spend most of your time. If work, family, school or errands take you in different directions, compare how each shortlisted location would support the household as a whole."],["Consider travel on both ordinary and unusual days","Try your normal commute and essential errands from the area. If your routine includes travel between Malaysia and Singapore, verify current travel arrangements and realistic door-to-door requirements independently. A listing description is not a reliable guarantee of a journey time."],["Check the surrounding essentials","Look at access to shops, facilities, public services and routes you expect to use. Visit the immediate neighbourhood if practical. Ask the seller or agent about issues specific to the property and confirm important details."],["Keep the decision comparable","Use the same checklist for every property, including layout, location, daily travel, maintenance and estimated costs. Leave uncertain figures marked for verification. Choose based on your requirements, not a promise about future prices."]]},
-  {"slug":"prepare-johor-property-viewing","title":"Before a Johor property viewing: questions worth preparing","deck":"Make your time at the viewing count with focused questions.","category":"Viewing guide","sections":[["Start with the property","Ask about the condition of the home, recent repairs, the layout and what is included. Take notes about any issues that require follow-up, and do not rely solely on edited listing photographs."],["Ask about practical arrangements","Check parking, access routes, utility arrangements and ongoing management where relevant. Confirm who is responsible for maintenance and request evidence for any significant financial or legal claim."],["Explore the location yourself","Inspect the approach to the property and note the surroundings. Test the journeys that matter to you. After the viewing, compare your notes with other homes before arranging any further steps."]]}
- ]},
- {"id":"R04","slug":"penang","name":"Penang","short":"Penang","headline":"Choose the side of Penang that suits your life.","description":"Thoughtful property guides for exploring neighbourhoods, island and mainland routines, and viewing decisions.","focus":["Island and mainland comparisons","Neighbourhood priorities","Property viewing preparation"],"areas":"George Town, Bayan Lepas, Butterworth and other Penang communities","articles":[
-  {"slug":"island-mainland-home-search","title":"Penang island or mainland? Compare your actual daily routine","deck":"Start with work, family, transport and services rather than assumptions about either side.","category":"Neighbourhoods","sections":[["Start from the people and places you visit","Your best location may depend on where you work, who you need to care for, and where your household spends time. List those destinations and compare each potential location against them."],["Test journeys rather than guessing","For any home whose routine involves crossing between the island and mainland, test the route you would normally take. Check the journey at a realistic time and consider how your routine would change if a particular route were inconvenient."],["Compare the street-level experience","Inspect the property surroundings, pedestrian access, parking, noise and nearby services. Compare the home itself as well as the location. Different streets and buildings can offer very different experiences within a broadly similar area."],["Create a shortlist you can explain","For every property, list the advantages, trade-offs and facts still requiring verification. This gives you a practical way to choose between locations without assuming that one part of Penang is universally better."]]},
-  {"slug":"neighbourhood-walk-penang","title":"A neighbourhood walk checklist for your next Penang viewing","deck":"What to notice when you step outside the property.","category":"Viewing guide","sections":[["Walk the routes you expect to use","Start outside the property and walk towards a nearby service or transport point if safe. Think about pavements, crossings, shade and access. Consider whether the route suits everyone in your household."],["Observe at your own pace","Look at traffic, noise, access and parking. If possible, visit at a different time of day. Avoid judging an entire area from one brief visit, but make a note of conditions that could affect your routine."],["Bring your observations back to the shortlist","Compare your notes with the property’s layout, maintenance and the other homes you are considering. If a concern is important, verify it directly with an appropriate professional or responsible party before deciding."]]}
- ]},
- {"id":"R05","slug":"kedah-perlis","name":"Kedah & Perlis","short":"Kedah & Perlis","headline":"Find the right balance between town and quieter living.","description":"Practical home-search ideas for comparing town centres, suburban streets and quieter communities in Kedah and Perlis.","focus":["Access to essential facilities","Home condition and utilities","Town and outskirts comparisons"],"areas":"Alor Setar, Sungai Petani, Kangar and other Kedah and Perlis communities","articles":[
-  {"slug":"town-or-outskirts-home-search","title":"Town centre or quieter outskirts? A Kedah and Perlis home-search checklist","deck":"Consider convenience, travel, access and household needs before choosing a location.","category":"Home search","sections":[["Decide what convenience means to you","Convenience can mean proximity to work, family, healthcare, shopping or schools. Write down the places you visit frequently and decide how much travel you are comfortable with."],["Check the practical services","If a candidate home is further from a town centre, check which facilities and services are available along your usual routes. Verify mobile coverage, internet availability, access and utility arrangements for the specific property rather than relying on general area descriptions."],["Inspect the home and its surroundings","Look for the condition of the building, drainage, access and any maintenance concerns. Ask the agent or owner for information and obtain professional advice about matters outside your expertise."],["Compare lifestyle trade-offs","A quieter setting may appeal to you, while a central location may make recurring errands simpler. Neither choice is automatically right. Compare actual journeys, property condition and household priorities in a structured way."]]},
-  {"slug":"utility-checks-before-viewing","title":"Utility and access checks to make before a home viewing","deck":"Simple questions that can prevent inconvenient surprises later.","category":"Practical checklist","sections":[["Confirm the specific address","Ask about water, electricity, internet and mobile service at the actual address. Coverage or availability in one part of a district does not guarantee the same experience at every property."],["Check physical access","Inspect the road and entrance where practical, especially if you depend on regular deliveries, mobility access or a household vehicle. Ask how access is managed and verify any unusual arrangements."],["Record unresolved questions","Do not assume that an unanswered question is a problem or that it is resolved. Mark it for follow-up and compare it with your other choices. Important matters deserve direct confirmation before a contract is signed."]]}
- ]},
- {"id":"R06","slug":"perak","name":"Perak","short":"Perak","headline":"Make a thoughtful home search across Perak.","description":"Practical guidance for comparing everyday access, property condition and the places that matter to you.","focus":["Neighbourhood exploration","Home-viewing observations","Maintenance and long-term fit"],"areas":"Ipoh, Taiping, Teluk Intan and other Perak communities","articles":[
-  {"slug":"compare-homes-perak","title":"How to compare homes in Perak without getting lost in listing details","deck":"Build a simple, repeatable system for your property shortlist.","category":"Home search","sections":[["Set a consistent shortlist","Choose your essential criteria: household size, accessibility, parking, expected routine and the type of home you are looking for. Keep the first shortlist manageable and avoid changing the criteria just because a new listing looks attractive."],["Visit the immediate surroundings","Inspect the approach to each property, nearby services and the routes you would actually use. Where terrain, drainage or access is relevant, take note of what you observe and seek professional confirmation of potential issues."],["Look beyond the presentation","At a viewing, examine rooms, ventilation, water-related concerns and visible condition. Ask what repairs or upgrades have been made and what maintenance remains to be done. A professional inspection can be useful for questions you cannot answer yourself."],["Compare the same criteria every time","List advantages, trade-offs, costs requiring verification and unresolved questions. Review the shortlist when you are not under time pressure. This helps prioritise a practical home over the most impressive photograph."]]},
-  {"slug":"maintenance-checklist-perak","title":"A practical maintenance checklist for a Perak property viewing","deck":"Take notes that help you understand the home beyond its asking price.","category":"Viewing guide","sections":[["Start with visible condition","Look for signs that may warrant follow-up, including dampness, visible damage and poor maintenance. Do not diagnose structural issues yourself. Note concerns and consult a qualified professional if needed."],["Understand the recurring arrangements","Ask who handles ongoing upkeep, whether any fees apply and what repairs have been carried out. Request written information for claims that would materially change your decision."],["Keep a clear record","Photograph or note observations only with permission. Compare the same checklist across homes. Leave uncertain areas marked for verification and make any next step conditional on resolving the important ones."]]}
- ]},
- {"id":"R07","slug":"negeri-sembilan-melaka","name":"Negeri Sembilan & Melaka","short":"N. Sembilan & Melaka","headline":"A home that supports your everyday plans.","description":"Neighbourhood and home-search guidance across Negeri Sembilan and Melaka, built around real household needs.","focus":["Family and work routines","Access and neighbourhood character","Viewing preparation"],"areas":"Seremban, Nilai, Melaka City and other communities in Negeri Sembilan and Melaka","articles":[
-  {"slug":"neighbourhood-fit-negeri-sembilan-melaka","title":"Choosing a neighbourhood in Negeri Sembilan or Melaka: start with daily needs","deck":"A practical way to compare two locations rather than two listing photos.","category":"Neighbourhoods","sections":[["Write down the household routine","Identify work, school, care, shopping and other destinations you expect to visit frequently. Discuss what each person in your household needs, including accessibility and travel preferences."],["Compare the actual journey","Look at the routes from each property to your frequent destinations. Test them if practical, including parking, access and walking where relevant. Avoid assuming a short advertised journey is always realistic."],["Spend time in the neighbourhood","Observe the streets and nearby facilities, and consider whether the surroundings suit the way you live. If access, noise or maintenance is an important concern, investigate it before making a commitment."],["Make the trade-offs explicit","Use one table for each home: layout, neighbourhood, daily journeys, practical costs and facts to verify. The aim is not to find a perfect property but to understand why one option may fit your needs better than another."]]},
-  {"slug":"rent-or-buy-comparison","title":"Renting or buying: clarify your plans before you choose","deck":"A neutral framework for a location and housing decision.","category":"Planning","sections":[["Consider your expected flexibility","Think about how long your household expects to stay, whether your work situation may change and how much flexibility you need. Renting and buying each involve different responsibilities and commitments."],["Compare the complete arrangements","Review the actual tenancy or purchase terms and recurring costs with the appropriate parties. Confirm all numbers independently and ask qualified professionals about finance and legal questions."],["Choose based on your circumstances","Discuss what matters most to your household, and identify the trade-offs you can accept. Avoid treating either renting or buying as inherently superior. Use a clear comparison of your own needs and confirmed costs."]]}
- ]},
- {"id":"R08","slug":"east-coast","name":"East Coast","short":"East Coast","headline":"Search with confidence along the East Coast.","description":"Practical property search guides for Pahang, Terengganu and Kelantan, with attention to access and environmental due diligence.","focus":["Property and environmental checks","Daily transport and access","Viewing and preparedness"],"areas":"Pahang, Terengganu and Kelantan communities","articles":[
-  {"slug":"environmental-due-diligence","title":"Environmental due diligence before choosing an East Coast home","deck":"Questions to investigate about a specific property and its surroundings.","category":"Due diligence","sections":[["Investigate the exact property","Do not rely on general assumptions about a state or town. Ask what is known about the property's surroundings, drainage, access and any past events affecting the specific location. Request records where available and confirm important claims independently."],["Check reliable current information","Consult relevant official maps, local authorities and reliable sources for the location you are considering. Ask whether information is current and what it can and cannot establish. A general map or a neighbour's experience is not a substitute for a specific assessment."],["Inspect access and visible condition","Visit the site and approach routes where safe. Record questions about drainage, visible water-related damage, building condition and alternative access. Seek qualified advice for technical concerns rather than attempting to diagnose them yourself."],["Keep verification separate from preference","A home may have a beautiful location and still require more investigation. List unresolved environmental questions alongside layout, routine and costs. Take decisions only after obtaining the confirmations you need."]]},
-  {"slug":"access-and-services-east-coast","title":"The access and everyday services checklist for East Coast home seekers","deck":"Compare the practical requirements of your shortlisted locations.","category":"Neighbourhoods","sections":[["List essential destinations","Consider the places your household regularly needs, including work, groceries, healthcare, education and family. Check travel options from the exact property instead of estimating convenience from a district name."],["Check the routes","Visit the neighbourhood and observe the normal access routes where practical. Think about alternative routes, parking and mobility needs. If a particular route is essential, confirm how you would use it."],["Verify the details","Ask about utilities, repairs and ongoing arrangements specific to the home. Note anything still uncertain, compare it with alternatives, and seek appropriate advice before making important commitments."]]}
- ]},
- {"id":"R09","slug":"sabah-labuan","name":"Sabah & Labuan","short":"Sabah & Labuan","headline":"Choose a home around the life you live.","description":"Home-search and neighbourhood guides for Sabah and Labuan, focused on location, accessibility and viewing preparation.","focus":["Journey planning","Property condition and access","Practical home comparisons"],"areas":"Kota Kinabalu, Sandakan, Tawau, Labuan and surrounding communities","articles":[
-  {"slug":"choosing-location-sabah-labuan","title":"Choosing a location in Sabah or Labuan: compare journeys and access","deck":"An everyday checklist for selecting a location that works for your household.","category":"Neighbourhoods","sections":[["Start with your normal routine","List the destinations you regularly visit and how often you travel. A household may value work access, family, shopping, healthcare or schools differently. Use your own priorities rather than assuming a particular area fits everyone."],["Test important journeys","Try your usual routes from shortlisted homes, including walking or vehicle access where relevant. If your routine depends on travel beyond your immediate neighbourhood, verify the arrangements, time and costs directly."],["Inspect the surroundings","Observe the property's approach, parking, visible condition and any terrain or drainage concerns that affect access. Ask questions specific to the location and seek qualified assistance for technical assessments."],["Compare what you know","Keep a checklist of strengths, trade-offs, and facts that still require confirmation. Comparing actual observations makes the shortlist easier to discuss with your family and professionals."]]},
-  {"slug":"property-viewing-sabah-labuan","title":"What to check during a property viewing in Sabah and Labuan","deck":"A viewing checklist covering condition, access and practical services.","category":"Viewing guide","sections":[["Ask about the specific home","Check the layout, condition, light, ventilation, parking and any features important to your household. Request clarification about recent repairs or outstanding maintenance."],["Confirm ongoing arrangements","Ask about water, electricity, internet, waste services and management where relevant. Verify service availability for the precise address instead of assuming that conditions are the same throughout an area."],["Record and follow up","Note unresolved issues and ask who can confirm them. Compare the home with your other choices and arrange professional inspections or other verification where needed."]]}
- ]},
- {"id":"R10","slug":"sarawak","name":"Sarawak","short":"Sarawak","headline":"A clearer way to explore your next Sarawak home.","description":"Useful editorial guides for comparing neighbourhoods, travel and property essentials across Sarawak.","focus":["Local routines and connectivity","Viewing and utility checks","Home-search planning"],"areas":"Kuching, Miri, Sibu and other Sarawak communities","articles":[
-  {"slug":"daily-life-home-search-sarawak","title":"How to find a Sarawak home that fits your daily life","deck":"Begin with the routine you actually expect, then compare properties consistently.","category":"Home search","sections":[["Define your daily centre","Start with work, family, education, shopping and other frequent destinations. Write down your current and expected needs so you have a reason for choosing each shortlisted location."],["Check the exact location","Try important journeys where practical and verify the routes and services you rely on. If internet access, vehicle access or travel to other communities matters, confirm what is available at the property rather than relying on broad descriptions."],["Inspect the condition and access","Walk around the property with permission, identify visible maintenance questions, and check access and parking. Ask for reliable information on arrangements that could affect everyday use. Seek professional advice when matters require technical or legal expertise."],["Build a calm shortlist","Compare properties using the same criteria. Record the facts you have verified and those still outstanding. Your best home is the one whose trade-offs you understand, not necessarily the one with the most exciting listing."]]},
-  {"slug":"verify-utilities-sarawak","title":"Questions about utilities and access to ask before your Sarawak viewing","deck":"Prepare the questions that matter for your specific address.","category":"Practical checklist","sections":[["Confirm availability early","Ask which utilities and communications services are available for the precise property and what arrangements are required. Where a particular service is essential for work or family, verify it independently."],["Consider everyday access","Look at roads, entrances, parking and mobility needs. If your typical journeys depend on a certain route or transport arrangement, test or confirm that route before relying on it."],["Keep unresolved questions visible","Note any missing information separately from verified facts. Request supporting documents or professional advice as appropriate, then compare the answers with your other shortlisted homes."]]}
- ]}
+  {
+    "id": "R01",
+    "slug": "kuala-lumpur",
+    "name": "Kuala Lumpur & Putrajaya",
+    "short": "Kuala Lumpur",
+    "headline": "Find a home that fits your city life.",
+    "description": "Practical guides for comparing homes, neighbourhoods and everyday travel in Kuala Lumpur and Putrajaya.",
+    "focus": [
+      "Daily travel and neighbourhood fit",
+      "Apartment and landed-home decisions",
+      "Viewing and comparison checklists"
+    ],
+    "areas": "Kuala Lumpur, Putrajaya and surrounding urban neighbourhoods",
+    "articles": [
+      {
+        "slug": "first-home-search-kuala-lumpur",
+        "title": "Five minutes to the MRT? Start the clock at the front door",
+        "deck": "A station can be the first thing you see from a Maluri balcony and still take a surprising amount of time to reach.",
+        "category": "First home",
+        "sections": [
+          [
+            "",
+            "At your first KL apartment viewing, ask the agent to show you the station entrance a resident would actually use. Start a stopwatch inside the unit. Tap the lap button when the lift opens downstairs, again when you step through the pedestrian gate and once more at the station entrance."
+          ],
+          [
+            "",
+            "That gives you three separate numbers. A long wait upstairs may vary on your next visit. A long walk around the perimeter fence is likely to be part of every trip."
+          ],
+          [
+            "Try the return journey without help",
+            "Stand outside the station and look back towards the block. Could you reach that same gate from this side of the road? If the way in involves a resident-only shortcut, ask to see where the access card works and when the gate is open."
+          ],
+          [
+            "",
+            "Save the route under the block and gate names. Two units in the same development can have very different starting lines."
+          ]
+        ]
+      },
+      {
+        "slug": "apartment-or-landed-home",
+        "title": "A KL apartment or a terrace? Try getting dinner through the door",
+        "deck": "A boot full of groceries reveals more about the difference between two homes than an empty-handed viewing ever will.",
+        "category": "Home search",
+        "sections": [
+          [
+            "",
+            "Take a reusable shopping bag to the apartment. Ask to begin at the parking bay assigned to the unit, even if the visitor bays are nearer. Carry the bag in one hand and keep the other free for the tasks a resident has to do."
+          ],
+          [
+            "",
+            "On the way up, count the points where you would have to put a bag down. A heavy door, a second lift bank and a card reader on the far side of a gate can each change the trip."
+          ],
+          [
+            "Give the terrace the same test",
+            "At a terrace in Setapak, start where the car would sit with the gate closed. Is there space to get around the open boot? Where does a wet bag go when you unlock the grille? Follow the route all the way to the fridge."
+          ],
+          [
+            "",
+            "If you shop for a week at once, picture doing the awkward part three times. That is the stretch worth remembering."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R02",
+    "slug": "selangor",
+    "name": "Selangor",
+    "short": "Selangor",
+    "headline": "A better home starts with a better neighbourhood fit.",
+    "description": "Research the places, daily routes and household priorities that matter across Selangor.",
+    "focus": [
+      "Compare real weekday routines",
+      "Assess neighbourhood access",
+      "Build a practical home shortlist"
+    ],
+    "areas": "Petaling Jaya, Subang Jaya, Shah Alam, Klang and other Selangor communities",
+    "articles": [
+      {
+        "slug": "compare-neighbourhoods-selangor",
+        "title": "PJ or Subang Jaya? Let your last seven evenings decide",
+        "deck": "The neighbourhood that makes the best Saturday impression can be a poor match for a household that gets home after eight.",
+        "category": "Neighbourhoods",
+        "sections": [
+          [
+            "",
+            "Scroll back through last week’s calendar and messages. Pick out the errands that started after you had already made it home. Perhaps you collected a parcel, bought an ingredient you had forgotten or went back out for dinner with a parent."
+          ],
+          [
+            "",
+            "Choose the errand that came up twice. On your next evening visit to Petaling Jaya, begin at the candidate home and go as far as the counter you would use. Check whether the entrance facing your street is open at that hour. Then make the trip back."
+          ],
+          [
+            "Give Subang Jaya a fair chance",
+            "Repeat the same errand at the other address at a similar hour. Include the time it takes to find parking again or get through the pedestrian entrance."
+          ],
+          [
+            "",
+            "Save one sentence about each trip. Would you happily go back out after a tiring day, or would someone have to fit that errand in before coming home?"
+          ]
+        ]
+      },
+      {
+        "slug": "weekday-route-checklist",
+        "title": "Can two people share the school run from Shah Alam?",
+        "deck": "Test the handover between work and pickup before choosing a home around one person’s commute.",
+        "category": "Practical checklist",
+        "sections": [
+          [
+            "",
+            "Put two pins on a map. One belongs at the gate where a child actually comes out of school. The other belongs at the entrance to the proposed home. Leave the office out for a moment."
+          ],
+          [
+            "",
+            "Trace the trip between the two. Which side of the road serves the school gate? Can the person doing pickup approach from that side on the way home? On a weekday, watch one round of arrivals from a permitted public spot. Notice which way cars leave once children are aboard."
+          ],
+          [
+            "Now swap drivers",
+            "Imagine the usual driver is delayed in Klang and the other adult has to leave work in Shah Alam instead. Draw that second approach in a different colour on a screenshot. Circle the first place where both routes meet."
+          ],
+          [
+            "",
+            "If the two lines join well before the pickup queue, the backup driver could face exactly the same delay. A different starting point only helps if it changes the difficult part of the journey."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R03",
+    "slug": "johor",
+    "name": "Johor",
+    "short": "Johor",
+    "headline": "Make a more informed move in Johor.",
+    "description": "Buyer-friendly editorial guides for comparing homes, daily journeys and neighbourhoods across Johor.",
+    "focus": [
+      "Local journeys and household routines",
+      "Comparing locations before a viewing",
+      "Longer-term practical considerations"
+    ],
+    "areas": "Johor Bahru, Iskandar Puteri, Kulai and other Johor communities",
+    "articles": [
+      {
+        "slug": "choosing-a-home-johor",
+        "title": "Where does your Singapore commute actually start in JB?",
+        "deck": "For a frequent cross-border traveller, a useful home viewing can end at a pickup point before the sun is up.",
+        "category": "Home search",
+        "sections": [
+          [
+            "",
+            "Suppose the two homes on your shortlist are in Johor Bahru and Iskandar Puteri. Instead of asking how long each trip to Singapore takes, choose a departure you would regularly use and work backwards from the place you need to board."
+          ],
+          [
+            "",
+            "Ask the viewing host which exit serves residents at that hour. A lobby facing the main road may have a vehicle entrance on the other side of the block. Mark the exact spot where a lift from a family member or a booked car could collect you."
+          ],
+          [
+            "Test the part you can repeat",
+            "On a separate morning, try the trip from the permitted entrance to your boarding point. Record the time you arrive and how much room you have before departure. Keep border waiting time on a separate line."
+          ],
+          [
+            "",
+            "That split matters. One unusually quick crossing can make a poor connection from home look effortless. It cannot tell you whether you will catch the same departure tomorrow."
+          ]
+        ]
+      },
+      {
+        "slug": "prepare-johor-property-viewing",
+        "title": "The two-car test for a Kulai terrace viewing",
+        "deck": "A porch can hold two parked cars and still make the first departure of the morning a negotiation.",
+        "category": "Viewing guide",
+        "sections": [
+          [
+            "",
+            "Before the viewing, measure the length and width of the vehicles your household uses, including the mirrors. Save the numbers beside a note about who usually leaves first and who gets home last."
+          ],
+          [
+            "",
+            "At the terrace, ask for permission to measure the clear space between the pillars and the distance from the closed gate to the front step. A brochure may give you the width of the whole property. The stretch between pillars is what you have to drive through."
+          ],
+          [
+            "Draw the first departure",
+            "Sketch both cars on your phone, placing the late arrival last. Mark the driver’s door, the route to the front grille and the space a swinging gate needs. Now trace how the early driver gets out."
+          ],
+          [
+            "",
+            "If the lines cross, ask the owner how the porch works on a weekday. The answer might be a different parking order. It might also involve moving a car before breakfast every morning."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R04",
+    "slug": "penang",
+    "name": "Penang",
+    "short": "Penang",
+    "headline": "Choose the side of Penang that suits your life.",
+    "description": "Thoughtful property guides for exploring neighbourhoods, island and mainland routines, and viewing decisions.",
+    "focus": [
+      "Island and mainland comparisons",
+      "Neighbourhood priorities",
+      "Property viewing preparation"
+    ],
+    "areas": "George Town, Bayan Lepas, Butterworth and other Penang communities",
+    "articles": [
+      {
+        "slug": "island-mainland-home-search",
+        "title": "Penang island or mainland? Count the crossings you would keep",
+        "deck": "Moving nearer a workplace in Bayan Lepas can change who does the travelling when family life is anchored in Butterworth.",
+        "category": "Neighbourhoods",
+        "sections": [
+          [
+            "",
+            "Draw a line down the middle of a note. Put island commitments on the left and mainland commitments on the right. Beside each appointment, add the person making the journey and how often it comes around."
+          ],
+          [
+            "",
+            "Start with a home in Butterworth. Group everything that can happen during one trip to the island. A workday followed by dinner in George Town might need only one return journey. A visit home between the two changes the count."
+          ],
+          [
+            "Move the home, leave the people",
+            "Now put the home in Bayan Lepas and leave all the appointments where they were. Would someone else cross to collect a child or look in on a parent? Add those journeys too."
+          ],
+          [
+            "",
+            "Keep two totals, one for the number of crossings and one for the number of people whose plans have to line up. The second figure can settle a close call between two addresses."
+          ]
+        ]
+      },
+      {
+        "slug": "neighbourhood-walk-penang",
+        "title": "What a George Town street sounds like with the windows open",
+        "deck": "A quiet five minutes in the lounge tells you very little about the bedroom facing the back lane.",
+        "category": "Viewing guide",
+        "sections": [
+          [
+            "",
+            "On the walk up to a George Town viewing, look for the entrances that do most of the work. A café may take deliveries at the rear. The nearest car park may empty onto the lane behind the building. Mark those points on a screenshot of the block."
+          ],
+          [
+            "",
+            "Inside, stand where the head of the bed would go. With permission, listen for a minute with the window open, then close it. Note the sounds you can still pick out and the direction they come from."
+          ],
+          [
+            "Find the other side of the wall",
+            "Once outside, walk around the block using public streets and locate that bedroom window. What faces it? If a loading entrance was quiet, ask when deliveries usually arrive and plan a return walk around that time."
+          ],
+          [
+            "",
+            "Save the time beside your note. “Quiet at 3pm on Tuesday” gives you a much better starting point for the next visit than “quiet street”."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R05",
+    "slug": "kedah-perlis",
+    "name": "Kedah & Perlis",
+    "short": "Kedah & Perlis",
+    "headline": "Find the right balance between town and quieter living.",
+    "description": "Practical home-search ideas for comparing town centres, suburban streets and quieter communities in Kedah and Perlis.",
+    "focus": [
+      "Access to essential facilities",
+      "Home condition and utilities",
+      "Town and outskirts comparisons"
+    ],
+    "areas": "Alor Setar, Sungai Petani, Kangar and other Kedah and Perlis communities",
+    "articles": [
+      {
+        "slug": "town-or-outskirts-home-search",
+        "title": "A home outside Kangar gets a harder test on a half-empty fridge",
+        "deck": "The weekly drive into town is easy to plan. It is the forgotten ingredient that puts a quieter address to the test.",
+        "category": "Home search",
+        "sections": [
+          [
+            "",
+            "Pick three things your household ran out of unexpectedly last month. It could be eggs, a school exercise book and a particular size of nappy. Bring the list to a viewing outside Kangar and ask where a neighbour would go for each one after dinner."
+          ],
+          [
+            "",
+            "Choose the item with the fewest substitutes. Head to the suggested shop at the hour you tend to discover it is missing. Check whether it stocks what you need, then follow the route home. The nearest shop on a map may only solve half the problem."
+          ],
+          [
+            "What would still take you into town?",
+            "Repeat the search near the town-centre home. Perhaps both shops have everything. Perhaps the same item means a separate journey from either address."
+          ],
+          [
+            "",
+            "Mark the things you could comfortably buy ahead. What remains is a short, personal measure of the convenience you would gain by living closer to town."
+          ]
+        ]
+      },
+      {
+        "slug": "utility-checks-before-viewing",
+        "title": "Can an installer find the right house in Sungai Petani?",
+        "deck": "A broadband search for the whole taman can give a reassuring answer while the specific house remains a question mark.",
+        "category": "Practical checklist",
+        "sections": [
+          [
+            "",
+            "Ask the host to write the address exactly as it appears on a recent service record, leaving out names, account numbers and other personal details. Compare the road name, phase and house number against the signs you passed on the way in."
+          ],
+          [
+            "",
+            "Use that precise address in the provider’s availability search. Notice where the result stops. Did you select the individual premise, or did the search finish as soon as you chose the postcode?"
+          ],
+          [
+            "Keep the last few metres in view",
+            "With permission, ask the host to point out the existing connection point and the room where the router sat. If you plan to work in a rear bedroom, sketch the distance and walls between the two."
+          ],
+          [
+            "",
+            "A result for the taman and an old outlet each answer only part of the question. Save the address-level result and ask the provider whether a new installation can be booked for that particular unit."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R06",
+    "slug": "perak",
+    "name": "Perak",
+    "short": "Perak",
+    "headline": "Make a thoughtful home search across Perak.",
+    "description": "Practical guidance for comparing everyday access, property condition and the places that matter to you.",
+    "focus": [
+      "Neighbourhood exploration",
+      "Home-viewing observations",
+      "Maintenance and long-term fit"
+    ],
+    "areas": "Ipoh, Taiping, Teluk Intan and other Perak communities",
+    "articles": [
+      {
+        "slug": "compare-homes-perak",
+        "title": "An Ipoh terrace can fit two cars on paper. Can the first one get out?",
+        "deck": "The most revealing question about a front porch comes at the start of the morning, when one driver leaves and the other is still asleep.",
+        "category": "Home search",
+        "sections": [
+          [
+            "",
+            "On a terrace viewing in Ipoh, the gate may already be wide open and both cars parked down the road. Ask to see the porch as the household actually uses it. A second parking space can disappear the moment someone needs to open a door."
+          ],
+          [
+            "Draw the first departure",
+            "On your phone, sketch the gate opening, pillars, front steps and the path to the front door. Place the car that leaves earliest on the sketch. Then add the one that usually comes home last."
+          ],
+          [
+            "",
+            "If the late arrival blocks the morning departure, count how many times someone would have to move a car in a normal week. Try the arrangement the other way round. Leave room for a motorcycle or a bicycle if either comes through the same gate."
+          ],
+          [
+            "",
+            "Save the sketch beside the listing. By the third viewing, a note that says “both fit, one must move” will tell you more than another wide-angle photo of an empty porch."
+          ]
+        ]
+      },
+      {
+        "slug": "maintenance-checklist-perak",
+        "title": "That fresh coat of paint in Taiping has a history. Ask for the date",
+        "deck": "A patch of new paint can mark a finished repair or an ordinary touch-up. One short conversation can help you tell which story belongs to the room.",
+        "category": "Viewing guide",
+        "sections": [
+          [
+            "",
+            "Look at the junction between the ceiling and the wall above a window. If a section looks newer than the rest, point to that exact spot and ask what work took place there. Give the owner room to answer before suggesting a cause."
+          ],
+          [
+            "Put the work in order",
+            "With permission, take one wide photo showing the window and one closer view of the patch. Write down the date of the work, what the contractor did and whether the owner has seen a change there since."
+          ],
+          [
+            "",
+            "For a Taiping house where the owner mentions a past leak, the useful detail is whether the repaint followed the repair and whether anyone has observed that corner during rain since then. An earlier photo or dated work description can help establish the sequence."
+          ],
+          [
+            "",
+            "If all you know is that the room was painted last month, save exactly that. A finish can be visible even when its history remains a blank."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R07",
+    "slug": "negeri-sembilan-melaka",
+    "name": "Negeri Sembilan & Melaka",
+    "short": "N. Sembilan & Melaka",
+    "headline": "A home that supports your everyday plans.",
+    "description": "Neighbourhood and home-search guidance across Negeri Sembilan and Melaka, built around real household needs.",
+    "focus": [
+      "Family and work routines",
+      "Access and neighbourhood character",
+      "Viewing preparation"
+    ],
+    "areas": "Seremban, Nilai, Melaka City and other communities in Negeri Sembilan and Melaka",
+    "articles": [
+      {
+        "slug": "neighbourhood-fit-negeri-sembilan-melaka",
+        "title": "Seremban or Nilai? Let the last school pickup decide",
+        "deck": "A neighbourhood can look convenient on a weekend drive. A weekday handover between two adults is a much tougher test.",
+        "category": "Neighbourhoods",
+        "sections": [
+          [
+            "",
+            "Put the two front gates on your phone map. Then add the place where your child actually waits after school. If a family member takes over until you finish work, include their doorway too. The afternoon now has a shape that a pin marked “school nearby” leaves out."
+          ],
+          [
+            "Work backwards from closing time",
+            "Start with the latest time someone can collect your child. Follow the route back to the workplace of the adult doing pickup. Allow for the walk to the car, the turn into the pickup lane and the time needed to meet the child."
+          ],
+          [
+            "",
+            "On a normal weekday, try the part of the route you know least well. Record when you arrived at the right entrance and how much time remained."
+          ],
+          [
+            "",
+            "Now swap adults. If the Nilai option only works when one particular person leaves work promptly, while the Seremban route works for either of you, that difference belongs in the family discussion alongside the extra bedroom."
+          ]
+        ]
+      },
+      {
+        "slug": "rent-or-buy-comparison",
+        "title": "Before settling in Melaka, give your next year a calendar",
+        "deck": "If a household’s working week is split between Melaka City and Seremban, a single uncertain date can change how long an address makes sense.",
+        "category": "Planning",
+        "sections": [
+          [
+            "",
+            "A new posting, the end of a training course or a relative moving in can change which town feels like home. On a viewing day it is easy to imagine the furniture and quietly assume the current routine will last."
+          ],
+          [
+            "Mark the first month that could change everything",
+            "Open the next twelve months on your phone and mark the earliest date your household might need a different base. Add a second entry for when you expect to know the answer. The interval between the two is the time you would have to react."
+          ],
+          [
+            "",
+            "For a rental, ask which move-in and end dates the owner is considering. For a home you hope to keep, describe an ordinary week there after the possible change. Who would use each room and where would they travel?"
+          ],
+          [
+            "",
+            "Keep both versions of the calendar. A spare room in Melaka may become the reason to stay when a parent arrives, or sit unused if the working week moves north."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R08",
+    "slug": "east-coast",
+    "name": "East Coast",
+    "short": "East Coast",
+    "headline": "Search with confidence along the East Coast.",
+    "description": "Practical property search guides for Pahang, Terengganu and Kelantan, with attention to access and environmental due diligence.",
+    "focus": [
+      "Property and environmental checks",
+      "Daily transport and access",
+      "Viewing and preparedness"
+    ],
+    "areas": "Pahang, Terengganu and Kelantan communities",
+    "articles": [
+      {
+        "slug": "environmental-due-diligence",
+        "title": "A dry doorstep in Kelantan tells only part of the flood story",
+        "deck": "At a viewing, separate what happened inside the house from what happened on the road outside. The answers can be quite different.",
+        "category": "Due diligence",
+        "sections": [
+          [
+            "",
+            "When an owner says water never came in, take a moment to establish where “in” begins. The living room, covered porch and road in front of the gate are three different places. A single yes or no can hide the distinction."
+          ],
+          [
+            "Pin the account to one past event",
+            "Ask the owner to describe a particular spell of heavy rain they remember, including the month or year. On a phone photo of the frontage, mark the furthest point they recall water reaching. Ask how long it took for normal access to return."
+          ],
+          [
+            "",
+            "If someone else recalls flooding nearby, compare the street, date and location before treating the accounts as conflicting. A photo from a different road or another monsoon season may explain the apparent disagreement."
+          ],
+          [
+            "",
+            "Label each recollection by its source, such as the owner or a neighbour. A dry viewing and a remembered event both have limits. Neither establishes what the next storm will bring."
+          ]
+        ]
+      },
+      {
+        "slug": "access-and-services-east-coast",
+        "title": "The Kuantan shop is across the road. How far is the walk?",
+        "deck": "When a house faces a row of shops, your grocery route can depend on where you can actually cross and which gate opens onto the street.",
+        "category": "Neighbourhoods",
+        "sections": [
+          [
+            "",
+            "Choose the one errand you repeat most often. For a Kuantan home near a busy road, a small grocery run is a good candidate because you make the return journey carrying something."
+          ],
+          [
+            "Start at the kitchen",
+            "Trace the route through the door you would use, out of the compound and along the pavement to an established crossing. Continue to the shop entrance. If you cannot identify a suitable walking route, leave the walking time blank and record where the connection breaks."
+          ],
+          [
+            "",
+            "Look back from the shop. A convenient entrance to a row of businesses can be a long way from the exit you need for the return trip. A building with a rear gate might shorten the journey, provided residents can use it at the hour you shop."
+          ],
+          [
+            "",
+            "Save the return route as a separate pin or screenshot. It is the one you will care about when the bag is full and dinner is waiting."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R09",
+    "slug": "sabah-labuan",
+    "name": "Sabah & Labuan",
+    "short": "Sabah & Labuan",
+    "headline": "Choose a home around the life you live.",
+    "description": "Home-search and neighbourhood guides for Sabah and Labuan, focused on location, accessibility and viewing preparation.",
+    "focus": [
+      "Journey planning",
+      "Property condition and access",
+      "Practical home comparisons"
+    ],
+    "areas": "Kota Kinabalu, Sandakan, Tawau, Labuan and surrounding communities",
+    "articles": [
+      {
+        "slug": "choosing-location-sabah-labuan",
+        "title": "A Labuan commute begins before you reach the terminal",
+        "deck": "For someone who regularly leaves the island, the most useful viewing starts with a departure you already make.",
+        "category": "Neighbourhoods",
+        "sections": [
+          [
+            "",
+            "Open the booking for your last trip out of Labuan. Take the time you intended to be inside the terminal, including whatever margin you normally allow, and use that as the fixed point for the viewing."
+          ],
+          [
+            "Follow the bag from the bedroom",
+            "Imagine taking your usual luggage from the bedroom to the pickup point. In a flat that could mean a lift, a walk through a car park and a second gate beyond the lobby. Find the exact place where a driver can meet you."
+          ],
+          [
+            "",
+            "Save a pin there and check the route to the terminal at your usual departure hour. If you drive yourself, substitute the parking entrance and the walk from your space."
+          ],
+          [
+            "",
+            "Then put the same arrival target against a second address. A longer drive from a house with a simple pickup can compete with a shorter one from a block where you have to carry a suitcase to the main road."
+          ]
+        ]
+      },
+      {
+        "slug": "property-viewing-sabah-labuan",
+        "title": "The tap works today. What happened upstairs last time the water stopped?",
+        "deck": "In a Sandakan apartment, the most revealing detail in an old supply notice may be the time water returned to the floor you are viewing.",
+        "category": "Viewing guide",
+        "sections": [
+          [
+            "",
+            "A running kitchen tap establishes what happened during a few seconds of your visit. If water pressure matters to your household, ask whether the building kept a notice from its most recent interruption."
+          ],
+          [
+            "Look for two times on the same day",
+            "The first is when management announced that the incoming supply had resumed. The second is when someone in this block, ideally on the same floor, remembers normal flow returning. Record the dates as well as the times in case the interruption ran overnight."
+          ],
+          [
+            "",
+            "If a resident remembers only that water returned after dinner, keep that wording. A rough recollection should stay distinct from a timestamp on a notice. There may also be no recent interruption anyone can document."
+          ],
+          [
+            "",
+            "The result is a short history of one event at one address. It gives you a better question for a second visit than asking whether Sandakan generally has good water pressure."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R10",
+    "slug": "sarawak",
+    "name": "Sarawak",
+    "short": "Sarawak",
+    "headline": "A clearer way to explore your next Sarawak home.",
+    "description": "Useful editorial guides for comparing neighbourhoods, travel and property essentials across Sarawak.",
+    "focus": [
+      "Local routines and connectivity",
+      "Viewing and utility checks",
+      "Home-search planning"
+    ],
+    "areas": "Kuching, Miri, Sibu and other Sarawak communities",
+    "articles": [
+      {
+        "slug": "daily-life-home-search-sarawak",
+        "title": "Can the whole family eat together in that Kuching dining room?",
+        "deck": "A six-seat table in a listing photo may look generous until every chair is pulled out and someone needs to carry a hot dish through.",
+        "category": "Home search",
+        "sections": [
+          [
+            "",
+            "Before leaving for a viewing in Kuching, measure your dining table at home with someone seated on each side. Include the backs of the chairs. If relatives join you most weekends, use the arrangement you set up when everyone comes over."
+          ],
+          [
+            "Walk the route of the last dish",
+            "At the property, ask permission to use a tape measure. Locate the table’s corners from two fixed walls and have someone stand where the outermost occupied chair would be. Now walk from the kitchen to the far seat."
+          ],
+          [
+            "",
+            "Notice what happens when a person at the table gets up or someone opens the fridge. A doorway can take away space that looked available in a photograph. Rotating the table might solve the problem without giving up a seat."
+          ],
+          [
+            "",
+            "Save a quick sketch with the workable orientation. That drawing will still make sense when the stage furniture is gone and your own table comes off the moving truck."
+          ]
+        ]
+      },
+      {
+        "slug": "verify-utilities-sarawak",
+        "title": "A fibre connection on the street in Miri is only the beginning",
+        "deck": "The house may have had internet for years. What matters on a working morning is whether a call can reach the room where you intend to sit.",
+        "category": "Practical checklist",
+        "sections": [
+          [
+            "",
+            "At the viewing, ask where the internet line enters the home and where the current household keeps its router. A box on a wall can survive a cancelled subscription, so keep the physical equipment and the current service separate in your notes."
+          ],
+          [
+            "Try the room with the door closed",
+            "If the owner offers guest Wi-Fi, use your own phone for a short internet audio call with a friend. Start near the router, then try the future workroom under the same conditions. Make sure the phone has stayed on Wi-Fi throughout the comparison."
+          ],
+          [
+            "",
+            "If the call changes in the back room, mark the router and desk positions on a quick floor sketch. That gives a future installer something concrete to discuss. If there is no connection to try, a photo of the proposed router location can still help."
+          ],
+          [
+            "",
+            "One call captures a moment in one household’s setup. Keep a separate question for the provider about service at the exact Miri address."
+          ]
+        ]
+      }
+    ]
+  }
 ]

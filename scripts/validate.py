@@ -75,3 +75,22 @@ for region in market:
     assert len({p.read_text().split('class="spread ')[1].split('"')[0] for p in items})==14
 charts=sum(p.read_text().count('<figure class="plot">') for p in root.glob('*/market/*.html'))
 print(f'PASS: {count} served pages, {links} local links/assets, 100 unique market stories, {charts} article charts.')
+# Keep archive, local features and market analyses distinct across editions.
+all_stories = stories + [a for r in regions for a in r['articles']] + [a for r in news.values() for a in r['articles']]
+assert len(all_stories)==140
+for key in ['title','deck']:
+    assert len({a[key].strip().casefold() for a in all_stories})==len(all_stories)
+copy=[p.casefold().strip() for a in all_stories for h,p in a['sections']]
+assert all(copy) and len(set(copy))==len(copy)
+for a in all_stories:
+    if 'comparison' in a:
+        assert a['comparison']['caption'] and len(set(map(len,a['comparison']['rows'])))==1
+for page,soup in cache.items():
+    if page.parent.name not in ('guides','market','news'):continue
+    raw=page.read_text()
+    assert raw.count('<aside class="continue">')==1
+    suggestions=[a['href'] for tag,a in soup.tags if tag=='a' and a.get('class')=='entry']
+    assert len(set(suggestions))==2
+    assert all((page.parent/u).resolve()!=page and (page.parent/u).resolve().is_relative_to(page.parent.parent) for u in suggestions)
+    if page.parent.name!='guides':assert '<details><summary>Sources and reporting notes</summary>' in raw
+print(f'PASS: {len(all_stories)} distinct stories, {len(copy)} unique paragraphs, two local recommendations per story.')
