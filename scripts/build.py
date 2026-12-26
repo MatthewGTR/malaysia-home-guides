@@ -5,7 +5,8 @@ root=pathlib.Path(__file__).resolve().parents[1]
 src=root/'src'; out=root
 regions=json.loads((src/'regions.json').read_text())
 from html import escape as e
-from regional_designs import home, article, editions, path, SPONSOR, REG
+from regional_designs import home, article, editions, path, SPONSOR, head as region_head, header as region_header, footer as region_footer
+from market import MARKET, page
 editions(regions)
 def write(p,s):
     p.parent.mkdir(parents=True,exist_ok=True); p.write_text(s,encoding='utf-8')
@@ -15,7 +16,7 @@ def head(title,desc,css):
 def header(name,home,guide,about):
     return f'''<header class="topbar"><nav class="nav shell" aria-label="Main navigation"><a class="brand" href="{home}" aria-label="{e(name)} homepage"><span class="brand-mark" aria-hidden="true">H</span><span><span class="brand-title">MALAYSIA PROPERTY PRESS</span><span class="brand-sub">{e(name)} · Regional guide</span></span></a><div class="nav-links"><a href="{home}">Home</a><a href="{guide}">Regions</a><a href="{about}">About</a></div></nav></header><aside class="preview"><div class="shell"><span>Regional editorial preview · Informational content only</span></div></aside>'''
 def footer(name,home,guide,about):
-    return f'''<footer class="footer" id="publisher"><div class="shell"><div class="footrow"><div><a class="brand" href="{home}"><span class="brand-mark" aria-hidden="true">H</span><span><span class="brand-title">MALAYSIA PROPERTY PRESS</span><span class="brand-sub">{e(name)} · Regional guide</span></span></a></div><div class="footlinks"><a href="{guide}">Regions</a><a href="{about}">About</a></div></div><div class="footnote"><span>{SPONSOR} {REG}</span></div></div></footer>'''
+    return f'''<footer class="footer" id="publisher"><div class="shell"><div class="footrow"><div><a class="brand" href="{home}"><span class="brand-mark" aria-hidden="true">H</span><span><span class="brand-title">MALAYSIA PROPERTY PRESS</span><span class="brand-sub">{e(name)} · Regional guide</span></span></a></div><div class="footlinks"><a href="{guide}">Regions</a><a href="{about}">About</a></div></div><div class="footnote"><span>{SPONSOR}</span></div></div></footer>'''
 def minutes(a): return max(2, round(sum(len((h+' '+p).split()) for h,p in a['sections'])/170))
 def card(a,href,featured=False):
     cls='guidecard featured' if featured else 'guidecard'
@@ -26,10 +27,12 @@ def directory():
 def build():
     out.mkdir(exist_ok=True); write(out/'.nojekyll',''); write(out/'index.html',directory()); (out/'assets').mkdir(exist_ok=True); shutil.copy(src/'site.css',out/'assets/site.css')
     for r in regions:
-        d=out/r['slug']; (d/'assets').mkdir(parents=True,exist_ok=True); write(d/'assets/site.css',(src/'regional-base.css').read_text()+'\n'+(src/'themes'/f'{r["slug"]}.css').read_text()); write(d/'index.html',home(r))
+        d=out/r['slug']; (d/'assets').mkdir(parents=True,exist_ok=True); write(d/'assets/site.css',(src/'regional-base.css').read_text()+'\n'+(src/'themes'/f'{r["slug"]}.css').read_text()+'\n'+(src/'market.css').read_text()); write(d/'index.html',home(r))
+        for item in MARKET[r['slug']]:
+            write(d/'market'/(item['slug']+'.html'),page(r,item,region_head,region_header,region_footer))
         image=src/'images'/f'{r["slug"]}.jpg'
         if not image.is_file(): raise RuntimeError(f'Missing image: {image}')
         shutil.copy(image,d/'assets/hero.jpg')
         for a in r['articles']+r['archive']: write(d/path(a),article(r,a))
-    print(f'Generated {len(regions)} independent regional homepages, {sum(len(r["articles"]) for r in regions)} stories, 20 archived guides and a directory.')
+    print(f'Generated {len(regions)} independent regional homepages, {sum(len(r["articles"]) for r in regions)} stories, 100 market articles, 20 archived guides and a directory.')
 if __name__=='__main__': build()

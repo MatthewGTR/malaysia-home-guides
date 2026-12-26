@@ -42,7 +42,15 @@ for region,edition in news.items():
         assert item['sources'] and all(u.startswith('https://') for u in item['sources'])
         assert (ROOT/region/'news'/(item['slug']+'.html')).exists()
 for page in pages:
-    assert 'Sponsored by Ursa Warrior Technology Sdn Bhd · Company registration no. 202501036958 (1638368-P)' in page.read_text() and '202501036958 (1638368-P)' in page.read_text()
+    assert 'Sponsored by Ursa Warrior Technology Sdn Bhd</span>' in page.read_text() and 'Company registration no.' not in page.read_text()
+market=json.loads((ROOT/'src/market.json').read_text())
+assert set(market)==set(news)
+assert len({a['title'] for items in market.values() for a in items})==100
+for slug,items in market.items():
+    assert len(items)==len(set(x['slug'] for x in items))==10
+    for a in items:
+        assert len(a['values'])==len(a['labels']) and min(a['values'])>=0 and a['links']
+        assert '<figure class="plot">' in (ROOT/slug/'market'/(a['slug']+'.html')).read_text()
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self,*args): pass
 server=ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(root)))

@@ -1,0 +1,4064 @@
+{
+  "kuala-lumpur": [
+    {
+      "slug": "house-prices",
+      "title": "Kuala Lumpur clears RM830,000",
+      "deck": "Kuala Lumpur reached RM830,008 in the September quarter, up 1.1% from a year earlier.",
+      "category": "House prices",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Kuala Lumpur · All-house price, RM",
+      "labels": [
+        "Q3 2024",
+        "Q3 2025",
+        "Q3 2026"
+      ],
+      "values": [
+        815127,
+        820582,
+        830008
+      ],
+      "unit": "RM",
+      "second": null,
+      "source": "NAPIC · Malaysian House Price Index · Table II",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Indeks%20Harta%20Tanah/Laporan%20Jadual%20MHPI/Q3%202026/Jadual%20Penerbitan%20MHPI%20Q3%202026P.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The distance from the national figure is now more than RM320,000. For a family weighing a move across the city boundary, that makes the next comparison a practical one. What size and age of flat does the same budget buy on either side?"
+        ],
+        [
+          "Behind the numbers",
+          "The national benchmark was RM507,809. That places Kuala Lumpur RM322,199 above it. Over two years, the local figure went from RM815,127 to RM830,008, a change of +1.8%."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC’s all-house series tracks a broad housing market. An individual terrace, flat or detached home may follow a different path. All figures here compare the same quarter and are rounded to the nearest ringgit."
+        ]
+      ]
+    },
+    {
+      "slug": "below-300k",
+      "title": "KL still recorded 1,207 deals at RM300,000 or less",
+      "deck": "1,207 of 4,323 residential transfers in Kuala Lumpur came in at RM300,000 or less. That puts the share at 27.9%.",
+      "category": "RM300k threshold",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transactions up to RM300,000",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        1163,
+        1071,
+        1207
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Kuala Lumpur · Transaction counts by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/1.%20Jadual%20Transaksi%20Harta%20Tanah%20WP.%20Kuala%20Lumpur%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Those transfers almost matched the count above RM1 million. The two ends of the market can be busy at the same time, even when the city’s headline price looks out of reach."
+        ],
+        [
+          "Behind the numbers",
+          "The three lowest price bands together made up 30.7% of the residential market a year earlier. The latest count was up 3.8% year on year and up 12.7% from the previous quarter."
+        ],
+        [
+          "How to read the figures",
+          "Another 3,116 transfers were above RM300,000. The residential classification includes vacant plots. A transfer at this price does not establish that a completed house is available for sale today."
+        ]
+      ]
+    },
+    {
+      "slug": "million-ringgit",
+      "title": "Where did most of KL’s residential money go?",
+      "deck": "In Kuala Lumpur, 1,124 transactions accounted for 26.0% of the residential count and 69.45% of its value.",
+      "category": "Million-ringgit market",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers above RM1 million",
+      "labels": [
+        "Share of transactions",
+        "Share of value"
+      ],
+      "values": [
+        26.0,
+        69.45
+      ],
+      "unit": "%",
+      "second": null,
+      "source": "NAPIC · Kuala Lumpur · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/1.%20Jadual%20Transaksi%20Harta%20Tanah%20WP.%20Kuala%20Lumpur%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The upper band alone accounted for more than RM3 billion. A citywide average can feel remote to a flat owner when such a large share of the money changes hands in one open-ended band."
+        ],
+        [
+          "Behind the numbers",
+          "The upper band carried RM3,159.43 million out of RM4,549.16 million across all 4,323 residential transfers. That puts its average transaction at roughly RM2,810,884."
+        ],
+        [
+          "How to read the figures",
+          "The cut starts at RM1,000,001. A transfer at exactly RM1 million sits in the lower group. The two bars use separate totals, so adding the percentages would double-count the same activity."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-types",
+      "title": "Condos beat every other KL category combined",
+      "deck": "Condo / apartment led in Kuala Lumpur with 2,342 transfers. The margin over second place was 1,774.",
+      "category": "Housing mix",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by type · Top 5",
+      "labels": [
+        "Condo / apartment",
+        "2–3 storey terrace",
+        "Low-cost flat",
+        "Flat",
+        "1-storey terrace"
+      ],
+      "values": [
+        2342,
+        568,
+        506,
+        341,
+        181
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Kuala Lumpur · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/1.%20Jadual%20Transaksi%20Harta%20Tanah%20WP.%20Kuala%20Lumpur%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Every apartment tower contains many titles on one plot. That helps explain how a street with relatively few buildings can produce a large number of transactions. A count of buildings would tell a different story."
+        ],
+        [
+          "Behind the numbers",
+          "2–3 storey terrace recorded 568 transfers and Low-cost flat recorded 506. The first two entries together account for 67.3% of the 4,323 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC separates low-cost houses and flats from its other categories. Its residential figures also include vacant plots. The five largest categories leave 385 transfers in the remaining groups."
+        ]
+      ]
+    },
+    {
+      "slug": "local-markets",
+      "title": "The city centre missed first place in KL",
+      "deck": "Mukim Batu led in Kuala Lumpur with 963 transfers. The margin over second place was 96.",
+      "category": "Local markets",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by area · Top 5",
+      "labels": [
+        "Mukim Batu",
+        "Mukim Kuala Lumpur",
+        "Kuala Lumpur Town Centre",
+        "Mukim Petaling",
+        "Mukim Setapak"
+      ],
+      "values": [
+        963,
+        867,
+        826,
+        809,
+        708
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Kuala Lumpur · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/1.%20Jadual%20Transaksi%20Harta%20Tanah%20WP.%20Kuala%20Lumpur%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Mukim Batu led a list that treats Kuala Lumpur Town Centre and Mukim Kuala Lumpur as separate areas. Combining the two would change the contest entirely."
+        ],
+        [
+          "Behind the numbers",
+          "Mukim Kuala Lumpur recorded 867 transfers and Kuala Lumpur Town Centre recorded 826. The first two entries together account for 42.3% of the 4,323 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "The chart uses the areas as grouped by NAPIC. The leader represents 22.3% of the total. Larger areas can record more transfers simply because they contain more properties. This ranking measures activity, not price growth."
+        ]
+      ]
+    },
+    {
+      "slug": "commercial",
+      "title": "KL commercial deals fell while the money grew",
+      "deck": "Kuala Lumpur recorded 1,916 commercial transfers in Q3 2026, down 8.7% year on year. Their combined value was RM3,385.29 million.",
+      "category": "Commercial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Commercial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        2098,
+        1801,
+        1916
+      ],
+      "unit": "",
+      "second": [
+        3198.74,
+        2572.78,
+        3385.29
+      ],
+      "source": "NAPIC · Kuala Lumpur · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/1.%20Jadual%20Transaksi%20Harta%20Tanah%20WP.%20Kuala%20Lumpur%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "A single office block can carry the weight of dozens of small retail lots. A quieter quarter for agents counting contracts can still be a bigger one for the amount changing hands."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 2,098 deals carried RM3,198.74 million. The latest value was up 5.8% year on year. In between, the June 2026 quarter recorded 1,801 transfers worth RM2,572.78 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM1,766,853, against RM1,524,660 a year earlier. Commercial property includes offices, shops and serviced apartments. Their relative weights can shift the average independently of rents."
+        ]
+      ]
+    },
+    {
+      "slug": "industrial",
+      "title": "Only 52 industrial transfers in the capital",
+      "deck": "Kuala Lumpur recorded 52 industrial transfers in Q3 2026, up 33.3% year on year. Their combined value was RM146.75 million.",
+      "category": "Industrial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Industrial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        39,
+        31,
+        52
+      ],
+      "unit": "",
+      "second": [
+        253.82,
+        88.9,
+        146.75
+      ],
+      "source": "NAPIC · Kuala Lumpur · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/1.%20Jadual%20Transaksi%20Harta%20Tanah%20WP.%20Kuala%20Lumpur%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "A gain of 13 deals looks substantial against a base of 39. The drop in total value is a reminder of how much the size of a few premises can matter in this small market."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 39 deals carried RM253.82 million. The latest value was down 42.2% year on year. In between, the June 2026 quarter recorded 31 transfers worth RM88.90 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM2,822,070, against RM6,508,135 a year earlier. Industrial properties range from vacant sites to factory complexes. A transfer does not tell us whether a new production line opened."
+        ]
+      ]
+    },
+    {
+      "slug": "putrajaya-sales",
+      "title": "Putrajaya’s entire residential quarter in 72 deals",
+      "deck": "Putrajaya recorded 72 residential transfers in Q3 2026, down 14.3% year on year. Their combined value was RM74.17 million.",
+      "category": "Putrajaya housing",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        84,
+        66,
+        72
+      ],
+      "unit": "",
+      "second": [
+        66.79,
+        55.86,
+        74.17
+      ],
+      "source": "NAPIC · Putrajaya · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/2.%20Jadual%20Transaksi%20Harta%20Tanah%20W.P%20Putrajaya%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "With a base this small, a single batch of transfers in one precinct can influence the whole territory’s figures. Even the RM1 million band contained just 28 transactions."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 84 deals carried RM66.79 million. The latest value was up 11.1% year on year. In between, the June 2026 quarter recorded 66 transfers worth RM55.86 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM1,030,166, against RM795,101 a year earlier. The territory’s small transaction pool can magnify the effect of individual sales."
+        ]
+      ]
+    },
+    {
+      "slug": "development-land",
+      "title": "KL development land changed hands just once more than a year ago",
+      "deck": "Kuala Lumpur recorded 62 development land transfers in Q3 2026, up 1.6% year on year. Their combined value was RM559.49 million.",
+      "category": "Development land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Development land transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        61,
+        48,
+        62
+      ],
+      "unit": "",
+      "second": [
+        464.61,
+        859.36,
+        559.49
+      ],
+      "source": "NAPIC · Kuala Lumpur · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/1.%20Jadual%20Transaksi%20Harta%20Tanah%20WP.%20Kuala%20Lumpur%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Almost the same number of transfers carried a larger sum. Plot size and planning permission would help explain why, but the transaction totals alone cannot identify either factor."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 61 deals carried RM464.61 million. The latest value was up 20.4% year on year. In between, the June 2026 quarter recorded 48 transfers worth RM859.36 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM9,024,016, against RM7,616,495 a year earlier. Land can change hands before planning decisions are made. A sale establishes neither the eventual density nor a construction date."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-stock",
+      "title": "Putrajaya’s two counts differ by 10,100",
+      "deck": "DOSM estimated 34,800 households and 44,900 living quarters in Putrajaya in 2024. The difference was 10,100.",
+      "category": "Housing stock",
+      "period": "2020 census and 2024 estimate",
+      "metric": "Households and living quarters",
+      "labels": [
+        "2020 households",
+        "2024 households",
+        "2020 quarters",
+        "2024 quarters"
+      ],
+      "values": [
+        29699,
+        34800,
+        38056,
+        44900
+      ],
+      "unit": "",
+      "second": null,
+      "source": "OpenDOSM · Households and living quarters by state · Department of Statistics Malaysia (CC BY 4.0)",
+      "links": [
+        "https://open.dosm.gov.my/data-catalogue/hh_profile_state"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "For a civil servant looking for a place near work, the gap raises an obvious question. How many dwellings are actually available to someone searching today? The annual stock figures cannot answer that."
+        ],
+        [
+          "Behind the numbers",
+          "Between the adjusted 2020 census and the 2024 estimate, the household count grew by 5,101 (17.2%). The number of living quarters grew by 6,844 (18.0%)."
+        ],
+        [
+          "How to read the figures",
+          "Households count people living together as a domestic unit. Living quarters count accommodation, including empty dwellings. Subtracting one total from the other cannot give a vacancy rate, a construction total or the number of homes for rent."
+        ]
+      ]
+    }
+  ],
+  "selangor": [
+    {
+      "slug": "house-prices",
+      "title": "Selangor’s benchmark slipped below RM560,000",
+      "deck": "Selangor reached RM558,663 in the September quarter, down 2.0% from a year earlier.",
+      "category": "House prices",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Selangor · All-house price, RM",
+      "labels": [
+        "Q3 2024",
+        "Q3 2025",
+        "Q3 2026"
+      ],
+      "values": [
+        563736,
+        569880,
+        558663
+      ],
+      "unit": "RM",
+      "second": null,
+      "source": "NAPIC · Malaysian House Price Index · Table II",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Indeks%20Harta%20Tanah/Laporan%20Jadual%20MHPI/Q3%202026/Jadual%20Penerbitan%20MHPI%20Q3%202026P.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The latest figure also falls below the same quarter two years earlier. A buyer looking only at new launches in Petaling could easily miss that broader movement."
+        ],
+        [
+          "Behind the numbers",
+          "The national benchmark was RM507,809. That places Selangor RM50,854 above it. Over two years, the local figure went from RM563,736 to RM558,663, a change of -0.9%."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC’s all-house series tracks a broad housing market. An individual terrace, flat or detached home may follow a different path. All figures here compare the same quarter and are rounded to the nearest ringgit."
+        ]
+      ]
+    },
+    {
+      "slug": "below-300k",
+      "title": "Selangor’s lower price band bounced back after June",
+      "deck": "4,854 of 14,875 residential transfers in Selangor came in at RM300,000 or less. That puts the share at 32.6%.",
+      "category": "RM300k threshold",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transactions up to RM300,000",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        4922,
+        3967,
+        4854
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Selangor · Transaction counts by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/4.%20Jadual%20Transaksi%20Harta%20Tanah%20Selangor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The rebound brought this segment close to its year-earlier count. The difference between the two comparisons matters when someone describes a sudden rush into cheaper housing."
+        ],
+        [
+          "Behind the numbers",
+          "The three lowest price bands together made up 33.8% of the residential market a year earlier. The latest count was down 1.4% year on year and up 22.4% from the previous quarter."
+        ],
+        [
+          "How to read the figures",
+          "Another 10,021 transfers were above RM300,000. The residential classification includes vacant plots. A transfer at this price does not establish that a completed house is available for sale today."
+        ]
+      ]
+    },
+    {
+      "slug": "million-ringgit",
+      "title": "Selangor’s million-ringgit deals carried RM3.14 billion",
+      "deck": "In Selangor, 1,571 transactions accounted for 10.56% of the residential count and 36.1% of its value.",
+      "category": "Million-ringgit market",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers above RM1 million",
+      "labels": [
+        "Share of transactions",
+        "Share of value"
+      ],
+      "values": [
+        10.56,
+        36.1
+      ],
+      "unit": "%",
+      "second": null,
+      "source": "NAPIC · Selangor · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/4.%20Jadual%20Transaksi%20Harta%20Tanah%20Selangor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The open-ended band mixes homes just over the line with much larger sales. That is why an apparently small slice of transactions accounts for so much more of the money."
+        ],
+        [
+          "Behind the numbers",
+          "The upper band carried RM3,138.27 million out of RM8,694.36 million across all 14,875 residential transfers. That puts its average transaction at roughly RM1,997,628."
+        ],
+        [
+          "How to read the figures",
+          "The cut starts at RM1,000,001. A transfer at exactly RM1 million sits in the lower group. The two bars use separate totals, so adding the percentages would double-count the same activity."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-types",
+      "title": "Two- and three-storey terraces outsell condos in Selangor",
+      "deck": "2–3 storey terrace led in Selangor with 5,044 transfers. The margin over second place was 2,481.",
+      "category": "Housing mix",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by type · Top 5",
+      "labels": [
+        "2–3 storey terrace",
+        "Condo / apartment",
+        "1-storey terrace",
+        "Low-cost flat",
+        "Vacant plot"
+      ],
+      "values": [
+        5044,
+        2563,
+        2064,
+        1054,
+        873
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Selangor · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/4.%20Jadual%20Transaksi%20Harta%20Tanah%20Selangor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The leading terrace category came close to twice the condo and apartment count. Pooling single-storey terraces with it would widen the gap further."
+        ],
+        [
+          "Behind the numbers",
+          "Condo / apartment recorded 2,563 transfers and 1-storey terrace recorded 2,064. The first two entries together account for 51.1% of the 14,875 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC separates low-cost houses and flats from its other categories. Its residential figures also include vacant plots. The five largest categories leave 3,277 transfers in the remaining groups."
+        ]
+      ]
+    },
+    {
+      "slug": "local-markets",
+      "title": "Petaling leads, but where did the other 10,744 deals happen?",
+      "deck": "Petaling led in Selangor with 4,131 transfers. The margin over second place was 1,172.",
+      "category": "Local markets",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by area · Top 5",
+      "labels": [
+        "Petaling",
+        "Hulu Langat",
+        "Klang",
+        "Gombak",
+        "Sepang"
+      ],
+      "values": [
+        4131,
+        2959,
+        2447,
+        1643,
+        1102
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Selangor · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/4.%20Jadual%20Transaksi%20Harta%20Tanah%20Selangor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The strongest district accounted for less than a third of the state market. Hulu Langat and Klang together handled more transfers than Petaling, a useful correction to a Petaling-only view of Selangor."
+        ],
+        [
+          "Behind the numbers",
+          "Hulu Langat recorded 2,959 transfers and Klang recorded 2,447. The first two entries together account for 47.7% of the 14,875 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "The chart uses the areas as grouped by NAPIC. The leader represents 27.8% of the total. Larger areas can record more transfers simply because they contain more properties. This ranking measures activity, not price growth."
+        ]
+      ]
+    },
+    {
+      "slug": "commercial",
+      "title": "Selangor’s commercial slowdown was steeper in ringgit",
+      "deck": "Selangor recorded 2,963 commercial transfers in Q3 2026, down 6.4% year on year. Their combined value was RM3,072.54 million.",
+      "category": "Commercial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Commercial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        3165,
+        2645,
+        2963
+      ],
+      "unit": "",
+      "second": [
+        4762.22,
+        3378.67,
+        3072.54
+      ],
+      "source": "NAPIC · Selangor · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/4.%20Jadual%20Transaksi%20Harta%20Tanah%20Selangor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The number of transactions fell by hundreds. The money involved fell by roughly a third. That gap puts the spotlight on the size of the properties sold."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 3,165 deals carried RM4,762.22 million. The latest value was down 35.5% year on year. In between, the June 2026 quarter recorded 2,645 transfers worth RM3,378.67 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM1,036,968, against RM1,504,651 a year earlier. Commercial property includes offices, shops and serviced apartments. Their relative weights can shift the average independently of rents."
+        ]
+      ]
+    },
+    {
+      "slug": "industrial",
+      "title": "Selangor factories and industrial land drew almost RM4 billion",
+      "deck": "Selangor recorded 736 industrial transfers in Q3 2026, down 17.3% year on year. Their combined value was RM3,936.37 million.",
+      "category": "Industrial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Industrial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        890,
+        655,
+        736
+      ],
+      "unit": "",
+      "second": [
+        4032.88,
+        3537.22,
+        3936.37
+      ],
+      "source": "NAPIC · Selangor · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/4.%20Jadual%20Transaksi%20Harta%20Tanah%20Selangor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Industrial deals fell by 154 while their combined value held much closer to last year’s level. A small workshop and a logistics complex each count once in these figures."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 890 deals carried RM4,032.88 million. The latest value was down 2.4% year on year. In between, the June 2026 quarter recorded 655 transfers worth RM3,537.22 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM5,348,326, against RM4,531,327 a year earlier. Industrial properties range from vacant sites to factory complexes. A transfer does not tell us whether a new production line opened."
+        ]
+      ]
+    },
+    {
+      "slug": "agricultural",
+      "title": "Selangor’s agricultural market lost 61 transfers",
+      "deck": "Selangor recorded 1,049 agricultural transfers in Q3 2026, down 5.5% year on year. Their combined value was RM358.58 million.",
+      "category": "Agricultural land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Agricultural transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        1110,
+        855,
+        1049
+      ],
+      "unit": "",
+      "second": [
+        446.21,
+        564.19,
+        358.58
+      ],
+      "source": "NAPIC · Selangor · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/4.%20Jadual%20Transaksi%20Harta%20Tanah%20Selangor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The decline in ringgit was much larger in percentage terms. For landowners, the missing comparison is the area of land sold in each quarter."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 1,110 deals carried RM446.21 million. The latest value was down 19.6% year on year. In between, the June 2026 quarter recorded 855 transfers worth RM564.19 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM341,828, against RM401,988 a year earlier. Land area is absent from this comparison. The average covers a whole transfer, regardless of the number of hectares."
+        ]
+      ]
+    },
+    {
+      "slug": "development-land",
+      "title": "More Selangor development land deals, far less money",
+      "deck": "Selangor recorded 689 development land transfers in Q3 2026, up 2.4% year on year. Their combined value was RM622.94 million.",
+      "category": "Development land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Development land transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        673,
+        614,
+        689
+      ],
+      "unit": "",
+      "second": [
+        1838.43,
+        752.18,
+        622.94
+      ],
+      "source": "NAPIC · Selangor · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/4.%20Jadual%20Transaksi%20Harta%20Tanah%20Selangor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Sixteen extra transactions accompanied a drop of roughly two thirds in value. Anyone expecting an immediate surge in new homes would first need to know the acreage and proposed uses of the parcels."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 673 deals carried RM1,838.43 million. The latest value was down 66.1% year on year. In between, the June 2026 quarter recorded 614 transfers worth RM752.18 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM904,119, against RM2,731,693 a year earlier. Land can change hands before planning decisions are made. A sale establishes neither the eventual density nor a construction date."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-stock",
+      "title": "Selangor passed two million households",
+      "deck": "DOSM estimated 2,073,199 households and 2,357,400 living quarters in Selangor in 2024. The difference was 284,201.",
+      "category": "Housing stock",
+      "period": "2020 census and 2024 estimate",
+      "metric": "Households and living quarters",
+      "labels": [
+        "2020 households",
+        "2024 households",
+        "2020 quarters",
+        "2024 quarters"
+      ],
+      "values": [
+        1836410,
+        2073199,
+        2101896,
+        2357400
+      ],
+      "unit": "",
+      "second": null,
+      "source": "OpenDOSM · Households and living quarters by state · Department of Statistics Malaysia (CC BY 4.0)",
+      "links": [
+        "https://open.dosm.gov.my/data-catalogue/hh_profile_state"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The state added more than 230,000 households between the two observations. For councils, the practical question is where demand for bins, school runs and local roads has grown fastest."
+        ],
+        [
+          "Behind the numbers",
+          "Between the adjusted 2020 census and the 2024 estimate, the household count grew by 236,789 (12.9%). The number of living quarters grew by 255,504 (12.2%)."
+        ],
+        [
+          "How to read the figures",
+          "Households count people living together as a domestic unit. Living quarters count accommodation, including empty dwellings. Subtracting one total from the other cannot give a vacancy rate, a construction total or the number of homes for rent."
+        ]
+      ]
+    }
+  ],
+  "johor": [
+    {
+      "slug": "house-prices",
+      "title": "Johor closes in on the half-million mark",
+      "deck": "Johor reached RM487,965 in the September quarter, up 3.3% from a year earlier.",
+      "category": "House prices",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Johor · All-house price, RM",
+      "labels": [
+        "Q3 2024",
+        "Q3 2025",
+        "Q3 2026"
+      ],
+      "values": [
+        446645,
+        472531,
+        487965
+      ],
+      "unit": "RM",
+      "second": null,
+      "source": "NAPIC · Malaysian House Price Index · Table II",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Indeks%20Harta%20Tanah/Laporan%20Jadual%20MHPI/Q3%202026/Jadual%20Penerbitan%20MHPI%20Q3%202026P.xlsx",
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/5.%20Jadual%20Transaksi%20Harta%20Tanah%20Johor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The gap to RM500,000 narrowed to RM12,035. The annual increase was smaller than the one recorded between the two earlier September quarters."
+        ],
+        [
+          "Behind the numbers",
+          "The national benchmark was RM507,809. That places Johor RM19,844 below it. Over two years, the local figure went from RM446,645 to RM487,965, a change of +9.3%."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC’s all-house series tracks a broad housing market. An individual terrace, flat or detached home may follow a different path. All figures here compare the same quarter and are rounded to the nearest ringgit."
+        ]
+      ]
+    },
+    {
+      "slug": "below-300k",
+      "title": "Johor logged 540 more deals at RM300,000 or below",
+      "deck": "4,074 of 10,691 residential transfers in Johor came in at RM300,000 or less. That puts the share at 38.1%.",
+      "category": "RM300k threshold",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transactions up to RM300,000",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        3534,
+        3515,
+        4074
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Johor · Transaction counts by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/5.%20Jadual%20Transaksi%20Harta%20Tanah%20Johor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Overall residential transfers increased by just 183, from 10,508 to 10,691. Since the lower band gained 540, the combined bands above RM300,000 lost 357 transactions."
+        ],
+        [
+          "Behind the numbers",
+          "The three lowest price bands together made up 33.6% of the residential market a year earlier. The latest count was up 15.3% year on year and up 15.9% from the previous quarter."
+        ],
+        [
+          "How to read the figures",
+          "Another 6,617 transfers were above RM300,000. The residential classification includes vacant plots. A transfer at this price does not establish that a completed house is available for sale today."
+        ]
+      ]
+    },
+    {
+      "slug": "million-ringgit",
+      "title": "Johor’s upper band approaches 1,000 deals",
+      "deck": "In Johor, 916 transactions accounted for 8.57% of the residential count and 27.02% of its value.",
+      "category": "Million-ringgit market",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers above RM1 million",
+      "labels": [
+        "Share of transactions",
+        "Share of value"
+      ],
+      "values": [
+        8.57,
+        27.02
+      ],
+      "unit": "%",
+      "second": null,
+      "source": "NAPIC · Johor · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/5.%20Jadual%20Transaksi%20Harta%20Tanah%20Johor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Almost RM1.46 billion moved through this segment. The number of households able to buy at this level is a separate question, since one purchaser can appear in several transactions."
+        ],
+        [
+          "Behind the numbers",
+          "The upper band carried RM1,457.96 million out of RM5,395.45 million across all 10,691 residential transfers. That puts its average transaction at roughly RM1,591,654."
+        ],
+        [
+          "How to read the figures",
+          "The cut starts at RM1,000,001. A transfer at exactly RM1 million sits in the lower group. The two bars use separate totals, so adding the percentages would double-count the same activity."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-types",
+      "title": "The terrace streets behind Johor’s property numbers",
+      "deck": "2–3 storey terrace led in Johor with 4,054 transfers. The margin over second place was 2,139.",
+      "category": "Housing mix",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by type · Top 5",
+      "labels": [
+        "2–3 storey terrace",
+        "1-storey terrace",
+        "Vacant plot",
+        "Low-cost house",
+        "Condo / apartment"
+      ],
+      "values": [
+        4054,
+        1915,
+        1236,
+        823,
+        585
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Johor · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/5.%20Jadual%20Transaksi%20Harta%20Tanah%20Johor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The two terrace groups together generated 5,969 transfers. When Johor’s skyline dominates the conversation, that is an easy part of the housing market to miss."
+        ],
+        [
+          "Behind the numbers",
+          "1-storey terrace recorded 1,915 transfers and Vacant plot recorded 1,236. The first two entries together account for 55.8% of the 10,691 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC separates low-cost houses and flats from its other categories. Its residential figures also include vacant plots. The five largest categories leave 2,078 transfers in the remaining groups."
+        ]
+      ]
+    },
+    {
+      "slug": "local-markets",
+      "title": "Johor Bahru took more than half the state’s residential deals",
+      "deck": "Johor Bahru led in Johor with 5,961 transfers. The margin over second place was 4,929.",
+      "category": "Local markets",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by area · Top 5",
+      "labels": [
+        "Johor Bahru",
+        "Kulai",
+        "Kluang",
+        "Kota Tinggi",
+        "Batu Pahat"
+      ],
+      "values": [
+        5961,
+        1032,
+        914,
+        776,
+        700
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Johor · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/5.%20Jadual%20Transaksi%20Harta%20Tanah%20Johor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Kulai finished second. Even together, all the districts outside Johor Bahru recorded fewer transfers than the leading district alone."
+        ],
+        [
+          "Behind the numbers",
+          "Kulai recorded 1,032 transfers and Kluang recorded 914. The first two entries together account for 65.4% of the 10,691 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "The chart uses the areas as grouped by NAPIC. The leader represents 55.8% of the total. Larger areas can record more transfers simply because they contain more properties. This ranking measures activity, not price growth."
+        ]
+      ]
+    },
+    {
+      "slug": "commercial",
+      "title": "Johor commercial transactions jumped by 545. Why did value fall?",
+      "deck": "Johor recorded 2,783 commercial transfers in Q3 2026, up 24.4% year on year. Their combined value was RM3,347.18 million.",
+      "category": "Commercial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Commercial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        2238,
+        2298,
+        2783
+      ],
+      "unit": "",
+      "second": [
+        4426.73,
+        3232.82,
+        3347.18
+      ],
+      "source": "NAPIC · Johor · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/5.%20Jadual%20Transaksi%20Harta%20Tanah%20Johor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The pattern is consistent with a shift towards smaller deals. Separating serviced apartments from shop and office sales would show which part of the market contributed most."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 2,238 deals carried RM4,426.73 million. The latest value was down 24.4% year on year. In between, the June 2026 quarter recorded 2,298 transfers worth RM3,232.82 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM1,202,722, against RM1,977,985 a year earlier. Commercial property includes offices, shops and serviced apartments. Their relative weights can shift the average independently of rents."
+        ]
+      ]
+    },
+    {
+      "slug": "industrial",
+      "title": "Johor’s industrial deal count barely moved. The money did",
+      "deck": "Johor recorded 437 industrial transfers in Q3 2026, up 1.2% year on year. Their combined value was RM1,557.78 million.",
+      "category": "Industrial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Industrial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        432,
+        313,
+        437
+      ],
+      "unit": "",
+      "second": [
+        2785.2,
+        1440.68,
+        1557.78
+      ],
+      "source": "NAPIC · Johor · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/5.%20Jadual%20Transaksi%20Harta%20Tanah%20Johor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Only five transactions separate the two September quarters. The much larger gap in ringgit shows how easily a count alone can hide a change in the mix of factories and land."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 432 deals carried RM2,785.20 million. The latest value was down 44.1% year on year. In between, the June 2026 quarter recorded 313 transfers worth RM1,440.68 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM3,564,722, against RM6,447,222 a year earlier. Industrial properties range from vacant sites to factory complexes. A transfer does not tell us whether a new production line opened."
+        ]
+      ]
+    },
+    {
+      "slug": "agricultural",
+      "title": "Fewer agricultural sales carried nearly RM1.5 billion in Johor",
+      "deck": "Johor recorded 2,234 agricultural transfers in Q3 2026, down 11.7% year on year. Their combined value was RM1,488.41 million.",
+      "category": "Agricultural land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Agricultural transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        2530,
+        2210,
+        2234
+      ],
+      "unit": "",
+      "second": [
+        1002.48,
+        756.13,
+        1488.41
+      ],
+      "source": "NAPIC · Johor · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/5.%20Jadual%20Transaksi%20Harta%20Tanah%20Johor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "A larger total on fewer transfers raises the average ticket. Without acreage, it would be premature to conclude that a hectare of agricultural land rose by the same amount."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 2,530 deals carried RM1,002.48 million. The latest value was up 48.5% year on year. In between, the June 2026 quarter recorded 2,210 transfers worth RM756.13 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM666,255, against RM396,237 a year earlier. Land area is absent from this comparison. The average covers a whole transfer, regardless of the number of hectares."
+        ]
+      ]
+    },
+    {
+      "slug": "development-land",
+      "title": "Johor’s development land crossed RM1.4 billion on fewer deals",
+      "deck": "Johor recorded 579 development land transfers in Q3 2026, down 14.3% year on year. Their combined value was RM1,462.43 million.",
+      "category": "Development land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Development land transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        676,
+        678,
+        579
+      ],
+      "unit": "",
+      "second": [
+        1291.57,
+        2097.52,
+        1462.43
+      ],
+      "source": "NAPIC · Johor · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/5.%20Jadual%20Transaksi%20Harta%20Tanah%20Johor%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "There were 97 fewer transfers than a year earlier. The next useful comparison for residents would pair those parcels with actual planning applications."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 676 deals carried RM1,291.57 million. The latest value was up 13.2% year on year. In between, the June 2026 quarter recorded 678 transfers worth RM2,097.52 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM2,525,780, against RM1,910,605 a year earlier. Land can change hands before planning decisions are made. A sale establishes neither the eventual density nor a construction date."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-stock",
+      "title": "Johor added more living quarters than households",
+      "deck": "DOSM estimated 1,130,600 households and 1,405,200 living quarters in Johor in 2024. The difference was 274,600.",
+      "category": "Housing stock",
+      "period": "2020 census and 2024 estimate",
+      "metric": "Households and living quarters",
+      "labels": [
+        "2020 households",
+        "2024 households",
+        "2020 quarters",
+        "2024 quarters"
+      ],
+      "values": [
+        1017727,
+        1130600,
+        1244935,
+        1405200
+      ],
+      "unit": "",
+      "second": null,
+      "source": "OpenDOSM · Households and living quarters by state · Department of Statistics Malaysia (CC BY 4.0)",
+      "links": [
+        "https://open.dosm.gov.my/data-catalogue/hh_profile_state"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Living quarters increased by about 160,000 over four years. A family searching near a particular school still needs a match on location, tenure and price."
+        ],
+        [
+          "Behind the numbers",
+          "Between the adjusted 2020 census and the 2024 estimate, the household count grew by 112,873 (11.1%). The number of living quarters grew by 160,265 (12.9%)."
+        ],
+        [
+          "How to read the figures",
+          "Households count people living together as a domestic unit. Living quarters count accommodation, including empty dwellings. Subtracting one total from the other cannot give a vacancy rate, a construction total or the number of homes for rent."
+        ]
+      ]
+    }
+  ],
+  "penang": [
+    {
+      "slug": "house-prices",
+      "title": "Penang edges past the national house price by RM4,122",
+      "deck": "Penang reached RM511,931 in the September quarter, up 1.8% from a year earlier.",
+      "category": "House prices",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Penang · All-house price, RM",
+      "labels": [
+        "Q3 2024",
+        "Q3 2025",
+        "Q3 2026"
+      ],
+      "values": [
+        488669,
+        502875,
+        511931
+      ],
+      "unit": "RM",
+      "second": null,
+      "source": "NAPIC · Malaysian House Price Index · Table II",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Indeks%20Harta%20Tanah/Laporan%20Jadual%20MHPI/Q3%202026/Jadual%20Penerbitan%20MHPI%20Q3%202026P.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The national figure and Penang’s are unusually close. That narrow gap says little about the much shorter journey from George Town to a mainland neighbourhood with a different housing mix."
+        ],
+        [
+          "Behind the numbers",
+          "The national benchmark was RM507,809. That places Penang RM4,122 above it. Over two years, the local figure went from RM488,669 to RM511,931, a change of +4.8%."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC’s all-house series tracks a broad housing market. An individual terrace, flat or detached home may follow a different path. All figures here compare the same quarter and are rounded to the nearest ringgit."
+        ]
+      ]
+    },
+    {
+      "slug": "below-300k",
+      "title": "Fewer Penang deals fit a RM300,000 ceiling",
+      "deck": "1,742 of 4,071 residential transfers in Penang came in at RM300,000 or less. That puts the share at 42.8%.",
+      "category": "RM300k threshold",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transactions up to RM300,000",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        2097,
+        1640,
+        1742
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Penang · Transaction counts by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/6.%20Jadual%20Transaksi%20Harta%20Tanah%20Pulau%20Pinang%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The lower band lost 355 transactions year on year. A buyer might see fewer listings within budget, but these figures only capture properties that changed hands."
+        ],
+        [
+          "Behind the numbers",
+          "The three lowest price bands together made up 45.4% of the residential market a year earlier. The latest count was down 16.9% year on year and up 6.2% from the previous quarter."
+        ],
+        [
+          "How to read the figures",
+          "Another 2,329 transfers were above RM300,000. The residential classification includes vacant plots. A transfer at this price does not establish that a completed house is available for sale today."
+        ]
+      ]
+    },
+    {
+      "slug": "million-ringgit",
+      "title": "Penang’s RM1 million club shrank to 249 transactions",
+      "deck": "In Penang, 249 transactions accounted for 6.12% of the residential count and 26.14% of its value.",
+      "category": "Million-ringgit market",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers above RM1 million",
+      "labels": [
+        "Share of transactions",
+        "Share of value"
+      ],
+      "values": [
+        6.12,
+        26.14
+      ],
+      "unit": "%",
+      "second": null,
+      "source": "NAPIC · Penang · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/6.%20Jadual%20Transaksi%20Harta%20Tanah%20Pulau%20Pinang%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "A year earlier the same band recorded 337 sales. The change in that small group helps explain why the overall money figure deserves a closer look."
+        ],
+        [
+          "Behind the numbers",
+          "The upper band carried RM480.40 million out of RM1,838.04 million across all 4,071 residential transfers. That puts its average transaction at roughly RM1,929,304."
+        ],
+        [
+          "How to read the figures",
+          "The cut starts at RM1,000,001. A transfer at exactly RM1 million sits in the lower group. The two bars use separate totals, so adding the percentages would double-count the same activity."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-types",
+      "title": "Just 32 transactions separated Penang’s top three housing categories",
+      "deck": "2–3 storey terrace led in Penang with 707 transfers. The margin over second place was 24.",
+      "category": "Housing mix",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by type · Top 5",
+      "labels": [
+        "2–3 storey terrace",
+        "Low-cost flat",
+        "Condo / apartment",
+        "1-storey terrace",
+        "Flat"
+      ],
+      "values": [
+        707,
+        683,
+        675,
+        637,
+        611
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Penang · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/6.%20Jadual%20Transaksi%20Harta%20Tanah%20Pulau%20Pinang%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Low-cost flats came between multi-storey terraces and condos. That close finish challenges any account of the market centred on just one kind of housing."
+        ],
+        [
+          "Behind the numbers",
+          "Low-cost flat recorded 683 transfers and Condo / apartment recorded 675. The first two entries together account for 34.1% of the 4,071 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC separates low-cost houses and flats from its other categories. Its residential figures also include vacant plots. The five largest categories leave 758 transfers in the remaining groups."
+        ]
+      ]
+    },
+    {
+      "slug": "local-markets",
+      "title": "Which side of the Strait recorded more residential transfers?",
+      "deck": "Timur Laut led in Penang with 1,310 transfers. The margin over second place was 442.",
+      "category": "Local markets",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by area · Top 5",
+      "labels": [
+        "Timur Laut",
+        "Seberang Perai Utara",
+        "Seberang Perai Tengah",
+        "Barat Daya",
+        "Seberang Perai Selatan"
+      ],
+      "values": [
+        1310,
+        868,
+        849,
+        524,
+        520
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Penang · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/6.%20Jadual%20Transaksi%20Harta%20Tanah%20Pulau%20Pinang%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Timur Laut led individually. Add Barat Daya and the island total reaches 1,834. The three mainland districts together reached 2,237, reversing the impression from first place alone."
+        ],
+        [
+          "Behind the numbers",
+          "Seberang Perai Utara recorded 868 transfers and Seberang Perai Tengah recorded 849. The first two entries together account for 53.5% of the 4,071 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "The chart uses the areas as grouped by NAPIC. The leader represents 32.2% of the total. Larger areas can record more transfers simply because they contain more properties. This ranking measures activity, not price growth."
+        ]
+      ]
+    },
+    {
+      "slug": "commercial",
+      "title": "Penang commercial activity slipped to 520 transfers",
+      "deck": "Penang recorded 520 commercial transfers in Q3 2026, down 13.0% year on year. Their combined value was RM453.68 million.",
+      "category": "Commercial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Commercial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        598,
+        565,
+        520
+      ],
+      "unit": "",
+      "second": [
+        481.01,
+        581.03,
+        453.68
+      ],
+      "source": "NAPIC · Penang · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/6.%20Jadual%20Transaksi%20Harta%20Tanah%20Pulau%20Pinang%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The fall in value was gentler than the fall in count. An owner looking at a particular shophouse would still need comparable sales on the same street."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 598 deals carried RM481.01 million. The latest value was down 5.7% year on year. In between, the June 2026 quarter recorded 565 transfers worth RM581.03 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM872,461, against RM804,368 a year earlier. Commercial property includes offices, shops and serviced apartments. Their relative weights can shift the average independently of rents."
+        ]
+      ]
+    },
+    {
+      "slug": "industrial",
+      "title": "Penang industrial property drew more money than commercial property",
+      "deck": "Penang recorded 157 industrial transfers in Q3 2026, up 38.9% year on year. Their combined value was RM818.47 million.",
+      "category": "Industrial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Industrial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        113,
+        160,
+        157
+      ],
+      "unit": "",
+      "second": [
+        444.42,
+        601.78,
+        818.47
+      ],
+      "source": "NAPIC · Penang · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/6.%20Jadual%20Transaksi%20Harta%20Tanah%20Pulau%20Pinang%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Industrial transactions carried RM818.5 million against RM453.7 million for commercial property. It took far fewer industrial deals to reach that sum."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 113 deals carried RM444.42 million. The latest value was up 84.2% year on year. In between, the June 2026 quarter recorded 160 transfers worth RM601.78 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM5,213,213, against RM3,932,943 a year earlier. Industrial properties range from vacant sites to factory complexes. A transfer does not tell us whether a new production line opened."
+        ]
+      ]
+    },
+    {
+      "slug": "agricultural",
+      "title": "Agricultural deals in Penang outnumbered commercial transfers",
+      "deck": "Penang recorded 552 agricultural transfers in Q3 2026, up 10.2% year on year. Their combined value was RM244.65 million.",
+      "category": "Agricultural land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Agricultural transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        501,
+        502,
+        552
+      ],
+      "unit": "",
+      "second": [
+        196.71,
+        180.3,
+        244.65
+      ],
+      "source": "NAPIC · Penang · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/6.%20Jadual%20Transaksi%20Harta%20Tanah%20Pulau%20Pinang%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The difference was 32 transactions. George Town’s shopfronts may be more visible to visitors, but land classified as agricultural also changes hands frequently across the state."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 501 deals carried RM196.71 million. The latest value was up 24.4% year on year. In between, the June 2026 quarter recorded 502 transfers worth RM180.30 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM443,200, against RM392,635 a year earlier. Land area is absent from this comparison. The average covers a whole transfer, regardless of the number of hectares."
+        ]
+      ]
+    },
+    {
+      "slug": "development-land",
+      "title": "Penang development land still drew RM650 million",
+      "deck": "Penang recorded 304 development land transfers in Q3 2026, down 21.2% year on year. Their combined value was RM650.32 million.",
+      "category": "Development land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Development land transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        386,
+        360,
+        304
+      ],
+      "unit": "",
+      "second": [
+        840.44,
+        550.47,
+        650.32
+      ],
+      "source": "NAPIC · Penang · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/6.%20Jadual%20Transaksi%20Harta%20Tanah%20Pulau%20Pinang%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Eighty-two fewer transfers were recorded than in the same quarter last year. The numbers leave open whether the land is destined for housing or another use."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 386 deals carried RM840.44 million. The latest value was down 22.6% year on year. In between, the June 2026 quarter recorded 360 transfers worth RM550.47 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM2,139,213, against RM2,177,316 a year earlier. Land can change hands before planning decisions are made. A sale establishes neither the eventual density nor a construction date."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-stock",
+      "title": "Penang added close to 50,000 households in four years",
+      "deck": "DOSM estimated 545,100 households and 641,900 living quarters in Penang in 2024. The difference was 96,800.",
+      "category": "Housing stock",
+      "period": "2020 census and 2024 estimate",
+      "metric": "Households and living quarters",
+      "labels": [
+        "2020 households",
+        "2024 households",
+        "2020 quarters",
+        "2024 quarters"
+      ],
+      "values": [
+        495347,
+        545100,
+        587008,
+        641900
+      ],
+      "unit": "",
+      "second": null,
+      "source": "OpenDOSM · Households and living quarters by state · Department of Statistics Malaysia (CC BY 4.0)",
+      "links": [
+        "https://open.dosm.gov.my/data-catalogue/hh_profile_state"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "An island-wide headline would miss the mainland contribution. The state total includes both, so the location of new households matters as much as their number for transport planning."
+        ],
+        [
+          "Behind the numbers",
+          "Between the adjusted 2020 census and the 2024 estimate, the household count grew by 49,753 (10.0%). The number of living quarters grew by 54,892 (9.4%)."
+        ],
+        [
+          "How to read the figures",
+          "Households count people living together as a domestic unit. Living quarters count accommodation, including empty dwellings. Subtracting one total from the other cannot give a vacancy rate, a construction total or the number of homes for rent."
+        ]
+      ]
+    }
+  ],
+  "kedah-perlis": [
+    {
+      "slug": "house-prices",
+      "title": "Perlis moved closer to RM270,000",
+      "deck": "Perlis reached RM268,990 in the September quarter, up 5.1% from a year earlier.",
+      "category": "House prices",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Perlis · All-house price, RM",
+      "labels": [
+        "Q3 2024",
+        "Q3 2025",
+        "Q3 2026"
+      ],
+      "values": [
+        244053,
+        255953,
+        268990
+      ],
+      "unit": "RM",
+      "second": null,
+      "source": "NAPIC · Malaysian House Price Index · Table II",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Indeks%20Harta%20Tanah/Laporan%20Jadual%20MHPI/Q3%202026/Jadual%20Penerbitan%20MHPI%20Q3%202026P.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Perlis rose 5.1% year on year, compared with 2.5% in Kedah. Yet the Kedah benchmark was RM337,430, a gap of RM68,440. Starting from a lower base makes that combination possible."
+        ],
+        [
+          "Behind the numbers",
+          "The national benchmark was RM507,809. That places Perlis RM238,819 below it. Over two years, the local figure went from RM244,053 to RM268,990, a change of +10.2%."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC’s all-house series tracks a broad housing market. An individual terrace, flat or detached home may follow a different path. All figures here compare the same quarter and are rounded to the nearest ringgit."
+        ]
+      ]
+    },
+    {
+      "slug": "below-300k",
+      "title": "Six in ten Kedah residential deals stayed within RM300,000",
+      "deck": "2,422 of 4,034 residential transfers in Kedah came in at RM300,000 or less. That puts the share at 60.0%.",
+      "category": "RM300k threshold",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transactions up to RM300,000",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        2145,
+        2287,
+        2422
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Kedah · Transaction counts by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/10.Jadual%20Transaksi%20Harta%20Tanah%20Kedah%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "This segment accounted for 277 of the state’s 392 extra residential transactions year on year. It was a substantial contributor to the increase."
+        ],
+        [
+          "Behind the numbers",
+          "The three lowest price bands together made up 58.9% of the residential market a year earlier. The latest count was up 12.9% year on year and up 5.9% from the previous quarter."
+        ],
+        [
+          "How to read the figures",
+          "Another 1,612 transfers were above RM300,000. The residential classification includes vacant plots. A transfer at this price does not establish that a completed house is available for sale today."
+        ]
+      ]
+    },
+    {
+      "slug": "million-ringgit",
+      "title": "Just 15 Kedah residential transfers crossed RM1 million",
+      "deck": "In Kedah, 15 transactions accounted for 0.37% of the residential count and 2.08% of its value.",
+      "category": "Million-ringgit market",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers above RM1 million",
+      "labels": [
+        "Share of transactions",
+        "Share of value"
+      ],
+      "values": [
+        0.37,
+        2.08
+      ],
+      "unit": "%",
+      "second": null,
+      "source": "NAPIC · Kedah · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/10.Jadual%20Transaksi%20Harta%20Tanah%20Kedah%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The segment was small enough for a handful of transactions to alter its annual growth rate considerably. The actual count gives readers a firmer sense of scale."
+        ],
+        [
+          "Behind the numbers",
+          "The upper band carried RM24.93 million out of RM1,198.99 million across all 4,034 residential transfers. That puts its average transaction at roughly RM1,662,185."
+        ],
+        [
+          "How to read the figures",
+          "The cut starts at RM1,000,001. A transfer at exactly RM1 million sits in the lower group. The two bars use separate totals, so adding the percentages would double-count the same activity."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-types",
+      "title": "Single-storey terraces take first place in Kedah",
+      "deck": "1-storey terrace led in Kedah with 1,177 transfers. The margin over second place was 391.",
+      "category": "Housing mix",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by type · Top 5",
+      "labels": [
+        "1-storey terrace",
+        "2–3 storey terrace",
+        "Low-cost house",
+        "1-storey semi-D",
+        "Vacant plot"
+      ],
+      "values": [
+        1177,
+        786,
+        768,
+        534,
+        378
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Kedah · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/10.Jadual%20Transaksi%20Harta%20Tanah%20Kedah%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Low-cost houses finished only 18 transactions behind multi-storey terraces. These separate categories show how much of the market can be missed by concentrating on larger family homes."
+        ],
+        [
+          "Behind the numbers",
+          "2–3 storey terrace recorded 786 transfers and Low-cost house recorded 768. The first two entries together account for 48.7% of the 4,034 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC separates low-cost houses and flats from its other categories. Its residential figures also include vacant plots. The five largest categories leave 391 transfers in the remaining groups."
+        ]
+      ]
+    },
+    {
+      "slug": "local-markets",
+      "title": "Kuala Muda and Kulim together account for most Kedah transfers",
+      "deck": "Kuala Muda led in Kedah with 1,552 transfers. The margin over second place was 530.",
+      "category": "Local markets",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by area · Top 5",
+      "labels": [
+        "Kuala Muda",
+        "Kulim",
+        "Kota Setar",
+        "Kubang Pasu",
+        "Baling"
+      ],
+      "values": [
+        1552,
+        1022,
+        679,
+        382,
+        73
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Kedah · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/10.Jadual%20Transaksi%20Harta%20Tanah%20Kedah%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The two districts recorded 2,574 residential deals between them. A story about Langkawi alone would miss where most of the recorded transactions occurred."
+        ],
+        [
+          "Behind the numbers",
+          "Kulim recorded 1,022 transfers and Kota Setar recorded 679. The first two entries together account for 63.8% of the 4,034 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "The chart uses the areas as grouped by NAPIC. The leader represents 38.5% of the total. Larger areas can record more transfers simply because they contain more properties. This ranking measures activity, not price growth."
+        ]
+      ]
+    },
+    {
+      "slug": "commercial",
+      "title": "Kedah commercial activity grows faster in ringgit than in deals",
+      "deck": "Kedah recorded 418 commercial transfers in Q3 2026, up 24.8% year on year. Their combined value was RM283.05 million.",
+      "category": "Commercial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Commercial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        335,
+        283,
+        418
+      ],
+      "unit": "",
+      "second": [
+        171.6,
+        176.96,
+        283.05
+      ],
+      "source": "NAPIC · Kedah · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/10.Jadual%20Transaksi%20Harta%20Tanah%20Kedah%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The extra 83 transfers came alongside a much larger proportional rise in money changing hands. Shop sizes and the share of larger premises could help explain the difference."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 335 deals carried RM171.60 million. The latest value was up 64.9% year on year. In between, the June 2026 quarter recorded 283 transfers worth RM176.96 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM677,150, against RM512,245 a year earlier. Commercial property includes offices, shops and serviced apartments. Their relative weights can shift the average independently of rents."
+        ]
+      ]
+    },
+    {
+      "slug": "industrial",
+      "title": "Kedah recorded 23 more industrial transfers",
+      "deck": "Kedah recorded 82 industrial transfers in Q3 2026, up 39.0% year on year. Their combined value was RM144.50 million.",
+      "category": "Industrial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Industrial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        59,
+        78,
+        82
+      ],
+      "unit": "",
+      "second": [
+        104.01,
+        167.24,
+        144.5
+      ],
+      "source": "NAPIC · Kedah · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/10.Jadual%20Transaksi%20Harta%20Tanah%20Kedah%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The increase looks substantial against last year’s base of 59. The table covers the whole state, so attributing it all to Kulim would need district evidence."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 59 deals carried RM104.01 million. The latest value was up 38.9% year on year. In between, the June 2026 quarter recorded 78 transfers worth RM167.24 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM1,762,241, against RM1,762,916 a year earlier. Industrial properties range from vacant sites to factory complexes. A transfer does not tell us whether a new production line opened."
+        ]
+      ]
+    },
+    {
+      "slug": "agricultural",
+      "title": "In Perlis, agricultural transfers more than doubled the residential count",
+      "deck": "Perlis recorded 433 agricultural transfers in Q3 2026, up 12.2% year on year. Their combined value was RM41.31 million.",
+      "category": "Agricultural land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Agricultural transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        386,
+        437,
+        433
+      ],
+      "unit": "",
+      "second": [
+        36.67,
+        36.09,
+        41.31
+      ],
+      "source": "NAPIC · Perlis · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/14.%20Jadual%20Transaksi%20Harta%20Tanah%20Perlis%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The comparison is 433 agricultural transfers against 212 residential ones. A property page covering only houses would leave out the most active of those two markets."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 386 deals carried RM36.67 million. The latest value was up 12.6% year on year. In between, the June 2026 quarter recorded 437 transfers worth RM36.09 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM95,398, against RM95,009 a year earlier. Land area is absent from this comparison. The average covers a whole transfer, regardless of the number of hectares."
+        ]
+      ]
+    },
+    {
+      "slug": "development-land",
+      "title": "Kedah development land added three transactions and lost over a quarter of its value",
+      "deck": "Kedah recorded 1,099 development land transfers in Q3 2026, up 0.3% year on year. Their combined value was RM251.06 million.",
+      "category": "Development land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Development land transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        1096,
+        977,
+        1099
+      ],
+      "unit": "",
+      "second": [
+        350.64,
+        275.06,
+        251.06
+      ],
+      "source": "NAPIC · Kedah · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/10.Jadual%20Transaksi%20Harta%20Tanah%20Kedah%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "With more than a thousand deals in each September quarter, the count was remarkably stable. Their combined price tells a different story about the parcels exchanged."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 1,096 deals carried RM350.64 million. The latest value was down 28.4% year on year. In between, the June 2026 quarter recorded 977 transfers worth RM275.06 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM228,442, against RM319,929 a year earlier. Land can change hands before planning decisions are made. A sale establishes neither the eventual density nor a construction date."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-stock",
+      "title": "Perlis counted more households than living quarters",
+      "deck": "DOSM estimated 94,900 households and 78,600 living quarters in Perlis in 2024. The difference was 16,300.",
+      "category": "Housing stock",
+      "period": "2020 census and 2024 estimate",
+      "metric": "Households and living quarters",
+      "labels": [
+        "2020 households",
+        "2024 households",
+        "2020 quarters",
+        "2024 quarters"
+      ],
+      "values": [
+        80850,
+        94900,
+        73104,
+        78600
+      ],
+      "unit": "",
+      "second": null,
+      "source": "OpenDOSM · Households and living quarters by state · Department of Statistics Malaysia (CC BY 4.0)",
+      "links": [
+        "https://open.dosm.gov.my/data-catalogue/hh_profile_state"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "That result can look impossible until the two units are separated. More than one household can share a dwelling, and the totals cannot identify which families do."
+        ],
+        [
+          "Behind the numbers",
+          "Between the adjusted 2020 census and the 2024 estimate, the household count grew by 14,050 (17.4%). The number of living quarters grew by 5,496 (7.5%)."
+        ],
+        [
+          "How to read the figures",
+          "Households count people living together as a domestic unit. Living quarters count accommodation, including empty dwellings. Subtracting one total from the other cannot give a vacancy rate, a construction total or the number of homes for rent."
+        ]
+      ]
+    }
+  ],
+  "perak": [
+    {
+      "slug": "house-prices",
+      "title": "Perak’s benchmark gives back part of its earlier gain",
+      "deck": "Perak reached RM286,735 in the September quarter, down 0.8% from a year earlier.",
+      "category": "House prices",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Perak · All-house price, RM",
+      "labels": [
+        "Q3 2024",
+        "Q3 2025",
+        "Q3 2026"
+      ],
+      "values": [
+        283863,
+        289167,
+        286735
+      ],
+      "unit": "RM",
+      "second": null,
+      "source": "NAPIC · Malaysian House Price Index · Table II",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Indeks%20Harta%20Tanah/Laporan%20Jadual%20MHPI/Q3%202026/Jadual%20Penerbitan%20MHPI%20Q3%202026P.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The figure fell from Q3 2025 but remained above its Q3 2024 level. A one-year and a two-year comparison give different answers to the same question about direction."
+        ],
+        [
+          "Behind the numbers",
+          "The national benchmark was RM507,809. That places Perak RM221,074 below it. Over two years, the local figure went from RM283,863 to RM286,735, a change of +1.0%."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC’s all-house series tracks a broad housing market. An individual terrace, flat or detached home may follow a different path. All figures here compare the same quarter and are rounded to the nearest ringgit."
+        ]
+      ]
+    },
+    {
+      "slug": "below-300k",
+      "title": "Perak’s RM300,000 bracket still accounts for two thirds of deals",
+      "deck": "4,650 of 6,924 residential transfers in Perak came in at RM300,000 or less. That puts the share at 67.2%.",
+      "category": "RM300k threshold",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transactions up to RM300,000",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        4957,
+        4504,
+        4650
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Perak · Transaction counts by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/7.%20Jadual%20Transaksi%20Harta%20Tanah%20Perak%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The lower band lost 307 transfers while total residential activity fell by just 33. The combined count above the line rose enough to offset most of that decline."
+        ],
+        [
+          "Behind the numbers",
+          "The three lowest price bands together made up 71.3% of the residential market a year earlier. The latest count was down 6.2% year on year and up 3.2% from the previous quarter."
+        ],
+        [
+          "How to read the figures",
+          "Another 2,274 transfers were above RM300,000. The residential classification includes vacant plots. A transfer at this price does not establish that a completed house is available for sale today."
+        ]
+      ]
+    },
+    {
+      "slug": "million-ringgit",
+      "title": "Perak’s 63 seven-figure residential transfers",
+      "deck": "In Perak, 63 transactions accounted for 0.91% of the residential count and 5.98% of its value.",
+      "category": "Million-ringgit market",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers above RM1 million",
+      "labels": [
+        "Share of transactions",
+        "Share of value"
+      ],
+      "values": [
+        0.91,
+        5.98
+      ],
+      "unit": "%",
+      "second": null,
+      "source": "NAPIC · Perak · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/7.%20Jadual%20Transaksi%20Harta%20Tanah%20Perak%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "This group contributed over RM110 million. A single unusually large purchase can affect its value without moving the count by more than one."
+        ],
+        [
+          "Behind the numbers",
+          "The upper band carried RM113.68 million out of RM1,902.03 million across all 6,924 residential transfers. That puts its average transaction at roughly RM1,804,367."
+        ],
+        [
+          "How to read the figures",
+          "The cut starts at RM1,000,001. A transfer at exactly RM1 million sits in the lower group. The two bars use separate totals, so adding the percentages would double-count the same activity."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-types",
+      "title": "Single-storey terraces outpace taller ones in Perak",
+      "deck": "1-storey terrace led in Perak with 2,274 transfers. The margin over second place was 1,068.",
+      "category": "Housing mix",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by type · Top 5",
+      "labels": [
+        "1-storey terrace",
+        "2–3 storey terrace",
+        "Vacant plot",
+        "Detached",
+        "Low-cost house"
+      ],
+      "values": [
+        2274,
+        1206,
+        1179,
+        808,
+        481
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Perak · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/7.%20Jadual%20Transaksi%20Harta%20Tanah%20Perak%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Vacant residential plots finished just 27 transactions behind multi-storey terraces. That makes land a significant part of what appears in the residential column."
+        ],
+        [
+          "Behind the numbers",
+          "2–3 storey terrace recorded 1,206 transfers and Vacant plot recorded 1,179. The first two entries together account for 50.3% of the 6,924 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC separates low-cost houses and flats from its other categories. Its residential figures also include vacant plots. The five largest categories leave 976 transfers in the remaining groups."
+        ]
+      ]
+    },
+    {
+      "slug": "local-markets",
+      "title": "Kinta led Perak, with Manjung a distant second",
+      "deck": "Kinta led in Perak with 3,095 transfers. The margin over second place was 2,140.",
+      "category": "Local markets",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by area · Top 5",
+      "labels": [
+        "Kinta",
+        "Manjung",
+        "Larut Matang",
+        "Kampar",
+        "Batang Padang"
+      ],
+      "values": [
+        3095,
+        955,
+        710,
+        388,
+        309
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Perak · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/7.%20Jadual%20Transaksi%20Harta%20Tanah%20Perak%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Kinta alone handled more than three times Manjung’s volume. Even so, most Perak transfers took place beyond the leading district."
+        ],
+        [
+          "Behind the numbers",
+          "Manjung recorded 955 transfers and Larut Matang recorded 710. The first two entries together account for 58.5% of the 6,924 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "The chart uses the areas as grouped by NAPIC. The leader represents 44.7% of the total. Larger areas can record more transfers simply because they contain more properties. This ranking measures activity, not price growth."
+        ]
+      ]
+    },
+    {
+      "slug": "commercial",
+      "title": "Perak commercial deals crossed the thousand mark",
+      "deck": "Perak recorded 1,028 commercial transfers in Q3 2026, up 45.2% year on year. Their combined value was RM546.72 million.",
+      "category": "Commercial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Commercial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        708,
+        745,
+        1028
+      ],
+      "unit": "",
+      "second": [
+        500.07,
+        399.46,
+        546.72
+      ],
+      "source": "NAPIC · Perak · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/7.%20Jadual%20Transaksi%20Harta%20Tanah%20Perak%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The increase of 320 transactions was striking against a rise of roughly 9% in total value. The average amount per deal consequently fell."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 708 deals carried RM500.07 million. The latest value was up 9.3% year on year. In between, the June 2026 quarter recorded 745 transfers worth RM399.46 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM531,831, against RM706,314 a year earlier. Commercial property includes offices, shops and serviced apartments. Their relative weights can shift the average independently of rents."
+        ]
+      ]
+    },
+    {
+      "slug": "industrial",
+      "title": "Perak’s industrial market added 36 transactions",
+      "deck": "Perak recorded 214 industrial transfers in Q3 2026, up 20.2% year on year. Their combined value was RM225.11 million.",
+      "category": "Industrial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Industrial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        178,
+        148,
+        214
+      ],
+      "unit": "",
+      "second": [
+        207.78,
+        350.17,
+        225.11
+      ],
+      "source": "NAPIC · Perak · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/7.%20Jadual%20Transaksi%20Harta%20Tanah%20Perak%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The value of industrial property changing hands rose more slowly than the deal count. A larger number of smaller transfers can produce that pattern."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 178 deals carried RM207.78 million. The latest value was up 8.3% year on year. In between, the June 2026 quarter recorded 148 transfers worth RM350.17 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM1,051,936, against RM1,167,301 a year earlier. Industrial properties range from vacant sites to factory complexes. A transfer does not tell us whether a new production line opened."
+        ]
+      ]
+    },
+    {
+      "slug": "agricultural",
+      "title": "Perak agricultural property beat commercial property on value",
+      "deck": "Perak recorded 3,665 agricultural transfers in Q3 2026, up 14.5% year on year. Their combined value was RM573.70 million.",
+      "category": "Agricultural land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Agricultural transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        3201,
+        3122,
+        3665
+      ],
+      "unit": "",
+      "second": [
+        528.37,
+        535.84,
+        573.7
+      ],
+      "source": "NAPIC · Perak · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/7.%20Jadual%20Transaksi%20Harta%20Tanah%20Perak%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Agricultural property attracted roughly RM27 million more than the commercial sector. It took more than three times as many agricultural transfers to do so."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 3,201 deals carried RM528.37 million. The latest value was up 8.6% year on year. In between, the June 2026 quarter recorded 3,122 transfers worth RM535.84 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM156,535, against RM165,065 a year earlier. Land area is absent from this comparison. The average covers a whole transfer, regardless of the number of hectares."
+        ]
+      ]
+    },
+    {
+      "slug": "development-land",
+      "title": "Perak’s development land market grew from a small base",
+      "deck": "Perak recorded 208 development land transfers in Q3 2026, up 34.2% year on year. Their combined value was RM105.69 million.",
+      "category": "Development land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Development land transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        155,
+        162,
+        208
+      ],
+      "unit": "",
+      "second": [
+        75.62,
+        98.11,
+        105.69
+      ],
+      "source": "NAPIC · Perak · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/7.%20Jadual%20Transaksi%20Harta%20Tanah%20Perak%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The increase of 53 transfers put the count close to industrial property’s 214. Similar activity levels still involved very different sums of money."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 155 deals carried RM75.62 million. The latest value was up 39.8% year on year. In between, the June 2026 quarter recorded 162 transfers worth RM98.11 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM508,108, against RM487,848 a year earlier. Land can change hands before planning decisions are made. A sale establishes neither the eventual density nor a construction date."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-stock",
+      "title": "Perak’s housing stock grew by nearly 65,000 quarters",
+      "deck": "DOSM estimated 718,500 households and 873,100 living quarters in Perak in 2024. The difference was 154,600.",
+      "category": "Housing stock",
+      "period": "2020 census and 2024 estimate",
+      "metric": "Households and living quarters",
+      "labels": [
+        "2020 households",
+        "2024 households",
+        "2020 quarters",
+        "2024 quarters"
+      ],
+      "values": [
+        672855,
+        718500,
+        808323,
+        873100
+      ],
+      "unit": "",
+      "second": null,
+      "source": "OpenDOSM · Households and living quarters by state · Department of Statistics Malaysia (CC BY 4.0)",
+      "links": [
+        "https://open.dosm.gov.my/data-catalogue/hh_profile_state"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "A separate count shows about 46,000 additional households. Their different rates of growth raise a local question about where the extra dwellings are located relative to jobs and services."
+        ],
+        [
+          "Behind the numbers",
+          "Between the adjusted 2020 census and the 2024 estimate, the household count grew by 45,645 (6.8%). The number of living quarters grew by 64,777 (8.0%)."
+        ],
+        [
+          "How to read the figures",
+          "Households count people living together as a domestic unit. Living quarters count accommodation, including empty dwellings. Subtracting one total from the other cannot give a vacancy rate, a construction total or the number of homes for rent."
+        ]
+      ]
+    }
+  ],
+  "negeri-sembilan-melaka": [
+    {
+      "slug": "house-prices",
+      "title": "Melaka’s house price rose while transaction volume fell",
+      "deck": "Melaka reached RM262,916 in the September quarter, up 3.7% from a year earlier.",
+      "category": "House prices",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Melaka · All-house price, RM",
+      "labels": [
+        "Q3 2024",
+        "Q3 2025",
+        "Q3 2026"
+      ],
+      "values": [
+        241163,
+        253655,
+        262916
+      ],
+      "unit": "RM",
+      "second": null,
+      "source": "NAPIC · Malaysian House Price Index · Table II",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Indeks%20Harta%20Tanah/Laporan%20Jadual%20MHPI/Q3%202026/Jadual%20Penerbitan%20MHPI%20Q3%202026P.xlsx",
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/9.%20Jadual%20Transaksi%20Harta%20Tanah%20Melaka%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Residential transfers fell from 4,252 to 3,021. The rise in the house price series alongside that decline shows why prices and market activity deserve separate headlines."
+        ],
+        [
+          "Behind the numbers",
+          "The national benchmark was RM507,809. That places Melaka RM244,893 below it. Over two years, the local figure went from RM241,163 to RM262,916, a change of +9.0%."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC’s all-house series tracks a broad housing market. An individual terrace, flat or detached home may follow a different path. All figures here compare the same quarter and are rounded to the nearest ringgit."
+        ]
+      ]
+    },
+    {
+      "slug": "below-300k",
+      "title": "Melaka posted the same lower-band count twice in a row",
+      "deck": "1,671 of 3,021 residential transfers in Melaka came in at RM300,000 or less. That puts the share at 55.3%.",
+      "category": "RM300k threshold",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transactions up to RM300,000",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        2555,
+        1671,
+        1671
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Melaka · Transaction counts by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/9.%20Jadual%20Transaksi%20Harta%20Tanah%20Melaka%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The June and September quarters each recorded 1,671 transfers up to RM300,000. The more striking comparison is with the 2,555 recorded a year earlier."
+        ],
+        [
+          "Behind the numbers",
+          "The three lowest price bands together made up 60.1% of the residential market a year earlier. The latest count was down 34.6% year on year and virtually unchanged from the previous quarter."
+        ],
+        [
+          "How to read the figures",
+          "Another 1,350 transfers were above RM300,000. The residential classification includes vacant plots. A transfer at this price does not establish that a completed house is available for sale today."
+        ]
+      ]
+    },
+    {
+      "slug": "million-ringgit",
+      "title": "Negeri Sembilan’s million-ringgit segment grew to 72 deals",
+      "deck": "In Negeri Sembilan, 72 transactions accounted for 2.07% of the residential count and 8.75% of its value.",
+      "category": "Million-ringgit market",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers above RM1 million",
+      "labels": [
+        "Share of transactions",
+        "Share of value"
+      ],
+      "values": [
+        2.07,
+        8.75
+      ],
+      "unit": "%",
+      "second": null,
+      "source": "NAPIC · Negeri Sembilan · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/8.%20Jadual%20Transaksi%20Harta%20Tanah%20Negeri%20Sembilan%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The upper band gained 19 transactions while the state’s total residential count fell. The two trends can coexist because the upper band represents such a small part of the market."
+        ],
+        [
+          "Behind the numbers",
+          "The upper band carried RM111.21 million out of RM1,270.22 million across all 3,485 residential transfers. That puts its average transaction at roughly RM1,544,545."
+        ],
+        [
+          "How to read the figures",
+          "The cut starts at RM1,000,001. A transfer at exactly RM1 million sits in the lower group. The two bars use separate totals, so adding the percentages would double-count the same activity."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-types",
+      "title": "Melaka’s two terrace categories take a clear majority",
+      "deck": "1-storey terrace led in Melaka with 991 transfers. The margin over second place was 109.",
+      "category": "Housing mix",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by type · Top 5",
+      "labels": [
+        "1-storey terrace",
+        "2–3 storey terrace",
+        "Low-cost house",
+        "Condo / apartment",
+        "Vacant plot"
+      ],
+      "values": [
+        991,
+        882,
+        229,
+        185,
+        167
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Melaka · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/9.%20Jadual%20Transaksi%20Harta%20Tanah%20Melaka%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Single-storey terraces finished 109 deals ahead of taller ones. Together they made up 1,873 transfers, comfortably ahead of all remaining categories combined."
+        ],
+        [
+          "Behind the numbers",
+          "2–3 storey terrace recorded 882 transfers and Low-cost house recorded 229. The first two entries together account for 62.0% of the 3,021 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC separates low-cost houses and flats from its other categories. Its residential figures also include vacant plots. The five largest categories leave 567 transfers in the remaining groups."
+        ]
+      ]
+    },
+    {
+      "slug": "local-markets",
+      "title": "Seremban recorded nearly six times Port Dickson’s volume",
+      "deck": "Seremban led in Negeri Sembilan with 2,457 transfers. The margin over second place was 2,045.",
+      "category": "Local markets",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by area · Top 5",
+      "labels": [
+        "Seremban",
+        "Port Dickson",
+        "Jempol",
+        "Tampin",
+        "Rembau"
+      ],
+      "values": [
+        2457,
+        412,
+        182,
+        145,
+        118
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Negeri Sembilan · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/8.%20Jadual%20Transaksi%20Harta%20Tanah%20Negeri%20Sembilan%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "A coastal property search can give Port Dickson an outsized presence. The transaction table puts the centre of gravity firmly in Seremban."
+        ],
+        [
+          "Behind the numbers",
+          "Port Dickson recorded 412 transfers and Jempol recorded 182. The first two entries together account for 82.3% of the 3,485 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "The chart uses the areas as grouped by NAPIC. The leader represents 70.5% of the total. Larger areas can record more transfers simply because they contain more properties. This ranking measures activity, not price growth."
+        ]
+      ]
+    },
+    {
+      "slug": "commercial",
+      "title": "Melaka commercial property gained 101 deals",
+      "deck": "Melaka recorded 543 commercial transfers in Q3 2026, up 22.9% year on year. Their combined value was RM437.40 million.",
+      "category": "Commercial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Commercial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        442,
+        540,
+        543
+      ],
+      "unit": "",
+      "second": [
+        286.62,
+        326.25,
+        437.4
+      ],
+      "source": "NAPIC · Melaka · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/9.%20Jadual%20Transaksi%20Harta%20Tanah%20Melaka%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Commercial transfers grew while the residential count contracted. Treating the two sectors as a single market would blur the change facing shop owners."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 442 deals carried RM286.62 million. The latest value was up 52.6% year on year. In between, the June 2026 quarter recorded 540 transfers worth RM326.25 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM805,534, against RM648,462 a year earlier. Commercial property includes offices, shops and serviced apartments. Their relative weights can shift the average independently of rents."
+        ]
+      ]
+    },
+    {
+      "slug": "industrial",
+      "title": "Negeri Sembilan’s industrial value fell by more than half",
+      "deck": "Negeri Sembilan recorded 124 industrial transfers in Q3 2026, down 1.6% year on year. Their combined value was RM373.88 million.",
+      "category": "Industrial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Industrial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        126,
+        190,
+        124
+      ],
+      "unit": "",
+      "second": [
+        860.78,
+        515.05,
+        373.88
+      ],
+      "source": "NAPIC · Negeri Sembilan · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/8.%20Jadual%20Transaksi%20Harta%20Tanah%20Negeri%20Sembilan%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Two fewer transactions accompanied the large difference in ringgit. Looking at the largest industrial transfers in each year would help distinguish a change in mix from a broad repricing."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 126 deals carried RM860.78 million. The latest value was down 56.6% year on year. In between, the June 2026 quarter recorded 190 transfers worth RM515.05 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM3,015,160, against RM6,831,564 a year earlier. Industrial properties range from vacant sites to factory complexes. A transfer does not tell us whether a new production line opened."
+        ]
+      ]
+    },
+    {
+      "slug": "agricultural",
+      "title": "Negeri Sembilan farm property approached RM442 million",
+      "deck": "Negeri Sembilan recorded 1,072 agricultural transfers in Q3 2026, up 7.0% year on year. Their combined value was RM441.46 million.",
+      "category": "Agricultural land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Agricultural transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        1002,
+        866,
+        1072
+      ],
+      "unit": "",
+      "second": [
+        231.63,
+        237.15,
+        441.46
+      ],
+      "source": "NAPIC · Negeri Sembilan · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/8.%20Jadual%20Transaksi%20Harta%20Tanah%20Negeri%20Sembilan%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The count grew by 70 while the combined amount nearly doubled. The land area in each sale is the missing piece for anyone comparing prices per acre."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 1,002 deals carried RM231.63 million. The latest value was up 90.6% year on year. In between, the June 2026 quarter recorded 866 transfers worth RM237.15 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM411,807, against RM231,165 a year earlier. Land area is absent from this comparison. The average covers a whole transfer, regardless of the number of hectares."
+        ]
+      ]
+    },
+    {
+      "slug": "development-land",
+      "title": "Melaka development land lost 161 transfers",
+      "deck": "Melaka recorded 631 development land transfers in Q3 2026, down 20.3% year on year. Their combined value was RM127.56 million.",
+      "category": "Development land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Development land transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        792,
+        706,
+        631
+      ],
+      "unit": "",
+      "second": [
+        159.53,
+        149.48,
+        127.56
+      ],
+      "source": "NAPIC · Melaka · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/9.%20Jadual%20Transaksi%20Harta%20Tanah%20Melaka%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Both the number and the money involved fell by around a fifth. That parallel movement makes this a different story from a quarter dominated by a few very large deals."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 792 deals carried RM159.53 million. The latest value was down 20.0% year on year. In between, the June 2026 quarter recorded 706 transfers worth RM149.48 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM202,162, against RM201,432 a year earlier. Land can change hands before planning decisions are made. A sale establishes neither the eventual density nor a construction date."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-stock",
+      "title": "Negeri Sembilan added 37,703 households. Did housing keep pace?",
+      "deck": "DOSM estimated 353,200 households and 429,500 living quarters in Negeri Sembilan in 2024. The difference was 76,300.",
+      "category": "Housing stock",
+      "period": "2020 census and 2024 estimate",
+      "metric": "Households and living quarters",
+      "labels": [
+        "2020 households",
+        "2024 households",
+        "2020 quarters",
+        "2024 quarters"
+      ],
+      "values": [
+        315497,
+        353200,
+        392631,
+        429500
+      ],
+      "unit": "",
+      "second": null,
+      "source": "OpenDOSM · Households and living quarters by state · Department of Statistics Malaysia (CC BY 4.0)",
+      "links": [
+        "https://open.dosm.gov.my/data-catalogue/hh_profile_state"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The two increases were within a thousand of one another. A close state-wide match can still conceal a shortage in one commuter town and spare homes in another."
+        ],
+        [
+          "Behind the numbers",
+          "Between the adjusted 2020 census and the 2024 estimate, the household count grew by 37,703 (12.0%). The number of living quarters grew by 36,869 (9.4%)."
+        ],
+        [
+          "How to read the figures",
+          "Households count people living together as a domestic unit. Living quarters count accommodation, including empty dwellings. Subtracting one total from the other cannot give a vacancy rate, a construction total or the number of homes for rent."
+        ]
+      ]
+    }
+  ],
+  "east-coast": [
+    {
+      "slug": "house-prices",
+      "title": "Pahang and Kelantan ended just RM641 apart",
+      "deck": "Pahang reached RM282,325 in the September quarter, down 0.8% from a year earlier.",
+      "category": "House prices",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Pahang · All-house price, RM",
+      "labels": [
+        "Q3 2024",
+        "Q3 2025",
+        "Q3 2026"
+      ],
+      "values": [
+        281240,
+        284509,
+        282325
+      ],
+      "unit": "RM",
+      "second": null,
+      "source": "NAPIC · Malaysian House Price Index · Table II",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Indeks%20Harta%20Tanah/Laporan%20Jadual%20MHPI/Q3%202026/Jadual%20Penerbitan%20MHPI%20Q3%202026P.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "A year earlier Pahang had the higher figure. Kelantan edged ahead in the latest quarter while Terengganu stood above both."
+        ],
+        [
+          "Behind the numbers",
+          "The national benchmark was RM507,809. That places Pahang RM225,484 below it. Over two years, the local figure went from RM281,240 to RM282,325, a change of +0.4%."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC’s all-house series tracks a broad housing market. An individual terrace, flat or detached home may follow a different path. All figures here compare the same quarter and are rounded to the nearest ringgit."
+        ]
+      ]
+    },
+    {
+      "slug": "below-300k",
+      "title": "Why Terengganu’s RM300,000 count needs a second look",
+      "deck": "3,480 of 4,170 residential transfers in Terengganu came in at RM300,000 or less. That puts the share at 83.5%.",
+      "category": "RM300k threshold",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transactions up to RM300,000",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        3260,
+        2980,
+        3480
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Terengganu · Transaction counts by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/12.%20Jadual%20Transaksi%20Harta%20Tanah%20Terengganu%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "NAPIC separately counted 2,840 vacant residential plots. The tables leave the overlap unknown, so the lower price band cannot be read as a supply of move-in-ready houses."
+        ],
+        [
+          "Behind the numbers",
+          "The three lowest price bands together made up 84.8% of the residential market a year earlier. The latest count was up 6.7% year on year and up 16.8% from the previous quarter."
+        ],
+        [
+          "How to read the figures",
+          "Another 690 transfers were above RM300,000. The residential classification includes vacant plots. A transfer at this price does not establish that a completed house is available for sale today."
+        ]
+      ]
+    },
+    {
+      "slug": "million-ringgit",
+      "title": "Only 19 Pahang residential transactions passed RM1 million",
+      "deck": "In Pahang, 19 transactions accounted for 0.67% of the residential count and 6.25% of its value.",
+      "category": "Million-ringgit market",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers above RM1 million",
+      "labels": [
+        "Share of transactions",
+        "Share of value"
+      ],
+      "values": [
+        0.67,
+        6.25
+      ],
+      "unit": "%",
+      "second": null,
+      "source": "NAPIC · Pahang · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/11.%20Jadual%20Transaksi%20Harta%20Tanah%20Pahang%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Those deals still carried more than RM43 million. A small number of expensive transfers can have an appreciable effect on the total value recorded."
+        ],
+        [
+          "Behind the numbers",
+          "The upper band carried RM43.20 million out of RM691.59 million across all 2,838 residential transfers. That puts its average transaction at roughly RM2,273,839."
+        ],
+        [
+          "How to read the figures",
+          "The cut starts at RM1,000,001. A transfer at exactly RM1 million sits in the lower group. The two bars use separate totals, so adding the percentages would double-count the same activity."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-types",
+      "title": "Vacant plots dominate Kelantan’s residential column",
+      "deck": "Vacant plot led in Kelantan with 2,189 transfers. The margin over second place was 1,766.",
+      "category": "Housing mix",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by type · Top 5",
+      "labels": [
+        "Vacant plot",
+        "Detached",
+        "1-storey terrace",
+        "1-storey semi-D",
+        "Low-cost house"
+      ],
+      "values": [
+        2189,
+        423,
+        328,
+        118,
+        54
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Kelantan · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/13.%20Jadual%20Transaksi%20Harta%20Tanah%20Kelantan%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The vacant plot category alone exceeded the combined count of all the others. A plot may have a residential classification long before a family can move in."
+        ],
+        [
+          "Behind the numbers",
+          "Detached recorded 423 transfers and 1-storey terrace recorded 328. The first two entries together account for 81.9% of the 3,191 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC separates low-cost houses and flats from its other categories. Its residential figures also include vacant plots. The five largest categories leave 79 transfers in the remaining groups."
+        ]
+      ]
+    },
+    {
+      "slug": "local-markets",
+      "title": "Marang led Terengganu’s residential tally",
+      "deck": "Marang led in Terengganu with 768 transfers. The margin over second place was 80.",
+      "category": "Local markets",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by area · Top 5",
+      "labels": [
+        "Marang",
+        "Besut",
+        "Kuala Terengganu",
+        "Kemaman",
+        "Dungun"
+      ],
+      "values": [
+        768,
+        688,
+        565,
+        551,
+        526
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Terengganu · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/12.%20Jadual%20Transaksi%20Harta%20Tanah%20Terengganu%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Besut came second, ahead of Kuala Terengganu. The large number of vacant plots statewide is a reason to separate land from completed homes before drawing conclusions about town centres."
+        ],
+        [
+          "Behind the numbers",
+          "Besut recorded 688 transfers and Kuala Terengganu recorded 565. The first two entries together account for 34.9% of the 4,170 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "The chart uses the areas as grouped by NAPIC. The leader represents 18.4% of the total. Larger areas can record more transfers simply because they contain more properties. This ranking measures activity, not price growth."
+        ]
+      ]
+    },
+    {
+      "slug": "commercial",
+      "title": "Pahang added one commercial transaction. Value fell by a sixth",
+      "deck": "Pahang recorded 301 commercial transfers in Q3 2026, up 0.3% year on year. Their combined value was RM220.86 million.",
+      "category": "Commercial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Commercial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        300,
+        269,
+        301
+      ],
+      "unit": "",
+      "second": [
+        263.04,
+        182.66,
+        220.86
+      ],
+      "source": "NAPIC · Pahang · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/11.%20Jadual%20Transaksi%20Harta%20Tanah%20Pahang%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "A difference of one deal out of 300 is almost invisible on a bar chart. Switching to total value shows how much the mix of properties can change."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 300 deals carried RM263.04 million. The latest value was down 16.0% year on year. In between, the June 2026 quarter recorded 269 transfers worth RM182.66 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM733,753, against RM876,791 a year earlier. Commercial property includes offices, shops and serviced apartments. Their relative weights can shift the average independently of rents."
+        ]
+      ]
+    },
+    {
+      "slug": "industrial",
+      "title": "Pahang industrial deals rose as total value fell",
+      "deck": "Pahang recorded 79 industrial transfers in Q3 2026, up 54.9% year on year. Their combined value was RM80.54 million.",
+      "category": "Industrial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Industrial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        51,
+        74,
+        79
+      ],
+      "unit": "",
+      "second": [
+        134.89,
+        181.27,
+        80.54
+      ],
+      "source": "NAPIC · Pahang · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/11.%20Jadual%20Transaksi%20Harta%20Tanah%20Pahang%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Another 28 industrial properties changed hands compared with a year earlier. The money involved dropped about 40%, pointing to a much lower average deal size."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 51 deals carried RM134.89 million. The latest value was down 40.3% year on year. In between, the June 2026 quarter recorded 74 transfers worth RM181.27 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM1,019,530, against RM2,644,804 a year earlier. Industrial properties range from vacant sites to factory complexes. A transfer does not tell us whether a new production line opened."
+        ]
+      ]
+    },
+    {
+      "slug": "agricultural",
+      "title": "Kelantan agricultural land saw fewer transfers and more money",
+      "deck": "Pahang recorded 1,434 agricultural transfers in Q3 2026, up 4.1% year on year. Their combined value was RM262.34 million.",
+      "category": "Agricultural land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Agricultural transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        1378,
+        1232,
+        1434
+      ],
+      "unit": "",
+      "second": [
+        344.27,
+        330.82,
+        262.34
+      ],
+      "source": "NAPIC · Pahang · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/11.%20Jadual%20Transaksi%20Harta%20Tanah%20Pahang%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "There were 143 fewer deals, yet the amount exchanged increased. Parcel sizes and land uses would be needed to judge how the price of comparable land moved."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 1,378 deals carried RM344.27 million. The latest value was down 23.8% year on year. In between, the June 2026 quarter recorded 1,232 transfers worth RM330.82 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM182,940, against RM249,830 a year earlier. Land area is absent from this comparison. The average covers a whole transfer, regardless of the number of hectares."
+        ]
+      ]
+    },
+    {
+      "slug": "development-land",
+      "title": "Kelantan crossed 1,000 development land deals",
+      "deck": "Kelantan recorded 1,079 development land transfers in Q3 2026, up 19.4% year on year. Their combined value was RM104.43 million.",
+      "category": "Development land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Development land transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        904,
+        1141,
+        1079
+      ],
+      "unit": "",
+      "second": [
+        84.29,
+        104.96,
+        104.43
+      ],
+      "source": "NAPIC · Kelantan · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/13.%20Jadual%20Transaksi%20Harta%20Tanah%20Kelantan%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "That was 175 more than a year earlier. It would take planning and construction records to turn that activity into a count of future homes."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 904 deals carried RM84.29 million. The latest value was up 23.9% year on year. In between, the June 2026 quarter recorded 1,141 transfers worth RM104.96 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM96,787, against RM93,239 a year earlier. Land can change hands before planning decisions are made. A sale establishes neither the eventual density nor a construction date."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-stock",
+      "title": "Terengganu added over 33,000 households in four years",
+      "deck": "DOSM estimated 315,500 households and 349,700 living quarters in Terengganu in 2024. The difference was 34,200.",
+      "category": "Housing stock",
+      "period": "2020 census and 2024 estimate",
+      "metric": "Households and living quarters",
+      "labels": [
+        "2020 households",
+        "2024 households",
+        "2020 quarters",
+        "2024 quarters"
+      ],
+      "values": [
+        282373,
+        315500,
+        314449,
+        349700
+      ],
+      "unit": "",
+      "second": null,
+      "source": "OpenDOSM · Households and living quarters by state · Department of Statistics Malaysia (CC BY 4.0)",
+      "links": [
+        "https://open.dosm.gov.my/data-catalogue/hh_profile_state"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The increase in living quarters was slightly larger. A state total cannot show how many of those dwellings are near the coastal communities that need them."
+        ],
+        [
+          "Behind the numbers",
+          "Between the adjusted 2020 census and the 2024 estimate, the household count grew by 33,127 (11.7%). The number of living quarters grew by 35,251 (11.2%)."
+        ],
+        [
+          "How to read the figures",
+          "Households count people living together as a domestic unit. Living quarters count accommodation, including empty dwellings. Subtracting one total from the other cannot give a vacancy rate, a construction total or the number of homes for rent."
+        ]
+      ]
+    }
+  ],
+  "sabah-labuan": [
+    {
+      "slug": "house-prices",
+      "title": "Sabah’s house price rose nearly RM20,000 in a year",
+      "deck": "Sabah reached RM554,338 in the September quarter, up 3.7% from a year earlier.",
+      "category": "House prices",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Sabah · All-house price, RM",
+      "labels": [
+        "Q3 2024",
+        "Q3 2025",
+        "Q3 2026"
+      ],
+      "values": [
+        530132,
+        534499,
+        554338
+      ],
+      "unit": "RM",
+      "second": null,
+      "source": "NAPIC · Malaysian House Price Index · Table II",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Indeks%20Harta%20Tanah/Laporan%20Jadual%20MHPI/Q3%202026/Jadual%20Penerbitan%20MHPI%20Q3%202026P.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The increase was much bigger than the previous year’s movement. Households looking in Kota Kinabalu still need a city comparison before applying the state figure to a particular street."
+        ],
+        [
+          "Behind the numbers",
+          "The national benchmark was RM507,809. That places Sabah RM46,529 above it. Over two years, the local figure went from RM530,132 to RM554,338, a change of +4.6%."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC’s all-house series tracks a broad housing market. An individual terrace, flat or detached home may follow a different path. All figures here compare the same quarter and are rounded to the nearest ringgit."
+        ]
+      ]
+    },
+    {
+      "slug": "below-300k",
+      "title": "Labuan’s lower price band went from 349 transfers to 41",
+      "deck": "41 of 93 residential transfers in Labuan came in at RM300,000 or less. That puts the share at 44.1%.",
+      "category": "RM300k threshold",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transactions up to RM300,000",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        349,
+        39,
+        41
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Labuan · Transaction counts by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/3.%20Jadual%20Transaksi%20Harta%20Tanah%20WP.%20Labuan%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The two most recent quarters were much closer together. The unusually large earlier count makes a year-on-year percentage an especially poor description of the latest three months."
+        ],
+        [
+          "Behind the numbers",
+          "The three lowest price bands together made up 84.3% of the residential market a year earlier. The latest count was down 88.3% year on year and up 5.1% from the previous quarter."
+        ],
+        [
+          "How to read the figures",
+          "Another 52 transfers were above RM300,000. The residential classification includes vacant plots. A transfer at this price does not establish that a completed house is available for sale today."
+        ]
+      ]
+    },
+    {
+      "slug": "million-ringgit",
+      "title": "Sabah’s 85 million-ringgit deals accounted for over RM158 million",
+      "deck": "In Sabah, 85 transactions accounted for 5.12% of the residential count and 21.72% of its value.",
+      "category": "Million-ringgit market",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers above RM1 million",
+      "labels": [
+        "Share of transactions",
+        "Share of value"
+      ],
+      "values": [
+        5.12,
+        21.72
+      ],
+      "unit": "%",
+      "second": null,
+      "source": "NAPIC · Sabah · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/15.%20Jadual%20Transaksi%20Harta%20Tanah%20Sabah%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The open-ended top band can include properties well beyond the threshold. Its share of value is therefore much larger than its share of contracts."
+        ],
+        [
+          "Behind the numbers",
+          "The upper band carried RM158.12 million out of RM728.08 million across all 1,660 residential transfers. That puts its average transaction at roughly RM1,860,212."
+        ],
+        [
+          "How to read the figures",
+          "The cut starts at RM1,000,001. A transfer at exactly RM1 million sits in the lower group. The two bars use separate totals, so adding the percentages would double-count the same activity."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-types",
+      "title": "Sabah condos edged taller terraces by 33 transactions",
+      "deck": "Condo / apartment led in Sabah with 469 transfers. The margin over second place was 33.",
+      "category": "Housing mix",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by type · Top 5",
+      "labels": [
+        "Condo / apartment",
+        "2–3 storey terrace",
+        "1-storey terrace",
+        "2–3 storey semi-D",
+        "Detached"
+      ],
+      "values": [
+        469,
+        436,
+        214,
+        135,
+        111
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Sabah · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/15.%20Jadual%20Transaksi%20Harta%20Tanah%20Sabah%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Single-storey terraces accounted for another 214 transfers. Combining both terrace categories would put them ahead of condos, showing how the choice of categories affects the headline."
+        ],
+        [
+          "Behind the numbers",
+          "2–3 storey terrace recorded 436 transfers and 1-storey terrace recorded 214. The first two entries together account for 54.5% of the 1,660 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC separates low-cost houses and flats from its other categories. Its residential figures also include vacant plots. The five largest categories leave 295 transfers in the remaining groups."
+        ]
+      ]
+    },
+    {
+      "slug": "local-markets",
+      "title": "Kota Kinabalu leads Sabah’s residential table",
+      "deck": "Kota Kinabalu led in Sabah with 547 transfers. The margin over second place was 245.",
+      "category": "Local markets",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by area · Top 5",
+      "labels": [
+        "Kota Kinabalu",
+        "Penampang, Putatan",
+        "Sandakan, Labuk-Sugut, Telupid, Paitan, Tongod, Kinabatangan",
+        "Tawau",
+        "Papar, Beaufort, Sipitang, Kuala Penyu"
+      ],
+      "values": [
+        547,
+        302,
+        282,
+        206,
+        86
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Sabah · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/15.%20Jadual%20Transaksi%20Harta%20Tanah%20Sabah%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "NAPIC groups Penampang and Putatan together. Their combined count came second, so assigning that entire figure to either locality would overstate its individual market."
+        ],
+        [
+          "Behind the numbers",
+          "Penampang, Putatan recorded 302 transfers and Sandakan, Labuk-Sugut, Telupid, Paitan, Tongod, Kinabatangan recorded 282. The first two entries together account for 51.1% of the 1,660 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "The chart uses the areas as grouped by NAPIC. The leader represents 33.0% of the total. Larger areas can record more transfers simply because they contain more properties. This ranking measures activity, not price growth."
+        ]
+      ]
+    },
+    {
+      "slug": "commercial",
+      "title": "Sabah commercial property drew more than RM413 million",
+      "deck": "Sabah recorded 453 commercial transfers in Q3 2026, up 17.1% year on year. Their combined value was RM413.35 million.",
+      "category": "Commercial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Commercial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        387,
+        334,
+        453
+      ],
+      "unit": "",
+      "second": [
+        292.22,
+        193.8,
+        413.35
+      ],
+      "source": "NAPIC · Sabah · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/15.%20Jadual%20Transaksi%20Harta%20Tanah%20Sabah%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The market added 66 transfers over the year. Total value grew faster than count, lifting the average amount transferred."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 387 deals carried RM292.22 million. The latest value was up 41.5% year on year. In between, the June 2026 quarter recorded 334 transfers worth RM193.80 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM912,475, against RM755,091 a year earlier. Commercial property includes offices, shops and serviced apartments. Their relative weights can shift the average independently of rents."
+        ]
+      ]
+    },
+    {
+      "slug": "industrial",
+      "title": "Sabah’s industrial market fell below 100 deals",
+      "deck": "Sabah recorded 81 industrial transfers in Q3 2026, down 23.6% year on year. Their combined value was RM132.36 million.",
+      "category": "Industrial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Industrial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        106,
+        97,
+        81
+      ],
+      "unit": "",
+      "second": [
+        148.65,
+        157.67,
+        132.36
+      ],
+      "source": "NAPIC · Sabah · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/15.%20Jadual%20Transaksi%20Harta%20Tanah%20Sabah%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The number declined more sharply than the money involved. With only 81 transfers, the size of a single warehouse can matter to the quarterly average."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 106 deals carried RM148.65 million. The latest value was down 11.0% year on year. In between, the June 2026 quarter recorded 97 transfers worth RM157.67 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM1,634,088, against RM1,402,378 a year earlier. Industrial properties range from vacant sites to factory complexes. A transfer does not tell us whether a new production line opened."
+        ]
+      ]
+    },
+    {
+      "slug": "agricultural",
+      "title": "Sabah agricultural transfers came close to doubling",
+      "deck": "Sabah recorded 912 agricultural transfers in Q3 2026, up 99.6% year on year. Their combined value was RM403.08 million.",
+      "category": "Agricultural land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Agricultural transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        457,
+        867,
+        912
+      ],
+      "unit": "",
+      "second": [
+        236.5,
+        183.46,
+        403.08
+      ],
+      "source": "NAPIC · Sabah · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/15.%20Jadual%20Transaksi%20Harta%20Tanah%20Sabah%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The count increased by 455. Even after a strong rise in value, the average amount per transaction was lower than a year earlier."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 457 deals carried RM236.50 million. The latest value was up 70.4% year on year. In between, the June 2026 quarter recorded 867 transfers worth RM183.46 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM441,971, against RM517,513 a year earlier. Land area is absent from this comparison. The average covers a whole transfer, regardless of the number of hectares."
+        ]
+      ]
+    },
+    {
+      "slug": "development-land",
+      "title": "Sabah development land almost doubled its count as value fell",
+      "deck": "Sabah recorded 478 development land transfers in Q3 2026, up 94.3% year on year. Their combined value was RM164.32 million.",
+      "category": "Development land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Development land transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        246,
+        322,
+        478
+      ],
+      "unit": "",
+      "second": [
+        212.75,
+        269.85,
+        164.32
+      ],
+      "source": "NAPIC · Sabah · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/15.%20Jadual%20Transaksi%20Harta%20Tanah%20Sabah%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The increase of 232 transactions almost equalled the 246 recorded a year earlier. The smaller amount changing hands makes parcel size the next question."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 246 deals carried RM212.75 million. The latest value was down 22.8% year on year. In between, the June 2026 quarter recorded 322 transfers worth RM269.85 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM343,766, against RM864,831 a year earlier. Land can change hands before planning decisions are made. A sale establishes neither the eventual density nor a construction date."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-stock",
+      "title": "Labuan recorded 2,400 more households than living quarters",
+      "deck": "DOSM estimated 26,700 households and 24,300 living quarters in Labuan in 2024. The difference was 2,400.",
+      "category": "Housing stock",
+      "period": "2020 census and 2024 estimate",
+      "metric": "Households and living quarters",
+      "labels": [
+        "2020 households",
+        "2024 households",
+        "2020 quarters",
+        "2024 quarters"
+      ],
+      "values": [
+        23961,
+        26700,
+        22879,
+        24300
+      ],
+      "unit": "",
+      "second": null,
+      "source": "OpenDOSM · Households and living quarters by state · Department of Statistics Malaysia (CC BY 4.0)",
+      "links": [
+        "https://open.dosm.gov.my/data-catalogue/hh_profile_state"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The island’s figures illustrate why a household count cannot be used as a count of separate front doors. Several households can occupy one address."
+        ],
+        [
+          "Behind the numbers",
+          "Between the adjusted 2020 census and the 2024 estimate, the household count grew by 2,739 (11.4%). The number of living quarters grew by 1,421 (6.2%)."
+        ],
+        [
+          "How to read the figures",
+          "Households count people living together as a domestic unit. Living quarters count accommodation, including empty dwellings. Subtracting one total from the other cannot give a vacancy rate, a construction total or the number of homes for rent."
+        ]
+      ]
+    }
+  ],
+  "sarawak": [
+    {
+      "slug": "house-prices",
+      "title": "Sarawak’s house price moves within RM11,000 of RM600,000",
+      "deck": "Sarawak reached RM589,543 in the September quarter, up 3.0% from a year earlier.",
+      "category": "House prices",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Sarawak · All-house price, RM",
+      "labels": [
+        "Q3 2024",
+        "Q3 2025",
+        "Q3 2026"
+      ],
+      "values": [
+        548647,
+        572377,
+        589543
+      ],
+      "unit": "RM",
+      "second": null,
+      "source": "NAPIC · Malaysian House Price Index · Table II",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Indeks%20Harta%20Tanah/Laporan%20Jadual%20MHPI/Q3%202026/Jadual%20Penerbitan%20MHPI%20Q3%202026P.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The gap between Sarawak and neighbouring Sabah was more than RM35,000. Neither figure tells a buyer how Kuching compares with Miri within the state."
+        ],
+        [
+          "Behind the numbers",
+          "The national benchmark was RM507,809. That places Sarawak RM81,734 above it. Over two years, the local figure went from RM548,647 to RM589,543, a change of +7.5%."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC’s all-house series tracks a broad housing market. An individual terrace, flat or detached home may follow a different path. All figures here compare the same quarter and are rounded to the nearest ringgit."
+        ]
+      ]
+    },
+    {
+      "slug": "below-300k",
+      "title": "Sarawak’s lower price bracket fell below half the market",
+      "deck": "1,343 of 2,819 residential transfers in Sarawak came in at RM300,000 or less. That puts the share at 47.6%.",
+      "category": "RM300k threshold",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transactions up to RM300,000",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        1513,
+        1376,
+        1343
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Sarawak · Transaction counts by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/16.%20Jadual%20Transaksi%20Harta%20Tanah%20Sarawak%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "A year earlier, 1,513 of 2,967 residential transfers met the threshold. The change moved this group from a narrow majority to a minority."
+        ],
+        [
+          "Behind the numbers",
+          "The three lowest price bands together made up 51.0% of the residential market a year earlier. The latest count was down 11.2% year on year and down 2.4% from the previous quarter."
+        ],
+        [
+          "How to read the figures",
+          "Another 1,476 transfers were above RM300,000. The residential classification includes vacant plots. A transfer at this price does not establish that a completed house is available for sale today."
+        ]
+      ]
+    },
+    {
+      "slug": "million-ringgit",
+      "title": "Sarawak’s 59 million-ringgit purchases carried RM113 million",
+      "deck": "In Sarawak, 59 transactions accounted for 2.09% of the residential count and 11.08% of its value.",
+      "category": "Million-ringgit market",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers above RM1 million",
+      "labels": [
+        "Share of transactions",
+        "Share of value"
+      ],
+      "values": [
+        2.09,
+        11.08
+      ],
+      "unit": "%",
+      "second": null,
+      "source": "NAPIC · Sarawak · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/16.%20Jadual%20Transaksi%20Harta%20Tanah%20Sarawak%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "That works out to nearly RM1.92 million per transfer in the top band. The average gives no indication of where most transactions clustered inside it."
+        ],
+        [
+          "Behind the numbers",
+          "The upper band carried RM113.11 million out of RM1,021.00 million across all 2,819 residential transfers. That puts its average transaction at roughly RM1,917,047."
+        ],
+        [
+          "How to read the figures",
+          "The cut starts at RM1,000,001. A transfer at exactly RM1 million sits in the lower group. The two bars use separate totals, so adding the percentages would double-count the same activity."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-types",
+      "title": "Taller terraces beat single-storey homes in Sarawak",
+      "deck": "2–3 storey terrace led in Sarawak with 721 transfers. The margin over second place was 180.",
+      "category": "Housing mix",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by type · Top 5",
+      "labels": [
+        "2–3 storey terrace",
+        "1-storey terrace",
+        "2–3 storey semi-D",
+        "Vacant plot",
+        "Detached"
+      ],
+      "values": [
+        721,
+        541,
+        334,
+        322,
+        293
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Sarawak · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/16.%20Jadual%20Transaksi%20Harta%20Tanah%20Sarawak%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The two terrace categories together accounted for 1,262 transactions. Two- and three-storey semi-detached properties took third place, just ahead of vacant plots."
+        ],
+        [
+          "Behind the numbers",
+          "1-storey terrace recorded 541 transfers and 2–3 storey semi-D recorded 334. The first two entries together account for 44.8% of the 2,819 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "NAPIC separates low-cost houses and flats from its other categories. Its residential figures also include vacant plots. The five largest categories leave 608 transfers in the remaining groups."
+        ]
+      ]
+    },
+    {
+      "slug": "local-markets",
+      "title": "Kuching division recorded more than twice Miri’s tally",
+      "deck": "Bahagian Kuching led in Sarawak with 1,115 transfers. The margin over second place was 607.",
+      "category": "Local markets",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Residential transfers by area · Top 5",
+      "labels": [
+        "Bahagian Kuching",
+        "Bahagian Miri",
+        "Bahagian Sibu",
+        "Bahagian Samarahan",
+        "Bahagian Bintulu"
+      ],
+      "values": [
+        1115,
+        508,
+        379,
+        265,
+        242
+      ],
+      "unit": "",
+      "second": null,
+      "source": "NAPIC · Sarawak · Residential transfers by type and district",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/16.%20Jadual%20Transaksi%20Harta%20Tanah%20Sarawak%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "These are administrative divisions covering more than the city centres. A comparison of individual suburbs would require much narrower boundaries."
+        ],
+        [
+          "Behind the numbers",
+          "Bahagian Miri recorded 508 transfers and Bahagian Sibu recorded 379. The first two entries together account for 57.6% of the 2,819 residential transactions in the reporting period."
+        ],
+        [
+          "How to read the figures",
+          "The chart uses the areas as grouped by NAPIC. The leader represents 39.6% of the total. Larger areas can record more transfers simply because they contain more properties. This ranking measures activity, not price growth."
+        ]
+      ]
+    },
+    {
+      "slug": "commercial",
+      "title": "Sarawak recorded 40 more commercial deals with little change in value",
+      "deck": "Sarawak recorded 757 commercial transfers in Q3 2026, up 5.6% year on year. Their combined value was RM383.47 million.",
+      "category": "Commercial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Commercial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        717,
+        713,
+        757
+      ],
+      "unit": "",
+      "second": [
+        381.89,
+        331.77,
+        383.47
+      ],
+      "source": "NAPIC · Sarawak · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/16.%20Jadual%20Transaksi%20Harta%20Tanah%20Sarawak%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "A nearly unchanged total spread over more transactions lowered the average amount per transfer. Shop owners would need sales of comparable premises to judge their own street."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 717 deals carried RM381.89 million. The latest value was up 0.4% year on year. In between, the June 2026 quarter recorded 713 transfers worth RM331.77 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM506,561, against RM532,622 a year earlier. Commercial property includes offices, shops and serviced apartments. Their relative weights can shift the average independently of rents."
+        ]
+      ]
+    },
+    {
+      "slug": "industrial",
+      "title": "Sarawak industrial transfers dropped by 25",
+      "deck": "Sarawak recorded 171 industrial transfers in Q3 2026, down 12.8% year on year. Their combined value was RM119.29 million.",
+      "category": "Industrial property",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Industrial transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        196,
+        168,
+        171
+      ],
+      "unit": "",
+      "second": [
+        208.17,
+        287.88,
+        119.29
+      ],
+      "source": "NAPIC · Sarawak · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/16.%20Jadual%20Transaksi%20Harta%20Tanah%20Sarawak%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The value decline was steeper than the fall in count. That makes the size of the industrial sites sold an important part of the comparison."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 196 deals carried RM208.17 million. The latest value was down 42.7% year on year. In between, the June 2026 quarter recorded 168 transfers worth RM287.88 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM697,606, against RM1,062,073 a year earlier. Industrial properties range from vacant sites to factory complexes. A transfer does not tell us whether a new production line opened."
+        ]
+      ]
+    },
+    {
+      "slug": "agricultural",
+      "title": "Sarawak farm transactions slipped below 2,000",
+      "deck": "Sarawak recorded 1,903 agricultural transfers in Q3 2026, down 15.0% year on year. Their combined value was RM253.54 million.",
+      "category": "Agricultural land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Agricultural transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        2239,
+        2156,
+        1903
+      ],
+      "unit": "",
+      "second": [
+        315.98,
+        397.3,
+        253.54
+      ],
+      "source": "NAPIC · Sarawak · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/16.%20Jadual%20Transaksi%20Harta%20Tanah%20Sarawak%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The market lost 336 agricultural transfers compared with the previous September quarter. The decline in total value was steeper in percentage terms."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 2,239 deals carried RM315.98 million. The latest value was down 19.8% year on year. In between, the June 2026 quarter recorded 2,156 transfers worth RM397.30 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM133,231, against RM141,125 a year earlier. Land area is absent from this comparison. The average covers a whole transfer, regardless of the number of hectares."
+        ]
+      ]
+    },
+    {
+      "slug": "development-land",
+      "title": "Sarawak development land drew more money than commercial property",
+      "deck": "Sarawak recorded 781 development land transfers in Q3 2026, up 16.2% year on year. Their combined value was RM554.24 million.",
+      "category": "Development land",
+      "period": "Q3 2026 · Preliminary",
+      "metric": "Development land transactions",
+      "labels": [
+        "Q3 2025",
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "values": [
+        672,
+        836,
+        781
+      ],
+      "unit": "",
+      "second": [
+        552.54,
+        570.23,
+        554.24
+      ],
+      "source": "NAPIC · Sarawak · Transaction counts and values by price range",
+      "links": [
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/16.%20Jadual%20Transaksi%20Harta%20Tanah%20Sarawak%20Q3%202026.xlsx"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "Development land transfers were only 24 ahead of commercial deals, but their total value was over RM170 million higher. The scale of the parcels matters."
+        ],
+        [
+          "Behind the numbers",
+          "In the same quarter of 2025, 672 deals carried RM552.54 million. The latest value was up 0.3% year on year. In between, the June 2026 quarter recorded 836 transfers worth RM570.23 million."
+        ],
+        [
+          "How to read the figures",
+          "Dividing value by count puts the average deal at RM709,658, against RM822,238 a year earlier. Land can change hands before planning decisions are made. A sale establishes neither the eventual density nor a construction date."
+        ]
+      ]
+    },
+    {
+      "slug": "housing-stock",
+      "title": "Sarawak added more than twice as many living quarters as households",
+      "deck": "DOSM estimated 656,300 households and 865,800 living quarters in Sarawak in 2024. The difference was 209,500.",
+      "category": "Housing stock",
+      "period": "2020 census and 2024 estimate",
+      "metric": "Households and living quarters",
+      "labels": [
+        "2020 households",
+        "2024 households",
+        "2020 quarters",
+        "2024 quarters"
+      ],
+      "values": [
+        618108,
+        656300,
+        779062,
+        865800
+      ],
+      "unit": "",
+      "second": null,
+      "source": "OpenDOSM · Households and living quarters by state · Department of Statistics Malaysia (CC BY 4.0)",
+      "links": [
+        "https://open.dosm.gov.my/data-catalogue/hh_profile_state"
+      ],
+      "sections": [
+        [
+          "The local picture",
+          "The gap between the two increases was close to 49,000. The state’s geography makes the location of those dwellings especially important to interpreting the totals."
+        ],
+        [
+          "Behind the numbers",
+          "Between the adjusted 2020 census and the 2024 estimate, the household count grew by 38,192 (6.2%). The number of living quarters grew by 86,738 (11.1%)."
+        ],
+        [
+          "How to read the figures",
+          "Households count people living together as a domestic unit. Living quarters count accommodation, including empty dwellings. Subtracting one total from the other cannot give a vacancy rate, a construction total or the number of homes for rent."
+        ]
+      ]
+    }
+  ]
+}

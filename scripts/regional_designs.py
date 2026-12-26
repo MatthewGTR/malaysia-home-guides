@@ -1,3 +1,4 @@
+from market import panel
 """Ten individually composed regional editorial websites. The public source content is shared only as structured data."""
 from html import escape as e
 from urllib.parse import urlparse
@@ -6,12 +7,12 @@ from pathlib import Path
 import json
 NEWS=json.loads((Path(__file__).resolve().parents[1]/'src/news.json').read_text())
 SPONSOR='Sponsored by Ursa Warrior Technology Sdn Bhd'
-REG='· Company registration no. 202501036958 (1638368-P)'
 def editions(regions):
     for r in regions:
         r['archive']=r['articles']
         r.update(NEWS[r['slug']])
         d=DESIGNS[r['slug']]
+        r['family']=d['family']
         d.update(name=r['publication'],label=r['label'],section='In the headlines',note=r['label'])
     return regions
 def path(a):
@@ -43,11 +44,11 @@ def head(title,desc,css):
 
 def header(r,home,guide,about):
     d=DESIGNS[r['slug']]
-    return f'''<header class="site-header"><nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="{home}" aria-label="{e(r['name'])} homepage"><span class="mark" aria-hidden="true">{e(d['mark'])}</span><span class="brand-text"><span class="brand-name">{e(d['name'])}</span><span class="network">Regional property press</span></span></a><div class="nav-links"><a href="{home}">Home</a><a href="{guide}">Stories</a><a href="{about}">About</a></div></nav></header>'''
+    return f'''<header class="site-header"><nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="{home}" aria-label="{e(r['name'])} homepage"><span class="mark" aria-hidden="true">{e(d['mark'])}</span><span class="brand-text"><span class="brand-name">{e(d['name'])}</span><span class="network">Regional property press</span></span></a><div class="nav-links"><a href="{home}">Home</a><a href="{guide}">Stories</a><a href="{home}#market">Market data</a><a href="{about}">About</a></div></nav></header>'''
 
 def footer(r,home,guide,about):
     d=DESIGNS[r['slug']]
-    return f'''<footer class="site-footer" id="publisher"><div class="wrap footer-inner"><div class="footer-identity"><a class="brand" href="{home}"><span class="mark">{e(d['mark'])}</span><span class="brand-text"><span class="brand-name">{e(d['name'])}</span><span class="network">Regional property press</span></span></a></div><div class="footer-links"><a href="{guide}">All stories</a><a href="{about}">About</a></div></div><div class="wrap footer-bottom"><span>{SPONSOR} {REG}</span></div></footer>'''
+    return f'''<footer class="site-footer" id="publisher"><div class="wrap footer-inner"><div class="footer-identity"><a class="brand" href="{home}"><span class="mark">{e(d['mark'])}</span><span class="brand-text"><span class="brand-name">{e(d['name'])}</span><span class="network">Regional property press</span></span></a></div><div class="footer-links"><a href="{guide}">All stories</a><a href="{about}">About</a></div></div><div class="wrap footer-bottom"><span>{SPONSOR}</span></div></footer>'''
 
 def intro(r,extra=""):
     d=DESIGNS[r['slug']]
@@ -75,7 +76,7 @@ def gallery(r):
     return f'''<section class="towns"><h2>Scenes from {e(r['name'])}</h2><div>{''.join(items)}</div></section>'''
 def about(r,extra=""):
     archive=''.join(f'<li><a href="{path(a)}">{e(a["title"])}</a></li>' for a in r['archive'])
-    return gallery(r)+f'''<section class="about {extra}" id="about"><div><h2>About {e(r["publication"])}</h2><p>We follow housing, land and public decisions in {e(r["name"])}. Our stories draw on linked reports and public statements. Residents’ accounts are attributed to their sources.</p><p>For corrections, <a href="mailto:hi@ursawarriortechnology.com">contact the publisher</a>.</p></div><div class="publisher"><h3>From the archive</h3><ul>{archive}</ul></div></section>'''
+    return panel(r)+gallery(r)+f'''<section class="about {extra}" id="about"><div><h2>About {e(r["publication"])}</h2><p>We follow housing, land and public decisions in {e(r["name"])}. Our stories draw on linked reports and public statements. Residents’ accounts are attributed to their sources.</p><p>For corrections, <a href="mailto:hi@ursawarriortechnology.com">contact the publisher</a>.</p></div><div class="publisher"><h3>From the archive</h3><ul>{archive}</ul></div></section>'''
 
 def home(r):
     slug=r['slug']; d=DESIGNS[slug]
