@@ -35,6 +35,14 @@ for page,soup in cache.items():
 regions=json.loads((ROOT/'src/regions.json').read_text())
 assert len(regions)==10
 assert len({a['title'] for r in regions for a in r['articles']})==20
+news=json.loads((ROOT/'src/news.json').read_text())
+assert len(news)==10 and len({x['publication'] for x in news.values()})==10
+for region,edition in news.items():
+    for item in edition['articles']:
+        assert item['sources'] and all(u.startswith('https://') for u in item['sources'])
+        assert (ROOT/region/'news'/(item['slug']+'.html')).exists()
+for page in pages:
+    assert 'Sponsored by Ursa Warrior Technology Sdn Bhd' in page.read_text() and '202501036958 (1638368-P)' in page.read_text()
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self,*args): pass
 server=ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(root)))

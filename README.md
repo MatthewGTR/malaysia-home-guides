@@ -1,4 +1,4 @@
-# Malaysia Home Guide — Regional Editorial Network
+# Malaysia Property Press
 
 A static, no-tracking editorial preview for 10 Malaysian regions. Each region is self-contained with its own homepage, guides and assets so it can be migrated independently to a custom domain. The public site uses neutral editorial branding, with publisher disclosure: Ursa Warrior Technology Sdn Bhd. It does not support listings, lead collection, account creation, payments or other business transactions.
 
@@ -12,7 +12,12 @@ Each site is served from one directory (e.g. `/kuala-lumpur/` or `/johor/`). The
 
 ## Content maintenance
 
-- `src/regions.json` is the single source of region-specific public article and homepage content.
+- Edit `src/news.json` for publication names, homepage features and dated regional stories. Put the lead story first. Include source links for each article, distinguish claims from findings and check subsequent developments. Keep original slugs for previously published stories.
+- Each edition is published, operated and sponsored by Ursa Warrior Technology Sdn Bhd, registration 202501036958 (1638368-P). Preserve this disclosure on every page.
+- After building, run `python3 scripts/validate.py` to check links, disclosures and local pages.
+
+
+- `src/regions.json` contains the original regional information and archived guides.
 - `src/site.css` styles the regional directory only.
 - `src/regional-base.css` contains common accessible layout primitives; `src/themes/<region-slug>.css` contains the individual region-specific visual identity.
 - `scripts/regional_designs.py` defines the separate homepage structures and editorial mastheads. Each region retains a portable, independent copy of its stylesheet.
