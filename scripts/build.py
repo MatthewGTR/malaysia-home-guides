@@ -2,7 +2,7 @@
 """Generate one portable static site per region, plus a regional directory."""
 import json, html, shutil, pathlib, re
 root=pathlib.Path(__file__).resolve().parents[1]
-src=root/'src'; out=root/'docs'
+src=root/'src'; out=root
 regions=json.loads((src/'regions.json').read_text())
 from html import escape as e
 def write(p,s):

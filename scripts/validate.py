@@ -15,7 +15,7 @@ class Parse(HTMLParser):
     def hasmeta(self,n): return any(t=='meta' and a.get('name')==n and a.get('content') for t,a in self.tags)
 def parse(page):
     p=Parse(); p.feed(page.read_text()); return p
-root=(ROOT/'docs').resolve(); pages=list(root.rglob('*.html')); cache={p:parse(p) for p in pages}; count=links=images=0
+root=ROOT.resolve(); pages=list(root.rglob('*.html')); cache={p:parse(p) for p in pages}; count=links=images=0
 for page,soup in cache.items():
     assert sum(t=='h1' for t,a in soup.tags)==1,page
     assert sum(t=='title' for t,a in soup.tags)==1,page

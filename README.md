@@ -4,7 +4,7 @@ A static, no-tracking editorial preview for 10 Malaysian regions. Each region is
 
 ## Preview publishing
 
-GitHub Pages: select **Settings → Pages → Deploy from a branch → main /docs**.
+GitHub Pages: select **Settings → Pages → Deploy from a branch → main / (root)**.
 
 ## Regional URLs
 
@@ -15,7 +15,7 @@ Each site is served from one directory (e.g. `/kuala-lumpur/` or `/johor/`). The
 - `src/regions.json` is the single source of region-specific public article and homepage content.
 - `src/site.css` is the shared design.
 - `src/images/<region-slug>.jpg` is an AI-generated editorial illustration; none depicts a real available property.
-- `python3 scripts/build.py` regenerates the portable output in `docs/`. Commit updated source and generated output together.
+- `python3 scripts/build.py` regenerates the portable regional output at the repository root. Commit updated source and generated output together.
 - The preview uses `noindex, follow` intentionally. When migrating a region to its production domain, set its canonical URL, build its sitemap and remove the preview-only indexing directive after approval. Use hosting appropriate for the business and comply with the provider's policies.
 
 ## Editorial guidelines
