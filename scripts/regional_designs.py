@@ -6,7 +6,7 @@ from pathlib import Path
 import json
 NEWS=json.loads((Path(__file__).resolve().parents[1]/'src/news.json').read_text())
 SPONSOR='Sponsored by Ursa Warrior Technology Sdn Bhd'
-REG='Company registration no. 202501036958 (1638368-P)'
+REG='· Company registration no. 202501036958 (1638368-P)'
 def editions(regions):
     for r in regions:
         r['archive']=r['articles']
@@ -47,7 +47,7 @@ def header(r,home,guide,about):
 
 def footer(r,home,guide,about):
     d=DESIGNS[r['slug']]
-    return f'''<footer class="site-footer" id="publisher"><div class="wrap footer-inner"><div class="footer-identity"><a class="brand" href="{home}"><span class="mark">{e(d['mark'])}</span><span class="brand-text"><span class="brand-name">{e(d['name'])}</span><span class="network">Regional property press</span></span></a></div><div class="footer-links"><a href="{guide}">All stories</a><a href="{about}">About</a></div></div><div class="wrap footer-bottom"><span>{SPONSOR}</span><span>{REG}</span></div></footer>'''
+    return f'''<footer class="site-footer" id="publisher"><div class="wrap footer-inner"><div class="footer-identity"><a class="brand" href="{home}"><span class="mark">{e(d['mark'])}</span><span class="brand-text"><span class="brand-name">{e(d['name'])}</span><span class="network">Regional property press</span></span></a></div><div class="footer-links"><a href="{guide}">All stories</a><a href="{about}">About</a></div></div><div class="wrap footer-bottom"><span>{SPONSOR} {REG}</span></div></footer>'''
 
 def intro(r,extra=""):
     d=DESIGNS[r['slug']]
@@ -67,9 +67,15 @@ def guides(r,extra=""):
     d=DESIGNS[r['slug']]
     return f'''<section class="guides-section {extra}" id="guides"><div class="section-heading"><div><span class="kicker">Local stories</span><h2>{e(d['section'])}</h2></div><p>{e(r["label"])}</p></div><div class="guide-grid">{''.join(guide(a,path(a),'featured' if i==0 else '') for i,a in enumerate(r['articles']))}</div></section>'''
 
+PHOTOS=json.loads((Path(__file__).resolve().parents[1]/'src/photos.json').read_text())
+def gallery(r):
+    items=[]
+    for x in PHOTOS[r['slug']]:
+        items.append(f'''<figure><a href="assets/{x['file']}"><img loading="lazy" decoding="async" src="assets/{x['file']}" alt="{e(x['caption'])}"></a><figcaption><strong>{e(x['caption'])}</strong><small><a href="{e(x['source'])}">Photo by {e(x['author'])}</a> · <a href="{x['link']}">{x['license']}</a> · Resized</small></figcaption></figure>''')
+    return f'''<section class="towns"><h2>Scenes from {e(r['name'])}</h2><div>{''.join(items)}</div></section>'''
 def about(r,extra=""):
     archive=''.join(f'<li><a href="{path(a)}">{e(a["title"])}</a></li>' for a in r['archive'])
-    return f'''<section class="about {extra}" id="about"><div><h2>About {e(r["publication"])}</h2><p>We follow housing, land and public decisions in {e(r["name"])}. Our stories draw on linked reports and public statements. Residents’ accounts are attributed to their sources.</p><p>For corrections, <a href="mailto:hi@ursawarriortechnology.com">contact the publisher</a>.</p></div><div class="publisher"><h3>From the archive</h3><ul>{archive}</ul></div></section>'''
+    return gallery(r)+f'''<section class="about {extra}" id="about"><div><h2>About {e(r["publication"])}</h2><p>We follow housing, land and public decisions in {e(r["name"])}. Our stories draw on linked reports and public statements. Residents’ accounts are attributed to their sources.</p><p>For corrections, <a href="mailto:hi@ursawarriortechnology.com">contact the publisher</a>.</p></div><div class="publisher"><h3>From the archive</h3><ul>{archive}</ul></div></section>'''
 
 def home(r):
     slug=r['slug']; d=DESIGNS[slug]

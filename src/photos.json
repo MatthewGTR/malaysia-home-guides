@@ -1,0 +1,182 @@
+{
+  "kuala-lumpur": [
+    {
+      "file": "town-1.jpg",
+      "caption": "Bukit Bintang intersection, Kuala Lumpur",
+      "author": "Fazley01",
+      "license": "CC BY-SA 4.0",
+      "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Bukit_Bintang_intersection.jpg"
+    },
+    {
+      "file": "town-2.jpg",
+      "caption": "Putra Bridge, Putrajaya",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "link": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Putra_Bridge_Putrajaya.jpg"
+    }
+  ],
+  "selangor": [
+    {
+      "file": "town-1.jpg",
+      "caption": "Blue Mosque at night, Shah Alam",
+      "author": "Ezry Abdul Rahman",
+      "license": "CC BY 2.0",
+      "link": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Shah_Alam_Blue_mosque_at_night.jpg"
+    },
+    {
+      "file": "town-2.jpg",
+      "caption": "Klang town centre",
+      "author": "Tony Ng",
+      "license": "CC BY-SA 3.0",
+      "link": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Klang_Town_-_panoramio.jpg"
+    }
+  ],
+  "johor": [
+    {
+      "file": "town-1.jpg",
+      "caption": "Kulai Centre Point, Johor",
+      "author": "Chongkian",
+      "license": "CC BY-SA 4.0",
+      "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kulai_Centre_Point.jpg"
+    },
+    {
+      "file": "town-2.jpg",
+      "caption": "Jalan Tan Hiok Nee, Johor Bahru",
+      "author": "Chongkian",
+      "license": "CC BY-SA 4.0",
+      "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Tan_Hiok_Nee_Street.jpg"
+    }
+  ],
+  "penang": [
+    {
+      "file": "town-1.jpg",
+      "caption": "Magazine Road shophouses, George Town",
+      "author": "Vnonymous",
+      "license": "CC BY-SA 4.0",
+      "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Penang_shophouses%2C_Magazine_Road%2C_George_Town.jpg"
+    },
+    {
+      "file": "town-2.jpg",
+      "caption": "Butterworth ferries, Penang",
+      "author": "Cmglee",
+      "license": "CC BY-SA 3.0",
+      "link": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Butterworth_ferries.jpg"
+    }
+  ],
+  "kedah-perlis": [
+    {
+      "file": "town-1.jpg",
+      "caption": "Eagle Square from the water, Kuah",
+      "author": "Ttt.Osakanman",
+      "license": "CC BY-SA 4.0",
+      "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuah_Town_Langkawi_Malaysia.jpg"
+    },
+    {
+      "file": "town-2.jpg",
+      "caption": "Kangar, Perlis",
+      "author": "Chongkian",
+      "license": "CC BY-SA 4.0",
+      "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kangar_%282019%29.jpg"
+    }
+  ],
+  "perak": [
+    {
+      "file": "town-1.jpg",
+      "caption": "Main street, Sungai Siput",
+      "author": "denkeo",
+      "license": "CC BY-SA 4.0",
+      "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Sungai_Siput_main_street_view.jpg"
+    },
+    {
+      "file": "town-2.jpg",
+      "caption": "Old Town Hall, Ipoh",
+      "author": "Michael",
+      "license": "CC0",
+      "link": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Ipoh_Town_Hall.jpg"
+    }
+  ],
+  "negeri-sembilan-melaka": [
+    {
+      "file": "town-1.jpg",
+      "caption": "Houses over the Melaka River",
+      "author": "Felix Andrews (Floybix)",
+      "license": "CC BY-SA 3.0",
+      "link": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Riverside_buildings_on_posts_Melaka.jpg"
+    },
+    {
+      "file": "town-2.jpg",
+      "caption": "Seremban Square, Negeri Sembilan",
+      "author": "AyyanD",
+      "license": "CC BY-SA 4.0",
+      "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Seremban_Square%2C_Seremban_City%2C_Seremban.jpg"
+    }
+  ],
+  "east-coast": [
+    {
+      "file": "town-1.jpg",
+      "caption": "Fresh produce at Siti Khadijah Market, Kota Bharu",
+      "author": "Marufish",
+      "license": "CC BY-SA 2.0",
+      "link": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Siti_Khadijah_Market_%286063703470%29.jpg"
+    },
+    {
+      "file": "town-2.jpg",
+      "caption": "Chinatown, Kuala Terengganu",
+      "author": "Fikku fiq",
+      "license": "CC BY-SA 4.0",
+      "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:KT_Chinatown_1.jpg"
+    }
+  ],
+  "sabah-labuan": [
+    {
+      "file": "town-1.jpg",
+      "caption": "Harbour Square, Sandakan",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "link": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Sandakan_Sabah_Harbour-Square-01.jpg"
+    },
+    {
+      "file": "town-2.jpg",
+      "caption": "Dataran Labuan",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "link": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Labuan_Malaysia_Dataran-Labuan-01.jpg"
+    }
+  ],
+  "sarawak": [
+    {
+      "file": "town-1.jpg",
+      "caption": "Kuching Waterfront",
+      "author": "Fabio Achilli",
+      "license": "CC BY 2.0",
+      "link": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Waterfront%2C_Kuching%2C_Sarawak.jpg"
+    },
+    {
+      "file": "town-2.jpg",
+      "caption": "Serian Lake, Sarawak",
+      "author": "Boon Hock Ho",
+      "license": "CC BY 2.0",
+      "link": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Serian_Lake%2C_Sarawak%2C_Malaysia.jpg"
+    }
+  ]
+}

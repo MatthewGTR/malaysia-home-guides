@@ -42,7 +42,7 @@ for region,edition in news.items():
         assert item['sources'] and all(u.startswith('https://') for u in item['sources'])
         assert (ROOT/region/'news'/(item['slug']+'.html')).exists()
 for page in pages:
-    assert 'Sponsored by Ursa Warrior Technology Sdn Bhd' in page.read_text() and '202501036958 (1638368-P)' in page.read_text()
+    assert 'Sponsored by Ursa Warrior Technology Sdn Bhd · Company registration no. 202501036958 (1638368-P)' in page.read_text() and '202501036958 (1638368-P)' in page.read_text()
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self,*args): pass
 server=ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(root)))

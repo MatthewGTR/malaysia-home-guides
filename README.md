@@ -28,3 +28,5 @@ Each site is served from one directory (e.g. `/kuala-lumpur/` or `/johor/`). The
 ## Editorial guidelines
 
 Maintain genuinely distinct local content. Verify factual, regulatory and financial claims against reliable current sources before publication. Keep images clearly labeled as illustrations. Do not invent listings, prices, testimonials, legal assurances, claims of independent third-party endorsement, affiliations or conversion metrics. Clearly identify material commercial relationships if publishing any promotional or sponsored content. Keep all internal marketing strategies and credentials out of this public repository.
+
+The local photo pairs live in each regional assets folder as town-1.jpg and town-2.jpg. Retain the photographer, Wikimedia Commons file link and individual photo licence in src/photos.json. Display crops use CSS.
