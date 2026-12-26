@@ -102,6 +102,12 @@
       "Neighbourhood dispute",
       "Online outcry",
       "Kuala Lumpur archive"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
     ]
   },
   "selangor": {
@@ -209,6 +215,12 @@
       "Abandoned twice",
       "Year in review",
       "Selangor archive"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
     ]
   },
   "johor": {
@@ -340,13 +352,20 @@
         ]
       }
     ],
-    "headline": "A Kulai flat due in 2004. Still got the receipt?",
-    "description": "In November, a liquidator asked 194 buyers for records of payments that could go back 24 years. An old report shows how long they’ve been chasing refunds.",
+    "headline": "Clock off at 8.30pm. How do you get home to Kulai?",
+    "description": "The RTS plans to run until midnight. The last shuttle to Kulai leaves JB Sentral at 8.35pm on January’s timetable. A few late shifts could wipe out the rent saving.",
     "focus": [
       "Abandoned development",
       "From the archive · 2025",
       "Johor archive"
-    ]
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "cover": 1
   },
   "penang": {
     "publication": "The Penang Ledger",
@@ -463,13 +482,20 @@
         ]
       }
     ],
-    "headline": "How many homes will share Gelugor’s roads?",
-    "description": "A four-tower plan for Lot 642 put 3,513 apartments in the spotlight. Then a local politician counted the homes in two neighbouring projects.",
+    "headline": "The last ferry depends on which shore you call home",
+    "description": "Finish work at 11pm in George Town and you have half an hour before the last ferry. Finish in Butterworth and the boat is already due to leave.",
     "focus": [
       "Planning dispute",
       "Resettlement",
       "Penang archive"
-    ]
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "cover": 1
   },
   "kedah-perlis": {
     "publication": "Northern Ground",
@@ -578,6 +604,12 @@
       "Langkawi housing",
       "Flood diary",
       "Kedah & Perlis archive"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
     ]
   },
   "perak": {
@@ -683,6 +715,12 @@
       "Land claims",
       "State assembly",
       "Perak archive"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
     ]
   },
   "negeri-sembilan-melaka": {
@@ -819,13 +857,20 @@
         ]
       }
     ],
-    "headline": "Bukit Katil’s shifting finish line",
-    "description": "The 407 flats had a 2024 target, a December 2025 date in the brochure and a promise of keys before Raya. Here’s what happened between them.",
+    "headline": "Two Klebangs, one photo of the keys",
+    "description": "A mother of two once checked the stalled flats almost daily. The April ceremony in Klebang celebrated a different development. Here’s how to tell them apart.",
     "focus": [
       "Housing recovery",
       "Government response",
       "N. Sembilan & Melaka archive"
-    ]
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "cover": 0
   },
   "east-coast": {
     "publication": "East Coast Current",
@@ -950,6 +995,12 @@
       "Coastal erosion",
       "Rail & land",
       "East Coast archive"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
     ]
   },
   "sabah-labuan": {
@@ -1063,13 +1114,20 @@
         ]
       }
     ],
-    "headline": "Who pays for Putatan’s tankers?",
-    "description": "By the time the Sabah Water Department agreed to send tankers to Kingfisher Putatan, private deliveries had already cost the complex over RM120,000.",
+    "headline": "An on-time ferry with no room for your car",
+    "description": "Departure delays at Labuan’s vehicle terminal fell below ten minutes. Families still have to clear a different hurdle before they can drive aboard.",
     "focus": [
       "Residents speak out",
       "Water supply",
       "Sabah & Labuan archive"
-    ]
+    ],
+    "order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "cover": 1
   },
   "sarawak": {
     "publication": "Sarawak River Post",
@@ -1180,12 +1238,19 @@
         ]
       }
     ],
-    "headline": "The fight over Lot 21",
-    "description": "In Saratok, 24 claimants put a river, a company title and decades of land use before the courts. Why did their RM51.76 million case fail?",
+    "headline": "Who paid the rent in July?",
+    "description": "On Christmas Eve 2025, a family of nine in Kuching was offered a flat and six months of rent. A year later, the seventh payment is the one the announcement leaves unexplained.",
     "focus": [
       "Court report",
       "Land acquisition",
       "Sarawak archive"
-    ]
+    ],
+    "order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "cover": 0
   }
 }

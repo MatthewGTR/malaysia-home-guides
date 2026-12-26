@@ -9,13 +9,14 @@ SPONSOR='Sponsored by Ursa Warrior Technology Sdn Bhd'
 def editions(regions):
     for r in regions:
         r['archive']=r['articles']
+        for feature in r['archive']:feature['channel']='guides'
         r.update(NEWS[r['slug']])
         d=DESIGNS[r['slug']]
         r['family']=d['family']
         d.update(name=r['publication'],label=r['label'],section='In the headlines',note=r['label'])
     return regions
 def path(a):
-    return ('news/' if 'sources' in a else 'guides/')+a['slug']+'.html'
+    return a.get('channel','news')+'/'+a['slug']+'.html'
 def sources(a):
     if 'sources' not in a:return ''
     assert len(a['sources'])==len(a['evidence'])

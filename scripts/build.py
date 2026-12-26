@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-from art import printart
+from finder import directory_body
 """Generate one portable static site per region, plus a regional directory."""
 import json, html, shutil, pathlib, re
 root=pathlib.Path(__file__).resolve().parents[1]
@@ -24,8 +24,7 @@ def card(a,href,featured=False):
     cls='guidecard featured' if featured else 'guidecard'
     return f'''<a class="{cls}" href="{link(href)}"><div><span class="category">{e(a['category'])}</span><h3>{e(a['title'])}</h3><p>{e(a['deck'])}</p></div><div class="cardfoot"><span class="meta">{minutes(a)} min read · Editorial guide</span><span class="readmore">Read guide →</span></div></a>'''
 def directory():
-    cards=''.join(f'<a class="regioncard" data-region="{e(r["name"]+" "+r["areas"],quote=True)}" href="{r["slug"]}/">{printart(MARKET[r["slug"]][i],i)}<div class="regioncontent"><span class="category">{e(r["publication"])}</span><h2>{e(r["name"])}</h2><p>{e(r["headline"])}</p><span class="readmore">Explore this edition →</span></div></a>' for i,r in enumerate(regions))
-    return head('Malaysia Property Press | Regional news','Local housing, land and development stories across Malaysia.','assets/site.css')+'<body><header class="topbar"><nav class="nav shell" aria-label="Main navigation"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">M</span><span><span class="brand-title">MALAYSIA PROPERTY PRESS</span><span class="brand-sub">Regional editorial network</span></span></a><div class="nav-links"><a href="#regions">Regions</a></div></nav></header><aside class="preview"><div class="shell">10 regional blogs · Local stories and market data</div></aside><main class="shell"><section class="directoryhero"><span class="label">Local property news</span><h1>What’s happening on your street?</h1><p>Follow stalled projects, land disputes, public spending and residents’ complaints across 10 regions.</p></section><section id="regions"><div class="filter"><label for="region-search">Find your region</label><input id="region-search" type="search" placeholder="Search region or town" autocomplete="off"></div><p id="result-count" class="meta" aria-live="polite" style="margin-bottom:16px">10 regional publications</p><div class="regiongrid">'+cards+'</div><p class="empty hidden" id="empty">No regions match this search. Try a different town or region.</p></section></main>'+footer('Regional network','./','#regions','#publisher')+'''<script>const input=document.getElementById("region-search"),cards=[...document.querySelectorAll("[data-region]")];function filter(){let q=input.value.toLocaleLowerCase().trim(),count=0;cards.forEach(c=>{let ok=c.dataset.region.toLocaleLowerCase().includes(q);c.classList.toggle("hidden",!ok);if(ok)count++});document.getElementById("result-count").textContent=count+" regional publication"+(count===1?"":"s");document.getElementById("empty").classList.toggle("hidden",count!==0)}input.addEventListener("input",filter);</script></body></html>'''
+    return head('Malaysia Property Press | Regional news','Local housing, land and development stories across Malaysia.','assets/site.css')+'<body>'+directory_body(regions)+footer('Regional network','./','#regions','#publisher')+'</body></html>'
 def build():
     out.mkdir(exist_ok=True); write(out/'.nojekyll',''); write(out/'index.html',directory()); (out/'assets').mkdir(exist_ok=True); shutil.copy(src/'site.css',out/'assets/site.css')
     for r in regions:
@@ -36,5 +35,5 @@ def build():
         if not image.is_file(): raise RuntimeError(f'Missing image: {image}')
         shutil.copy(image,d/'assets/hero.jpg')
         for a in r['articles']+r['archive']: write(d/path(a),inside(r,a))
-    print(f'Generated {len(regions)} independent regional homepages, {sum(len(r["articles"]) for r in regions)} stories, 100 market articles, 20 archived guides and a directory.')
+    print(f'Generated {len(regions)} independent regional homepages, {sum(len(r["articles"]) for r in regions)} stories, 100 market articles, 20 neighbourhood features and a searchable directory.')
 if __name__=='__main__': build()

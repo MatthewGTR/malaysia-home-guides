@@ -1,0 +1,850 @@
+{
+  "Sarawak": {
+    "series": [
+      [
+        424,
+        485,
+        604,
+        533,
+        405,
+        195,
+        126,
+        63,
+        44,
+        26,
+        62
+      ],
+      [
+        319,
+        480,
+        577,
+        502,
+        403,
+        161,
+        100,
+        59,
+        36,
+        21,
+        58
+      ],
+      [
+        352,
+        437,
+        554,
+        555,
+        418,
+        201,
+        126,
+        63,
+        29,
+        25,
+        59
+      ]
+    ],
+    "plots": [
+      364,
+      201,
+      322
+    ],
+    "source": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/16.%20Jadual%20Transaksi%20Harta%20Tanah%20Sarawak%20Q3%202026.xlsx",
+    "tables": [
+      "Table 16.1",
+      "Table 16.5"
+    ]
+  },
+  "Sabah": {
+    "series": [
+      [
+        72,
+        182,
+        349,
+        268,
+        186,
+        104,
+        77,
+        51,
+        27,
+        22,
+        69
+      ],
+      [
+        81,
+        220,
+        322,
+        272,
+        186,
+        89,
+        53,
+        36,
+        29,
+        17,
+        62
+      ],
+      [
+        76,
+        254,
+        398,
+        338,
+        203,
+        108,
+        82,
+        52,
+        40,
+        24,
+        85
+      ]
+    ],
+    "plots": [
+      53,
+      75,
+      98
+    ],
+    "source": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/15.%20Jadual%20Transaksi%20Harta%20Tanah%20Sabah%20Q3%202026.xlsx",
+    "tables": [
+      "Table 15.1",
+      "Table 15.5"
+    ]
+  },
+  "Perlis": {
+    "series": [
+      [
+        33,
+        52,
+        55,
+        29,
+        21,
+        10,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        14,
+        35,
+        52,
+        38,
+        27,
+        3,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        24,
+        56,
+        65,
+        24,
+        27,
+        9,
+        3,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "plots": [
+      10,
+      9,
+      12
+    ],
+    "source": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/14.%20Jadual%20Transaksi%20Harta%20Tanah%20Perlis%20Q3%202026.xlsx",
+    "tables": [
+      "Table 14.1",
+      "Table 14.5"
+    ]
+  },
+  "Kelantan": {
+    "series": [
+      [
+        1492,
+        739,
+        274,
+        273,
+        132,
+        29,
+        16,
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        1546,
+        843,
+        340,
+        288,
+        183,
+        47,
+        23,
+        9,
+        3,
+        2,
+        2
+      ],
+      [
+        1436,
+        803,
+        373,
+        320,
+        187,
+        36,
+        20,
+        7,
+        3,
+        2,
+        4
+      ]
+    ],
+    "plots": [
+      2087,
+      2298,
+      2189
+    ],
+    "source": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/13.%20Jadual%20Transaksi%20Harta%20Tanah%20Kelantan%20Q3%202026.xlsx",
+    "tables": [
+      "Table 13.1",
+      "Table 13.5"
+    ]
+  },
+  "Terengganu": {
+    "series": [
+      [
+        2051,
+        873,
+        336,
+        347,
+        180,
+        25,
+        19,
+        3,
+        5,
+        3,
+        4
+      ],
+      [
+        1842,
+        807,
+        331,
+        357,
+        164,
+        25,
+        19,
+        8,
+        5,
+        2,
+        5
+      ],
+      [
+        2229,
+        860,
+        391,
+        369,
+        222,
+        50,
+        18,
+        15,
+        5,
+        1,
+        10
+      ]
+    ],
+    "plots": [
+      2632,
+      2417,
+      2840
+    ],
+    "source": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/12.%20Jadual%20Transaksi%20Harta%20Tanah%20Terengganu%20Q3%202026.xlsx",
+    "tables": [
+      "Table 12.1",
+      "Table 12.5"
+    ]
+  },
+  "Pahang": {
+    "series": [
+      [
+        727,
+        620,
+        653,
+        434,
+        221,
+        74,
+        52,
+        22,
+        14,
+        5,
+        12
+      ],
+      [
+        751,
+        564,
+        614,
+        452,
+        169,
+        104,
+        26,
+        18,
+        5,
+        6,
+        19
+      ],
+      [
+        742,
+        623,
+        688,
+        447,
+        170,
+        75,
+        38,
+        21,
+        7,
+        8,
+        19
+      ]
+    ],
+    "plots": [
+      642,
+      711,
+      868
+    ],
+    "source": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/11.%20Jadual%20Transaksi%20Harta%20Tanah%20Pahang%20Q3%202026.xlsx",
+    "tables": [
+      "Table 11.1",
+      "Table 11.5"
+    ]
+  },
+  "Kedah": {
+    "series": [
+      [
+        479,
+        653,
+        1013,
+        772,
+        434,
+        150,
+        64,
+        28,
+        22,
+        8,
+        19
+      ],
+      [
+        469,
+        630,
+        1188,
+        711,
+        352,
+        128,
+        55,
+        20,
+        12,
+        13,
+        14
+      ],
+      [
+        387,
+        704,
+        1331,
+        847,
+        488,
+        143,
+        66,
+        31,
+        14,
+        8,
+        15
+      ]
+    ],
+    "plots": [
+      280,
+      271,
+      378
+    ],
+    "source": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/10.Jadual%20Transaksi%20Harta%20Tanah%20Kedah%20Q3%202026.xlsx",
+    "tables": [
+      "Table 10.1",
+      "Table 10.5"
+    ]
+  },
+  "Melaka": {
+    "series": [
+      [
+        204,
+        1211,
+        1140,
+        773,
+        635,
+        134,
+        69,
+        25,
+        14,
+        11,
+        36
+      ],
+      [
+        303,
+        666,
+        702,
+        610,
+        363,
+        135,
+        194,
+        57,
+        60,
+        16,
+        33
+      ],
+      [
+        215,
+        603,
+        853,
+        613,
+        398,
+        146,
+        106,
+        30,
+        19,
+        13,
+        25
+      ]
+    ],
+    "plots": [
+      191,
+      265,
+      167
+    ],
+    "source": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/9.%20Jadual%20Transaksi%20Harta%20Tanah%20Melaka%20Q3%202026.xlsx",
+    "tables": [
+      "Table 9.1",
+      "Table 9.5"
+    ]
+  },
+  "Negeri Sembilan": {
+    "series": [
+      [
+        434,
+        676,
+        875,
+        621,
+        347,
+        283,
+        284,
+        71,
+        47,
+        22,
+        53
+      ],
+      [
+        310,
+        576,
+        773,
+        549,
+        352,
+        187,
+        213,
+        86,
+        45,
+        42,
+        60
+      ],
+      [
+        346,
+        630,
+        784,
+        600,
+        333,
+        255,
+        285,
+        99,
+        33,
+        48,
+        72
+      ]
+    ],
+    "plots": [
+      354,
+      257,
+      312
+    ],
+    "source": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/8.%20Jadual%20Transaksi%20Harta%20Tanah%20Negeri%20Sembilan%20Q3%202026.xlsx",
+    "tables": [
+      "Table 8.1",
+      "Table 8.5"
+    ]
+  },
+  "Perak": {
+    "series": [
+      [
+        1727,
+        1395,
+        1835,
+        952,
+        531,
+        207,
+        136,
+        60,
+        34,
+        11,
+        69
+      ],
+      [
+        1559,
+        1346,
+        1599,
+        850,
+        511,
+        226,
+        93,
+        52,
+        25,
+        15,
+        52
+      ],
+      [
+        1275,
+        1347,
+        2028,
+        1153,
+        582,
+        205,
+        148,
+        52,
+        47,
+        24,
+        63
+      ]
+    ],
+    "plots": [
+      1699,
+      1451,
+      1179
+    ],
+    "source": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/7.%20Jadual%20Transaksi%20Harta%20Tanah%20Perak%20Q3%202026.xlsx",
+    "tables": [
+      "Table 7.1",
+      "Table 7.5"
+    ]
+  },
+  "Penang": {
+    "series": [
+      [
+        461,
+        783,
+        853,
+        917,
+        521,
+        238,
+        175,
+        123,
+        94,
+        112,
+        337
+      ],
+      [
+        286,
+        654,
+        700,
+        636,
+        405,
+        206,
+        155,
+        101,
+        76,
+        63,
+        254
+      ],
+      [
+        309,
+        737,
+        696,
+        832,
+        503,
+        273,
+        194,
+        112,
+        111,
+        55,
+        249
+      ]
+    ],
+    "plots": [
+      168,
+      87,
+      97
+    ],
+    "source": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/6.%20Jadual%20Transaksi%20Harta%20Tanah%20Pulau%20Pinang%20Q3%202026.xlsx",
+    "tables": [
+      "Table 6.1",
+      "Table 6.5"
+    ]
+  },
+  "Johor": {
+    "series": [
+      [
+        628,
+        1480,
+        1426,
+        1400,
+        1227,
+        1070,
+        762,
+        760,
+        667,
+        325,
+        763
+      ],
+      [
+        511,
+        1721,
+        1283,
+        1296,
+        1205,
+        646,
+        548,
+        556,
+        407,
+        295,
+        673
+      ],
+      [
+        1022,
+        1666,
+        1386,
+        1457,
+        1425,
+        687,
+        655,
+        571,
+        439,
+        467,
+        916
+      ]
+    ],
+    "plots": [
+      759,
+      946,
+      1236
+    ],
+    "source": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/5.%20Jadual%20Transaksi%20Harta%20Tanah%20Johor%20Q3%202026.xlsx",
+    "tables": [
+      "Table 5.1",
+      "Table 5.5"
+    ]
+  },
+  "Selangor": {
+    "series": [
+      [
+        815,
+        2051,
+        2056,
+        2199,
+        2048,
+        1176,
+        975,
+        728,
+        562,
+        365,
+        1593
+      ],
+      [
+        582,
+        1682,
+        1703,
+        1981,
+        1593,
+        810,
+        710,
+        598,
+        458,
+        292,
+        1310
+      ],
+      [
+        780,
+        1895,
+        2179,
+        2307,
+        2211,
+        1153,
+        975,
+        759,
+        586,
+        459,
+        1571
+      ]
+    ],
+    "plots": [
+      999,
+      694,
+      873
+    ],
+    "source": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/4.%20Jadual%20Transaksi%20Harta%20Tanah%20Selangor%20Q3%202026.xlsx",
+    "tables": [
+      "Table 4.1",
+      "Table 4.5"
+    ]
+  },
+  "Labuan": {
+    "series": [
+      [
+        6,
+        43,
+        300,
+        22,
+        27,
+        3,
+        6,
+        2,
+        0,
+        2,
+        3
+      ],
+      [
+        4,
+        14,
+        21,
+        15,
+        12,
+        3,
+        5,
+        2,
+        0,
+        2,
+        1
+      ],
+      [
+        8,
+        12,
+        21,
+        23,
+        18,
+        5,
+        0,
+        1,
+        2,
+        1,
+        2
+      ]
+    ],
+    "plots": [
+      24,
+      10,
+      13
+    ],
+    "source": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/3.%20Jadual%20Transaksi%20Harta%20Tanah%20WP.%20Labuan%20Q3%202026.xlsx",
+    "tables": [
+      "Table 3.1",
+      "Table 3.5"
+    ]
+  },
+  "Kuala Lumpur": {
+    "series": [
+      [
+        154,
+        468,
+        541,
+        474,
+        430,
+        272,
+        211,
+        189,
+        134,
+        117,
+        799
+      ],
+      [
+        117,
+        370,
+        584,
+        432,
+        354,
+        227,
+        176,
+        154,
+        134,
+        102,
+        785
+      ],
+      [
+        170,
+        521,
+        516,
+        483,
+        425,
+        288,
+        243,
+        198,
+        181,
+        174,
+        1124
+      ]
+    ],
+    "plots": [
+      61,
+      158,
+      45
+    ],
+    "source": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/1.%20Jadual%20Transaksi%20Harta%20Tanah%20WP.%20Kuala%20Lumpur%20Q3%202026.xlsx",
+    "tables": [
+      "Table 1.1",
+      "Table 1.5"
+    ]
+  },
+  "Putrajaya": {
+    "series": [
+      [
+        0,
+        0,
+        8,
+        20,
+        10,
+        7,
+        5,
+        8,
+        4,
+        5,
+        17
+      ],
+      [
+        0,
+        3,
+        20,
+        5,
+        3,
+        7,
+        0,
+        3,
+        4,
+        4,
+        17
+      ],
+      [
+        1,
+        0,
+        9,
+        8,
+        7,
+        5,
+        1,
+        3,
+        8,
+        2,
+        28
+      ]
+    ],
+    "plots": [
+      3,
+      1,
+      7
+    ],
+    "source": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/2.%20Jadual%20Transaksi%20Harta%20Tanah%20W.P%20Putrajaya%20Q3%202026.xlsx",
+    "tables": [
+      "Table 2.1",
+      "Table 2.5"
+    ]
+  }
+}

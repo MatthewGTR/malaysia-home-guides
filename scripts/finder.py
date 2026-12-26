@@ -1,0 +1,82 @@
+"""The directory filter indexes actual story text in the static page. No third-party search."""
+from html import escape as e
+from regional_designs import path,PHOTOS
+from market import MARKET
+import json, re
+
+def directory_body(regions):
+    cards,credits,index=[],[],[]
+    for r in regions:
+        name=r['name']
+        slug=r['slug']
+        photo=PHOTOS[slug][r.get('cover',0)]
+        x=photo
+        title=x['caption']
+        credits.append(f'<li>{e(title)} · <a href="{e(x["source"])}">{e(x["author"])}</a> · <a href="{e(x["link"])}">{e(x["license"])}</a> · Resized and cropped for display</li>')
+        articles=r['articles']+r['archive']
+        records=[]
+        for item in [articles[i] for i in r['order']]+MARKET[slug]:
+            url=path(item) if 'sections' in item and 'sources' in item else 'market/'+item['slug']+'.html'
+            text=' '.join(x for section in item['sections'] for x in section)+' '+item['deck']+' '+item['category']
+            # Casefold and group the terms for compact, client-side keyword search.
+            idx=' '.join(sorted(set(re.findall(r"[a-z0-9]+",text.replace(',','').lower()))))
+            records.append([item['title'],item['category'],url,idx])
+        index.append(dict(slug=slug,publication=r['publication'],name=name,records=records))
+        cards.append(f'<a class="regioncard" data-region="{e(name+" "+r["areas"],quote=True)}" href="{slug}/"><img src="{slug}/assets/{x["file"]}" alt="{e(title)}" loading="lazy"><div class="regioncontent"><span class="category">{e(r["publication"])}</span><h2>{e(name)}</h2><p>{e(r["headline"])}</p><span class="readmore">Explore this edition →</span></div></a>')
+    data=json.dumps(index,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
+    return f'''<header class="topbar"><nav class="nav shell" aria-label="Main navigation"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">M</span><span><span class="brand-title">MALAYSIA PROPERTY PRESS</span><span class="brand-sub">10 regional publications</span></span></a><div class="nav-links"><a href="#regions">Find a story</a></div></nav></header>
+    <main class="shell"><section class="directoryhero"><span class="label">Local property news</span><h1>What’s happening on your street?</h1>
+    <p>Follow the stories behind Malaysia’s homes, from the last ferry to Butterworth to the wait for keys in Klebang.</p></section>
+    <section id="regions" aria-label="Search publications and stories">
+    <div class="finder" hidden>
+    <div class="filter"><label for="region-search">Search all 140 stories</label><input type="search" id="region-search" placeholder="Try Kulai, parking or flood" autocomplete="off"></div>
+    <div class="quick"><button type="button">Kulai</button><button type="button">Rent</button><button type="button">Flood</button><button type="button">Water</button><button type="button">RM300,000</button><button class="reset" type="button" hidden>Clear</button></div></div>
+    <p id="result-count" class="meta" aria-live="polite">10 regional publications</p>
+    <div id="matches" hidden></div><div class="regiongrid">{''.join(cards)}</div>
+    <details class="photolist"><summary>Regional photo credits</summary><ul>{''.join(credits)}</ul></details></section>
+    <script type="application/json" id="catalogue">{data}</script></main>'''+SEARCH
+
+SEARCH='''<script>
+(()=>{
+ const books=JSON.parse(document.getElementById('catalogue').textContent), cards=[...document.querySelectorAll('.regioncard')], reset=document.querySelector('.reset');
+ const input=document.getElementById('region-search'), results=document.getElementById('matches'), count=document.getElementById('result-count');
+ const normal=s=>s.toLowerCase().normalize('NFKD').replace(/,/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+ let limit=8;
+ function show(){
+    const q=normal(input.value),words=q.split(' ').filter(Boolean),hits=[],match=s=>words.every(w=>(" "+s).includes(" "+w));
+    let visible=0;
+    cards.forEach((c,i)=>{
+      const region=normal(c.dataset.region+' '+books[i].publication);
+      let regionMatch=match(region);
+      if(q){
+        books[i].records.forEach(([title,category,url,body])=>{
+          const h=normal(title),text=h+' '+body;
+          if(!match(normal(books[i].name+" "+books[i].publication)+' '+text))return;
+          const score=(h.includes(q)?12:0)+(match(h)?4:0)+(match(text)?2:0)+(url.startsWith('market/')?0:1);
+          hits.push({score,title,category,href:books[i].slug+'/'+url,pub:books[i].publication});
+          regionMatch=true;
+        });
+      }
+      c.classList.toggle('hidden',!regionMatch);
+      if(regionMatch)visible++;
+    });
+    reset.hidden=!q;results.hidden=!hits.length;results.replaceChildren();
+    const found=visible+' regional publication'+(visible===1?'':'s');
+    count.textContent=q?(!visible?'No stories found. Try another town or topic.':hits.length+' matching '+(hits.length===1?'story':'stories')+' · '+found):found;
+    hits.sort((a,b)=>b.score-a.score).slice(0,limit).forEach(record=>{
+      const link=document.createElement('a'),info=document.createElement('span'),line=document.createElement('strong');
+      link.href=record.href;info.textContent=record.pub+' · '+record.category;line.textContent=record.title;
+      link.append(info,line);results.append(link);
+    });
+    if(hits.length>limit){
+      const more=document.createElement('button');
+      more.textContent='Show more stories ('+(hits.length-limit)+' left)';
+      more.onclick=()=>{const n=limit;limit+=12;show();results.children[n].focus()};results.append(more)
+    }
+ }
+ document.querySelector('.finder').hidden=false;
+ input.oninput=()=>{limit=8;show()};
+ document.querySelectorAll('.quick button').forEach(btn=>btn.onclick=()=>{input.value=btn===reset?'':btn.textContent;input.focus();limit=8;show()});
+ show();
+})();
+</script>'''

@@ -89,3 +89,51 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-unde
 .lookup thead th{font-size:13px;vertical-align:bottom}.lookup tbody th{font-weight:400}.lookup tbody tr:last-child>*{font-weight:750;color:var(--accent)}
 .lookup .differences{display:flex;gap:8px;justify-content:space-between;margin:16px 0;font-size:13px}.lookup strong{display:block;font-size:clamp(17px,1.6vw,22px);letter-spacing:-.03em}
 .lookup small{display:block;font-size:13px;line-height:1.5}
+.send:not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:12px 0 0;font:600 13px var(--sans);color:var(--accent)}
+.send button:not([hidden]){border:1px solid var(--line);border-radius:24px;display:inline-flex;align-items:center;gap:6px;cursor:pointer;font:inherit;color:inherit;background:var(--paper);padding:8px 14px;min-height:40px}
+.send button:hover{background:var(--wash)}.send button.device{background:var(--accent);color:white}.send svg{width:16px;height:16px}.send input{width:100%;font:16px var(--sans);padding:6px}
+:is(.s3,.s5,.s6,.s11) .send{justify-content:center}
+.budget{padding:clamp(16px,2vw,28px);border-radius:var(--round);background:var(--wash);margin:26px 0;font:15px/1.45 var(--sans);scroll-margin-block:16px}
+.issue .copy .budget h2{margin:10px 0 18px;font:750 clamp(22px,2.1vw,28px)/1.1 var(--display);text-wrap:pretty}
+.adjust:not([hidden]){display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,152px),1fr))}
+.budget label{min-width:0;font-weight:650;font-size:13px}
+.budget select{display:block;width:100%;min-width:0;min-height:44px;background:var(--paper);border:1px solid var(--line);padding:8px;border-radius:8px;color:var(--ink);font:16px var(--sans);margin-top:4px}
+.budget .location{margin:20px 0 15px;font-weight:700}
+.pricebars>div{display:grid;grid-template-columns:58px 1fr 49px;gap:9px;align-items:center;font:13px var(--sans);font-variant-numeric:tabular-nums;margin:12px 0}.pricebars b{font-weight:500}.pricebars strong{text-align:right}.pricebars span{height:11px;background:color-mix(in srgb,var(--ink) 9%,var(--wash));border-radius:12px;overflow:hidden}
+.pricebars i{display:block;height:100%;background:var(--ink);opacity:.54;border-radius:12px}
+.pricebars>div:last-child i{opacity:1;background:var(--accent)}.pricebars>div:last-child{color:var(--accent)}
+.result{margin:17px 0;padding:14px;border-radius:9px;color:var(--paper);background:var(--deep)}.result b{display:block;color:var(--hi);font-size:clamp(20px,2vw,26px);letter-spacing:-.035em}.result span{font-size:13px}
+.budget .bounds div{margin-top:4px}.issue .reading .budget details{border-bottom:0;padding-bottom:0;margin-top:14px}.budget details div{margin-top:10px}
+.localreads{margin:clamp(36px,5vw,70px) 0;display:grid;gap:clamp(20px,3.2vw,42px);grid-template-columns:1fr 1.16fr 1.16fr;grid-template-areas:"head one two" "call one two";align-items:start;border-top:2px solid var(--ink);padding-top:28px}
+.localreads>*{min-width:0}.localhead{grid-area:head}.localhead h2{font-size:clamp(25px,2.45vw,38px);line-height:1.1;margin-top:12px}.localreads .entry{padding:0 0 0 22px;border:0;border-left:1px solid var(--line);display:block}
+.localreads .entry:first-of-type{grid-area:one}.localreads .entry:nth-of-type(2){grid-area:two}
+.issue .localreads .entry h3{font-size:clamp(23px,2.1vw,30px);margin:12px 0}.issue .localreads .entry p{font-size:16px;line-height:1.52}
+.localreads .check{grid-area:call;padding:18px 20px;background:var(--wash);border-radius:var(--round);display:block;align-self:start}
+.check span,.check strong{display:block}.check span{font:700 13px var(--sans);color:var(--accent)}.check strong{margin-top:7px;letter-spacing:-.025em;line-height:1.23;font:700 17px/1.23 var(--display)}
+.notes>div:last-child a{display:block;margin-top:12px;font-weight:650;color:var(--accent)}
+@media(min-width:901px){
+.garden .localreads,.signal .localreads{grid-template-columns:1fr 1fr .85fr;grid-template-areas:"one two head" "one two call"}
+.press .localreads,.tide .localreads{grid-template-columns:1fr 1fr;grid-template-areas:"head call" "one two"}
+.press .localreads{border-top:4px double var(--ink)}.press .localreads .check,.tide .localreads .check{border-radius:0;border-left:4px solid var(--accent)}
+.port .localreads,.record .localreads,.fields .localreads{grid-template-columns:1fr .87fr 1fr;grid-template-areas:"one head two" "one call two"}
+.port .localreads .localhead,.record .localreads .localhead,.fields .localreads .localhead{text-align:center}
+.folio .localreads{grid-template-columns:.9fr 1.3fr 1.1fr;grid-template-areas:"head one call" "head two call"}.folio .localreads .entry p{display:none}
+.riverbank .localreads{grid-template-columns:1fr 1fr .72fr;grid-template-areas:"head head call" "one two call"}.riverbank .localreads .check{align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+}
+@media(max-width:900px){
+.localreads{grid-template-columns:1fr 1fr;grid-template-areas:"head head" "one two" "call call"}
+.issue .localreads .entry{padding:0;border:none}
+}
+@media(max-width:590px){
+.localreads{grid-template-columns:1fr;grid-template-areas:"head" "one" "two" "call"}
+.issue .localreads .entry{padding-top:18px;border-top:1px solid var(--line)}
+.issue .localreads .entry h3{font-size:23px}.localreads .entry p{margin-bottom:0}
+}
+.issue .example{margin:28px 0;padding:clamp(18px,2vw,28px);border-radius:var(--round);background:var(--wash);font:15px/1.48 var(--sans);text-align:left}
+.issue .copy .example h2{margin:8px 0 12px;text-wrap:pretty;font-size:clamp(21px,2vw,29px)}
+.figures{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,146px),1fr));gap:12px;margin:14px 0 18px;align-items:end}
+.figures label{font:600 13px/1.3 var(--sans);min-width:0;color:var(--ink)}
+.figures input{display:block;color:var(--ink);width:100%;min-width:0;font:600 17px var(--sans);background:var(--paper);border:1px solid var(--line);padding:10px 12px;min-height:44px;margin-top:6px;border-radius:7px}
+.example output{display:block;border-top:1px solid var(--line);padding-top:15px;font:700 20px/1.25 var(--sans);letter-spacing:-.025em;color:var(--accent)}
+.example small{display:block;margin-top:10px;font-size:13px}.send>span:empty{display:none}
+@media(max-width:760px){.spread .stand .send{justify-content:flex-start}.issue .send button:not([hidden]){min-height:44px}}

@@ -113,3 +113,31 @@ for region,items in market.items():
     for item in news[region]['articles']:
         assert len(item['evidence'])==len(item['sources']) and all(item['evidence'])
 print('PASS: source notes and district totals reconciled across',sum(len(d['areas']) for d in districts.values()),'reporting areas.')
+
+from budgets import BUDGETS,snapshot
+from reader import BASE
+for r in regions:
+    edition=news[r['slug']]
+    assert sorted(edition['order'])==[0,1,2,3]
+    for entry in r['articles']:
+        assert len(entry['evidence'])==len(entry['sources']) and all(entry['evidence'])
+        assert len(entry['context'])>=3
+    directory=root/r['slug']
+    onhome={a.get('href') for t,a in cache[directory/'index.html'].tags if t=='a'}
+    for page in directory.glob('*/*.html'):
+        assert str(page.relative_to(directory)) in onhome
+        assert '<details><summary>Sources and reporting notes</summary>' in page.read_text()
+        props={a['property']:a['content'] for t,a in cache[page].tags if t=='meta' and 'property' in a}
+        assert props['og:url']==BASE+str(page.relative_to(root))
+        assert (root/props['og:image'].removeprefix(BASE)).is_file()
+        assert props['og:type']=='article' and props['og:image:alt']
+    article=market[r['slug']][1]
+    assert article['values']==[snapshot(BUDGETS[article['markets'][0]],3,j)[0] for j in range(3)]
+    assert 'id="price-check"' in (directory/'market/below-300k.html').read_text()
+for market in BUDGETS.values():
+    assert all(len(series)==11 for series in market['series'])
+    for i in range(3):
+        for count in range(1,11):
+            w,t,p,low,high=snapshot(market,count,i)
+            assert 0<=low<=high<=w<=t and high<=t-p and 0<=w-low<=p
+print('PASS: all 140 stories linked from their editions, sharing tags, local sources and 480 price comparisons checked.')

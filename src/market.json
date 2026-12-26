@@ -64,7 +64,8 @@
       "second": null,
       "source": "NAPIC · Kuala Lumpur · Transaction counts by price range",
       "links": [
-        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/1.%20Jadual%20Transaksi%20Harta%20Tanah%20WP.%20Kuala%20Lumpur%20Q3%202026.xlsx"
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/1.%20Jadual%20Transaksi%20Harta%20Tanah%20WP.%20Kuala%20Lumpur%20Q3%202026.xlsx",
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/2.%20Jadual%20Transaksi%20Harta%20Tanah%20W.P%20Putrajaya%20Q3%202026.xlsx"
       ],
       "sections": [
         [
@@ -82,7 +83,19 @@
         [
           "",
           "The wider RM300,000 bracket tells a different story. At 1,207 deals, it made up 27.9% of KL’s transfers, down from 31.2% in Q2. Buyers targeting the top of that range saw a smaller pool of completed deals even as the overall market expanded."
+        ],
+        [
+          "The gap survives the land test",
+          "Could vacant land account for KL’s entire rebound? The city recorded only 45 vacant residential plots at any price in Q3. Even if every one sold for RM300,000 or less, at least 1,162 other transactions still fell within budget. That beats the entire Q2 count, land included, by 91."
+        ],
+        [
+          "",
+          "In Putrajaya the same ceiling captured just ten deals out of 72. Only one went for RM200,000 or less. The two places sit on the same MRT line. At this price they barely resemble the same market."
         ]
+      ],
+      "markets": [
+        "Kuala Lumpur",
+        "Putrajaya"
       ]
     },
     {
@@ -562,7 +575,18 @@
         [
           "",
           "A family with a firm RM200,000 ceiling and a buyer who can spend RM100,000 more are often grouped together in a discussion of affordability. This quarter, their parts of the market moved in opposite directions."
+        ],
+        [
+          "The RM400,000 dividing line",
+          "Could RM400,000 buy into the cheaper half of Selangor’s market? The answer turns on 277 transactions. Sale number 7,438 sits in the middle of the 14,875 recorded. By RM400,000 the running count was 7,161."
+        ],
+        [
+          "",
+          "The next price band contains 2,211 sales. We can place the middle deal between RM400,001 and RM500,000, but we cannot tell whether an extra RM10,000 would have been enough to reach it. The figures are grouped in steps of RM100,000."
         ]
+      ],
+      "markets": [
+        "Selangor"
       ]
     },
     {
@@ -1041,9 +1065,16 @@
           "Look back a full year and the split becomes even clearer. Johor added 540 transfers at RM300,000 or less while transactions above that ceiling fell by 357. That left the state with just 183 more residential deals overall."
         ],
         [
+          "One comparison the land figures can settle",
+          "Johor recorded 1,236 vacant plot transfers across all prices. That leaves room for every one of the 1,022 cheapest transactions to have been land. The published totals alone cannot rule it out."
+        ],
+        [
           "",
-          "A transaction under RM100,000 might be a vacant residential plot. The price table alone cannot tell a family how many of the 1,022 deals came with a front door."
+          "At RM300,000, the arithmetic changes. Even assigning every plot to the cheaper group leaves 2,838 sales of other residential property within budget. The distinction matters to anyone who has enough money for a deposit and very little left over to build a house."
         ]
+      ],
+      "markets": [
+        "Johor"
       ]
     },
     {
@@ -1548,7 +1579,18 @@
         [
           "",
           "That last detail matters to someone hunting near the top of a RM300,000 budget. A busier market overall can still give a buyer at that particular price almost exactly the same number of recent deals to compare."
+        ],
+        [
+          "Could the extra sales just be land?",
+          "Penang recorded 97 vacant residential plots in Q3, fewer than the 102 extra deals at or below RM300,000. Even putting all 97 plots inside the cheaper group leaves 1,645 other transactions, five more than the entire Q2 tally at that ceiling."
+        ],
+        [
+          "",
+          "So some of the recovery reached property beyond vacant land. Whether that helped a buyer in Bayan Lepas or one in Butterworth is a question the statewide price bands cannot settle."
         ]
+      ],
+      "markets": [
+        "Penang"
       ]
     },
     {
@@ -2013,7 +2055,8 @@
       "second": null,
       "source": "NAPIC · Kedah · Transaction counts by price range",
       "links": [
-        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/10.Jadual%20Transaksi%20Harta%20Tanah%20Kedah%20Q3%202026.xlsx"
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/10.Jadual%20Transaksi%20Harta%20Tanah%20Kedah%20Q3%202026.xlsx",
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/14.%20Jadual%20Transaksi%20Harta%20Tanah%20Perlis%20Q3%202026.xlsx"
       ],
       "sections": [
         [
@@ -2031,7 +2074,19 @@
         [
           "A smaller slice of a bigger market",
           "Among all 4,034 residential transfers, about 60% came in at RM300,000 or less. In the previous quarter that share was nearly 64%. Activity expanded even faster beyond the budget most of the market still fits."
+        ],
+        [
+          "Across the border, the same ceiling buys a larger share",
+          "In Perlis, 145 of 212 sales came in at RM300,000 or below. Even setting aside all 12 vacant plots would leave at least 133 transactions within budget out of 200 other sales. That is at least 66.5%."
+        ],
+        [
+          "",
+          "Kedah’s highest possible share after removing plots is 2,422 out of 3,656, or 66.2%. The gap is slim, but the order holds even under the most favourable assumption for Kedah."
         ]
+      ],
+      "markets": [
+        "Kedah",
+        "Perlis"
       ]
     },
     {
@@ -2519,7 +2574,18 @@
         [
           "",
           "A fixed budget still went far enough to cover two thirds of the transactions at RM300,000. Yet just 18.4% of the total fell at or below RM100,000, down from almost a quarter. The lower the ceiling, the more of the market slipped out of view."
+        ],
+        [
+          "Nine sales clear of halfway",
+          "At RM300,000, Perak recorded 4,650 transactions. The state sold 1,179 vacant residential plots at all prices. Suppose every last plot was in the cheaper group. That still leaves 3,471 other sales within budget."
+        ],
+        [
+          "",
+          "Half of all 6,924 residential transactions is 3,462. So even that deliberately low count clears halfway by nine. A big fall in the cheapest band can coexist with a much broader market at RM300,000."
         ]
+      ],
+      "markets": [
+        "Perak"
       ]
     },
     {
@@ -2977,7 +3043,8 @@
       "second": null,
       "source": "NAPIC · Melaka · Transaction counts by price range",
       "links": [
-        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/9.%20Jadual%20Transaksi%20Harta%20Tanah%20Melaka%20Q3%202026.xlsx"
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/9.%20Jadual%20Transaksi%20Harta%20Tanah%20Melaka%20Q3%202026.xlsx",
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/8.%20Jadual%20Transaksi%20Harta%20Tanah%20Negeri%20Sembilan%20Q3%202026.xlsx"
       ],
       "sections": [
         [
@@ -2991,7 +3058,19 @@
         [
           "Why the latest share went up",
           "The two most recent quarters tell a different story. At RM300,000 or less the count held steady while sales above that line slipped from 1,468 to 1,350. That lifted the cheaper group’s share from 53.2% to 55.3%. Someone shopping at RM180,000 would have good reason to be sceptical of a headline celebrating a bigger affordable share. The year-on-year count in their own bracket had halved."
+        ],
+        [
+          "Another quarter, another narrow majority",
+          "Across the state line, Negeri Sembilan recorded 1,760 transactions up to RM300,000 and 1,725 above it. Move just 18 transactions from one side to the other and the cheaper group loses its majority."
+        ],
+        [
+          "",
+          "Melaka’s corresponding totals were 1,671 and 1,350. Negeri Sembilan recorded more sales in reach of that budget, yet a smaller proportion of all deals. A household looking for recent transactions to compare could reasonably care more about the count than the percentage."
         ]
+      ],
+      "markets": [
+        "Melaka",
+        "Negeri Sembilan"
       ]
     },
     {
@@ -3459,7 +3538,9 @@
       "second": null,
       "source": "NAPIC · Terengganu · Transaction counts by price range",
       "links": [
-        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/12.%20Jadual%20Transaksi%20Harta%20Tanah%20Terengganu%20Q3%202026.xlsx"
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/12.%20Jadual%20Transaksi%20Harta%20Tanah%20Terengganu%20Q3%202026.xlsx",
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/13.%20Jadual%20Transaksi%20Harta%20Tanah%20Kelantan%20Q3%202026.xlsx",
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/11.%20Jadual%20Transaksi%20Harta%20Tanah%20Pahang%20Q3%202026.xlsx"
       ],
       "sections": [
         [
@@ -3477,6 +3558,14 @@
         [
           "",
           "A family hoping to move straight into a terrace house faces a much smaller market than the headline suggests. The tables establish a limit. They cannot say exactly how many homes in that budget were ready to occupy."
+        ],
+        [
+          "On the other side of the state line",
+          "Kelantan recorded 2,612 residential sales within the same ceiling and 2,189 vacant plots at all prices. That leaves at least 423 and at most 1,002 other properties within budget. Pahang recorded just 2,053 sales up to RM300,000, but had only 868 plots to subtract."
+        ],
+        [
+          "",
+          "Even Pahang’s lowest possible count of 1,185 other sales beats Kelantan’s highest by 183. A family looking for a building can start with fewer affordable transactions on paper and still have a larger pool to investigate."
         ]
       ],
       "comparison": {
@@ -3507,7 +3596,12 @@
             "2,150"
           ]
         ]
-      }
+      },
+      "markets": [
+        "Terengganu",
+        "Kelantan",
+        "Pahang"
+      ]
     },
     {
       "slug": "million-ringgit",
@@ -3939,7 +4033,8 @@
       "second": null,
       "source": "NAPIC · Labuan · Transaction counts by price range",
       "links": [
-        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/3.%20Jadual%20Transaksi%20Harta%20Tanah%20WP.%20Labuan%20Q3%202026.xlsx"
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/3.%20Jadual%20Transaksi%20Harta%20Tanah%20WP.%20Labuan%20Q3%202026.xlsx",
+        "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian%20Pasaran%20Harta%20Tanah/Jadual%20Data%20Transaksi%20Harta%20Tanah/Q3%202026/15.%20Jadual%20Transaksi%20Harta%20Tanah%20Sabah%20Q3%202026.xlsx"
       ],
       "sections": [
         [
@@ -3957,7 +4052,19 @@
         [
           "",
           "The annual fall was real, but its scale owes a great deal to the exceptional apartment count in the starting quarter."
+        ],
+        [
+          "Nearly identical shares, very different evidence",
+          "In Sabah, 728 of 1,660 sales came in at RM300,000 or less, a share of 43.9%. Labuan’s 41 out of 93 gave it 44.1%. The two percentages look almost interchangeable."
+        ],
+        [
+          "",
+          "Move just one Labuan sale from below the ceiling to above it and the island’s share falls to 43.0%, behind Sabah. Anyone ranking the two places by that fraction of a percentage point is letting one sale decide the result."
         ]
+      ],
+      "markets": [
+        "Labuan",
+        "Sabah"
       ]
     },
     {
@@ -4428,7 +4535,18 @@
         [
           "Where the middle sale landed",
           "Line up all 2,819 transactions from cheapest to dearest and the midpoint falls at number 1,410. Only 1,343 fitted inside a RM300,000 budget. The middle deal therefore sat in the next band up, where a year earlier it had been in the band below. The table can locate that crossing without giving an exact median price."
+        ],
+        [
+          "What a RM400,000 ceiling changes",
+          "At RM400,000 the running count reached 1,898. The state registered 322 vacant residential plots at all prices. Subtract every plot and 1,576 transactions still fit under the ceiling, against 2,497 residential sales overall once plots are removed."
+        ],
+        [
+          "",
+          "That means at least 63% of sales outside the vacant plot category fitted inside RM400,000. At RM300,000 even the most generous assumption puts the share below 54%. That single extra band makes a measurable difference even without knowing which plots sold for what."
         ]
+      ],
+      "markets": [
+        "Sarawak"
       ]
     },
     {
